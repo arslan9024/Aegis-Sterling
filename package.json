@@ -15,6 +15,7 @@
     "aegis:mesh": "node engines/orchestrator/aegis-engine.ts squads",
     "aegis:scan": "node engines/orchestrator/aegis-engine.ts scan",
     "aegis:dedup": "node engines/orchestrator/aegis-engine.ts dedup",
+    "aegis:score": "node engines/orchestrator/aegis-readiness-score.ts",
     "aegis:gates": "node engines/orchestrator/verification-gates.ts",
     "aegis:limits": "node engines/orchestrator/check-12-way-and-file-limits.ts",
     "aegis:cycle": "node engines/orchestrator/aegis-cycle.ts --skip-git --skip-build",
