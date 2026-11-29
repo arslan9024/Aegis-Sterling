@@ -57,6 +57,10 @@
 18. **Strict SPA Nested Sub-Routing Law (`TURING-SPA-SUBROUTING-018`):**
     - All sub-navigation under `/dashboard` (including department floors, director dashboards, CRM entities, and AI dossiers) MUST strictly execute as client-side nested sub-routes using React Router `<Outlet />` and `<Link />` / `useNavigate()`.
     - Zero full-page browser refreshes or destructive state unmounts permitted under `/dashboard/*`, ensuring sub-second view switches and preserving global context states.
+19. **Hardware Integration Zero-Loop & Confirmed Input Law (`TURING-HARDWARE-FAILFAST-020`):**
+    - (1) **Zero Blind Retry Loops**: When interfacing with external hardware, multi-SIM pools, or WhatsApp Web, NEVER run automated pairing retry loops that trigger vendor anti-abuse rate limits (such as WhatsApp's "Too many attempts"). Auto-reconnect on boot must only reconnect already-authenticated sessions; pairing codes are strictly manual user-initiated actions.
+    - (2) **Confirmed-Input Stability**: Every interactive terminal prompt MUST accumulate input characters and require explicit `Enter` confirmation before executing actions. Single-key auto-triggers that desync user input or wipe typed commands are prohibited.
+    - (3) **Fail-Fast Error & Inline Fallback**: When an external authentication flow encounters a rate limit or failure, the system MUST inspect the actual DOM/vendor error state, fail-fast with human-actionable error messages (never exposing internal minified errors like `t`), and provide an immediate inline alternative (e.g. embedded terminal QR panel).
 
 ---
 
