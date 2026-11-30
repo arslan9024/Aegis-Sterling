@@ -20,6 +20,7 @@ const IGNORE_DIRS = new Set([
   'coverage',
   'playwright-report',
   'legacy_archive',
+  'imported', // vendor subtree (linda-core/imported) — excluded from AEG-042 enforcement
 ]);
 
 export interface OversizedFileEntry {
