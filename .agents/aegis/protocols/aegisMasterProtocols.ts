@@ -537,6 +537,18 @@ export const AEGIS_42_PROTOCOLS: Record<`AEG-${string}`, AegisProtocolRule> = {
       'Secures operational visibility without introducing rendering lag across layout grids.',
     verificationTarget: 'src/components/navigation/Telemetry.telemetry.ts',
   },
+  'AEG-043': {
+    ruleId: 'AEG-043',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-EXE',
+    orchestrationDomain: 'Normalized Numeric-Code Storage & Entity Separation Law',
+    ruleDefinition:
+      'Persist enumerated property/owner attributes as compact integers (statusCode, projectCode, layoutCode, viewCode, responseStatusCode), hydrate in O(1) TS dictionaries, deduplicate LandlordProfile, and strip private fields from public DTOs (AEG-043-P).',
+    executionTrigger: 'Property/Owner Write & Migration Gate',
+    validationCriteria:
+      'prisma/schema.prisma uses integer code fields + LandlordProfile relation; akoyaPmsCodec.fp.ts hydrates CRM & Public DTOs.',
+    verificationTarget: 'White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts',
+  },
 };
 
 /**
