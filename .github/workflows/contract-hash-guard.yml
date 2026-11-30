@@ -1,0 +1,71 @@
+name: Cross-Repo Contract Hash Guard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  contract-hash-guard:
+    name: Verify shared/contracts SHA-256 parity
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout White-Caves-Server
+        uses: actions/checkout@v4
+        with:
+          repository: arslan9024/White-Caves-Server
+          path: White-Caves-Server
+          token: ${{ secrets.MONOREPO_TOKEN }}
+
+      - name: Checkout White-Caves-Frontend
+        uses: actions/checkout@v4
+        with:
+          repository: arslan9024/White-Caves-Frontend
+          path: White-Caves-Frontend
+          token: ${{ secrets.MONOREPO_TOKEN }}
+
+      - name: Checkout White-Caves-Web
+        uses: actions/checkout@v4
+        with:
+          repository: arslan9024/White-Caves-Web
+          path: White-Caves-Web
+          token: ${{ secrets.MONOREPO_TOKEN }}
+
+      - name: Verify akoyaPmsCodec.fp.ts checksum parity
+        run: |
+          SERVER_HASH=$(sha256sum White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts | awk '{ print $1 }')
+          FRONTEND_HASH=$(sha256sum White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts | awk '{ print $1 }')
+          WEB_HASH=$(sha256sum White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts | awk '{ print $1 }')
+          echo "Server hash:   $SERVER_HASH"
+          echo "Frontend hash: $FRONTEND_HASH"
+          echo "Web hash:      $WEB_HASH"
+          if [ "$SERVER_HASH" != "$FRONTEND_HASH" ] || [ "$SERVER_HASH" != "$WEB_HASH" ]; then
+            echo "❌ CONTRACT DRIFT DETECTED: akoyaPmsCodec.fp.ts hashes do not match!"
+            exit 1
+          fi
+          echo "✅ akoyaPmsCodec.fp.ts parity confirmed"
+
+      - name: Verify openapi.json checksum parity
+        run: |
+          SERVER_HASH=$(sha256sum White-Caves-Server/shared/contracts/openapi.json | awk '{ print $1 }')
+          FRONTEND_HASH=$(sha256sum White-Caves-Frontend/shared/contracts/openapi.json | awk '{ print $1 }')
+          WEB_HASH=$(sha256sum White-Caves-Web/shared/contracts/openapi.json | awk '{ print $1 }')
+          echo "Server hash:   $SERVER_HASH"
+          echo "Frontend hash: $FRONTEND_HASH"
+          echo "Web hash:      $WEB_HASH"
+          if [ "$SERVER_HASH" != "$FRONTEND_HASH" ] || [ "$SERVER_HASH" != "$WEB_HASH" ]; then
+            echo "❌ CONTRACT DRIFT DETECTED: openapi.json hashes do not match!"
+            exit 1
+          fi
+          echo "✅ openapi.json parity confirmed"
+
+      - name: Verify ports.manifest.json parity
+        run: |
+          SERVER_PORT=$(cat White-Caves-Server/ports.manifest.json | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['ports']['server'])")
+          if [ "$SERVER_PORT" != "5000" ]; then
+            echo "❌ PORT MISMATCH: server port should be 5000, got $SERVER_PORT"
+            exit 1
+          fi
+          echo "✅ ports.manifest.json — server port 5000 confirmed"
