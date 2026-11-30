@@ -90,7 +90,20 @@ export async function runPerpetualLoop(options: OuroborosOptions = {}): Promise<
   const runVitest = options.vitest !== false;
 
   fs.mkdirSync(LOGS_DIR, { recursive: true });
-  const fd = fs.openSync(LOCK_PATH, 'wx');
+  // Self-healing PID validation for stale ouroboros.lock
+  if (fs.existsSync(LOCK_PATH)) {
+    try {
+      const existingPid = parseInt(fs.readFileSync(LOCK_PATH, 'utf8').trim(), 10);
+      let alive = false;
+      if (!isNaN(existingPid)) {
+        try { process.kill(existingPid, 0); alive = true; } catch (e: any) { alive = e.code === 'EPERM'; }
+      }
+      if (!alive) {
+        fs.unlinkSync(LOCK_PATH);
+      }
+    } catch {}
+  }
+  const fd = fs.openSync(LOCK_PATH, 'w');
   fs.writeFileSync(LOCK_PATH, `${process.pid}\n`, 'utf8');
 
   try {

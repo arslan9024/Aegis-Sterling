@@ -9,8 +9,12 @@
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "esModuleInterop": true,
-    "typeRoots": ["./ui/node_modules/@types"],
-    "types": ["node"]
+    "typeRoots": [
+      "./ui/node_modules/@types"
+    ],
+    "types": [
+      "node"
+    ]
   },
   "include": [
     "index.ts",
@@ -22,7 +26,10 @@
     "registry/**/*.ts",
     "engines/orchestrator/*.ts",
     "engines/scripts/sync-plugin.ts",
-    "core/siddhanta/*.ts"
+    "core/siddhanta/*.ts",
+    "src/**/*.ts"
   ],
-  "exclude": ["**/*.test.ts"]
+  "exclude": [
+    "**/*.test.ts"
+  ]
 }
