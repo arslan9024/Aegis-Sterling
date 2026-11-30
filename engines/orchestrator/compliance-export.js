@@ -10,7 +10,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadProtocolRules } from './aegis-engine.js';
+import { loadProtocolRules } from './aegis-engine.ts';
 
 const ROOT = process.cwd();
 
@@ -20,10 +20,12 @@ export function generateComplianceReport() {
   const rules = loadProtocolRules();
 
   const verifiedRules = rules.map(r => {
-    const fullTarget = path.join(ROOT, r.verificationFile);
+    const targetFile = r.verificationFile || r.verificationTarget || '';
+    const fullTarget = targetFile ? path.join(ROOT, targetFile) : ROOT;
     return {
       ...r,
-      verifiedOnDisk: fs.existsSync(fullTarget),
+      verificationFile: targetFile,
+      verifiedOnDisk: Boolean(targetFile && fs.existsSync(fullTarget)),
     };
   });
 

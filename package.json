@@ -17,12 +17,16 @@
     "aegis:dedup": "node engines/orchestrator/aegis-engine.ts dedup",
     "aegis:score": "node engines/orchestrator/aegis-readiness-score.ts",
     "aegis:gates": "node engines/orchestrator/verification-gates.ts",
-    "aegis:limits": "node engines/orchestrator/check-12-way-and-file-limits.ts",
+    "aegis:limits": "node engines/orchestrator/check-12-way-and-file-limits.ts --target .",
     "aegis:cycle": "node engines/orchestrator/aegis-cycle.ts --skip-git --skip-build",
     "aegis:ouroboros:once": "node engines/orchestrator/aegis-perpetual-ouroboros.ts --once",
     "aegis:task": "node engines/orchestrator/aegis-task.ts",
     "aegis:plugin:sync": "node engines/scripts/sync-plugin.ts",
-    "aegis:book:sync": "powershell -Command \"Copy-Item -Path knowledge/book-white-caves/* -Destination ui/public/book-white-caves/ -Recurse -Force\""
+    "aegis:book:sync": "powershell -Command \"Copy-Item -Path knowledge/book-white-caves/* -Destination ui/public/book-white-caves/ -Recurse -Force\"",
+    "aegis:compliance": "node engines/orchestrator/compliance-export.js",
+    "check:limits": "node engines/orchestrator/check-12-way-and-file-limits.ts --target .",
+    "aegis:preflight": "npm run typecheck && npm run check:limits",
+    "aegis:limits:all": "node engines/orchestrator/check-12-way-and-file-limits.ts"
   },
   "keywords": [
     "aegis",
