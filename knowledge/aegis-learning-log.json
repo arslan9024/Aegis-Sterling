@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-27T14:22:44.993Z",
+  "updatedAt": "2026-12-02T15:57:30.594Z",
   "entries": [
     {
       "id": "scan-rule-PHOENIX-TS-STRICT",
       "category": "scan-finding",
       "pattern": "PHOENIX-TS-STRICT",
-      "resolution": "Active across 1064 finding(s); enforce PHOENIX-TS-STRICT in pre-commit & CI.",
+      "resolution": "Active across 1113 finding(s); enforce PHOENIX-TS-STRICT in pre-commit & CI.",
       "enforcedRuleId": "PHOENIX-TS-STRICT",
-      "recordedAt": "2026-11-27T14:22:44.912Z"
+      "recordedAt": "2026-12-02T15:57:30.585Z"
     },
     {
       "id": "scan-rule-WC-UI-ALERT",
@@ -16,15 +16,15 @@
       "pattern": "WC-UI-ALERT",
       "resolution": "Active across 19 finding(s); enforce WC-UI-ALERT in pre-commit & CI.",
       "enforcedRuleId": "WC-UI-ALERT",
-      "recordedAt": "2026-11-27T14:22:44.938Z"
+      "recordedAt": "2026-12-02T15:57:30.589Z"
     },
     {
       "id": "scan-rule-AEG-042",
       "category": "scan-finding",
       "pattern": "AEG-042",
-      "resolution": "Active across 193 finding(s); enforce AEG-042 in pre-commit & CI.",
+      "resolution": "Active across 99 finding(s); enforce AEG-042 in pre-commit & CI.",
       "enforcedRuleId": "AEG-042",
-      "recordedAt": "2026-11-27T14:22:44.964Z"
+      "recordedAt": "2026-12-02T15:57:30.591Z"
     },
     {
       "id": "scan-rule-AEGIS-TS-MIGRATION",
@@ -32,7 +32,15 @@
       "pattern": "AEGIS-TS-MIGRATION",
       "resolution": "Active across 27 finding(s); enforce AEGIS-TS-MIGRATION in pre-commit & CI.",
       "enforcedRuleId": "AEGIS-TS-MIGRATION",
-      "recordedAt": "2026-11-27T14:22:44.993Z"
+      "recordedAt": "2026-12-02T15:57:30.594Z"
+    },
+    {
+      "id": "scan-rule-TURING-ROOT-007",
+      "category": "scan-finding",
+      "pattern": "TURING-ROOT-007",
+      "resolution": "Active across 2 finding(s); enforce TURING-ROOT-007 in pre-commit & CI.",
+      "enforcedRuleId": "TURING-ROOT-007",
+      "recordedAt": "2026-12-02T15:57:30.583Z"
     }
   ]
 }

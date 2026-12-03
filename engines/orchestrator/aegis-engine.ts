@@ -23,7 +23,17 @@ export function loadProtocolRules(): AegisProtocolRule[] {
   return Object.values(AEGIS_42_PROTOCOLS);
 }
 
-export function runHealth() {
+export function runHealth(options: { json?: boolean } = {}) {
+  const status = {
+    status: 'OK',
+    timestamp: new Date().toISOString(),
+    node: process.version,
+    workspaceRoot: WORKSPACE_ROOT,
+  };
+  if (options.json) {
+    console.log(JSON.stringify(status, null, 2));
+    return status;
+  }
   console.log('🛡️ [AEGIS Health] Executing V5.1 governance, policy, and protocol matrix audit...');
   const policy = loadPolicy();
   const protocolRules = loadProtocolRules();
@@ -205,7 +215,7 @@ async function main() {
   const hasAutoRemediate = args.includes('--auto-remediate');
   switch (command) {
     case 'health':
-      runHealth();
+      runHealth({ json: hasJson });
       break;
     case 'docs':
       runKnowledgeConsultation();

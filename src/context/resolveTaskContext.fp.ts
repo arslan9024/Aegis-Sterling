@@ -72,10 +72,11 @@ export function selectApplicableRules(query: TaskContextQuery): readonly AegisRu
     if (r && !rules.some(x => x.ruleId === id)) rules.push(r);
   };
 
-  // Always apply single-purpose limit and hybrid OOP/FP rules
+  // Always apply single-purpose limit, hybrid OOP/FP, and atomic typecheck-first rules
   add('AEG-008');
   add('AEG-042');
   add('AEG-046');
+  add('AEG-047');
 
   const text = `${query.targetRepo} ${query.filePaths.join(' ')} ${query.taskType}`.toLowerCase();
   if (query.targetRepo.includes('Frontend') || text.includes('context') || text.includes('.tsx')) {

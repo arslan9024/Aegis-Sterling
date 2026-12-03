@@ -1,6 +1,6 @@
 /**
  * src/rules/masterRules.fp.ts — AEGIS V6.0 Master Statutory Rules Registry (Pure FP)
- * Canonical definitions for AEG-001 through AEG-046. Zero IO, strictly immutable.
+ * Canonical definitions for AEG-001 through AEG-047. Zero IO, strictly immutable.
  */
 
 export interface AegisRuleDef {
@@ -140,6 +140,13 @@ export const MASTER_RULES: Readonly<Record<`AEG-${string}`, AegisRuleDef>> = Obj
     pillar: 'APOCALYPSE',
     departmentCode: 'WC-EXE',
     summary: 'Stateful lifecycle & IO in OOP classes (*.service.ts, *.runner.ts); transforms & math in pure FP (*.fp.ts).'
+  },
+  'AEG-047': {
+    ruleId: 'AEG-047',
+    name: 'Atomic Typecheck-First Gate',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-EXE',
+    summary: 'Verify contracts before write; run npm run typecheck after every single .ts/.tsx file change; split *.types.ts first; zero @ts-ignore/@ts-nocheck/any bypasses.'
   }
 });
 
