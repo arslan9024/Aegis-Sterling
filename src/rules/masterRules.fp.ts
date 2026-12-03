@@ -1,6 +1,6 @@
 /**
  * src/rules/masterRules.fp.ts — AEGIS V6.0 Master Statutory Rules Registry (Pure FP)
- * Canonical definitions for AEG-001 through AEG-047. Zero IO, strictly immutable.
+ * Canonical definitions for AEG-001 through AEG-050. Zero IO, strictly immutable.
  */
 
 export interface AegisRuleDef {
@@ -147,6 +147,27 @@ export const MASTER_RULES: Readonly<Record<`AEG-${string}`, AegisRuleDef>> = Obj
     pillar: 'APOCALYPSE',
     departmentCode: 'WC-EXE',
     summary: 'Verify contracts before write; run npm run typecheck after every single .ts/.tsx file change; split *.types.ts first; zero @ts-ignore/@ts-nocheck/any bypasses.'
+  },
+  'AEG-048': {
+    ruleId: 'AEG-048',
+    name: 'Cross-Repo Contract, Port & Circular-Import Gate',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-EXE',
+    summary: 'Verify shared/contracts/openapi.json and ports.manifest.json (:5000/:5173/:3001) sync and detect circular dependencies in modified TypeScript modules.'
+  },
+  'AEG-049': {
+    ruleId: 'AEG-049',
+    name: 'Zero-Suppression, Privacy & Origin Guard',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-EXE',
+    summary: 'Block @ts-ignore/@ts-nocheck, newly introduced : any, hardcoded http://localhost:3000 origins, unmasked private fields (AEG-043-P), and committed secrets (AEG-044).'
+  },
+  'AEG-050': {
+    ruleId: 'AEG-050',
+    name: 'File-Limit & Related-Test Gate',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-EXE',
+    summary: 'Enforce <350-line file limits (AEG-042) and run vitest related --run on staged/modified .ts/.tsx files.'
   }
 });
 
