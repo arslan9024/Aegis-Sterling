@@ -168,6 +168,13 @@ export const MASTER_RULES: Readonly<Record<`AEG-${string}`, AegisRuleDef>> = Obj
     pillar: 'APOCALYPSE',
     departmentCode: 'WC-EXE',
     summary: 'Enforce <350-line file limits (AEG-042) and run vitest related --run on staged/modified .ts/.tsx files.'
+  },
+  'AEG-051': {
+    ruleId: 'AEG-051',
+    name: '3-Tier Need-to-Know & Fail-Closed Allowlist Law',
+    pillar: 'SECURITY',
+    departmentCode: 'WC-EXE',
+    summary: 'Every API endpoint and SSR loader must declare PUBLIC, INTERNAL, or CONFIDENTIAL, emit X-Data-Classification, and project responses through fail-closed *.fp.ts allowlist DTOs; React Contexts never gate data.'
   }
 });
 
