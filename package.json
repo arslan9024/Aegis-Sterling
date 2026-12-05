@@ -12,6 +12,7 @@
     "preview": "npm --prefix ui run preview",
     "typecheck": "node ui/node_modules/typescript/bin/tsc --noEmit -p tsconfig.json",
     "aegis:health": "node engines/orchestrator/aegis-engine.ts health",
+    "aegis:roster": "node engines/orchestrator/check-roster-separation.ts",
     "aegis:mesh": "node engines/orchestrator/aegis-engine.ts squads",
     "aegis:scan": "node engines/orchestrator/aegis-engine.ts scan",
     "aegis:dedup": "node engines/orchestrator/aegis-engine.ts dedup",
