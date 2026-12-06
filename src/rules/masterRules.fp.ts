@@ -175,6 +175,27 @@ export const MASTER_RULES: Readonly<Record<`AEG-${string}`, AegisRuleDef>> = Obj
     pillar: 'SECURITY',
     departmentCode: 'WC-EXE',
     summary: 'Every API endpoint and SSR loader must declare PUBLIC, INTERNAL, or CONFIDENTIAL, emit X-Data-Classification, and project responses through fail-closed *.fp.ts allowlist DTOs; React Contexts never gate data.'
+  },
+  'AEG-053': {
+    ruleId: 'AEG-053',
+    name: 'Logic-First & Backend-First Execution Order',
+    pillar: 'TURING',
+    departmentCode: 'WC-EXE',
+    summary: 'Mandatory 5-stage sequence: 1) Prisma Schema & Seed -> 2) Pure FP Logic (*.fp.ts + Vitest) -> 3) Server Services/RBAC/OpenAPI -> 4) Frontend Headless Hooks/Reducers -> 5) UI/View Styling (lowest priority). Never polish UI before Stages 1-4 pass.'
+  },
+  'AEG-054': {
+    ruleId: 'AEG-054',
+    name: '12 Locked Departments & Zero-Gap 5-Tier Org Hierarchy',
+    pillar: 'PROMETHEUS',
+    departmentCode: 'WC-EXE',
+    summary: 'Enforce exactly 12 locked departments (isLocked=true) and zero-gap Levels 0-4 (0=MANAGING_DIRECTOR, 1=DEPARTMENT_DIRECTOR, 2=MANAGER, 3=ASSISTANT_MANAGER, 4=SUPERVISOR) with child.level === parent.level + 1 and same-department reporting for Levels 1-4.'
+  },
+  'AEG-055': {
+    ruleId: 'AEG-055',
+    name: 'Lean MongoDB & Google Workspace First Law',
+    pillar: 'TURING',
+    departmentCode: 'WC-EXE',
+    summary: 'Keep MongoDB minimal (Auth, Org/12 Depts/13 Floors, public-safe Property, Lead, Viewing, TenancyContract summary). Keep Akoya PMS private vault fields in Google Sheets, landlord contacts in Google Contacts, and Tenancy/Ejari/Cheque/Invoice PDFs in Google Drive via pure TS functions.'
   }
 });
 

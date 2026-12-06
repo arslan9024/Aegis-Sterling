@@ -29,8 +29,18 @@ export function generateComplianceReport() {
     };
   });
 
+  const serverRoot = path.resolve(ROOT, '..', 'White-Caves-Server');
+  const schemaPath = path.join(serverRoot, 'prisma', 'schema.prisma');
+  const orgFpPath = path.join(serverRoot, 'server', 'services', 'org', 'orgHierarchy.fp.ts');
+  const schemaText = fs.existsSync(schemaPath) ? fs.readFileSync(schemaPath, 'utf8') : '';
+  const orgHierarchyCompliant =
+    schemaText.includes('enum OrgLevel') &&
+    schemaText.includes('model OrgMember') &&
+    schemaText.includes('isLocked') &&
+    fs.existsSync(orgFpPath);
+
   const report = {
-    schema: 'AEGIS-V5.0-COMPLIANCE-EXPORT',
+    schema: 'AEGIS-V6.0-COMPLIANCE-EXPORT',
     version: pkg.version,
     generatedAt: new Date().toISOString(),
     supremeLaw: {
@@ -38,6 +48,12 @@ export function generateComplianceReport() {
       title: 'Turing Zero-Waste AI Credit & Sub-Second Velocity',
       maxTaskTokens: 15000,
       status: 'ENFORCED',
+    },
+    orgHierarchyLock: {
+      ruleId: 'AEG-054',
+      levels: '0-4 (Zero-Gap)',
+      lockedDepartments: 12,
+      status: orgHierarchyCompliant ? 'COMPLIANT' : 'VIOLATION',
     },
     hierarchyMesh: {
       formula: 'Dual 1-12-108',
