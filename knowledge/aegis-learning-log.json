@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-10T07:48:57.323Z",
+  "updatedAt": "2026-12-10T11:38:12.222Z",
   "entries": [
     {
       "id": "scan-rule-PHOENIX-TS-STRICT",
       "category": "scan-finding",
       "pattern": "PHOENIX-TS-STRICT",
-      "resolution": "Active across 3 finding(s); enforce PHOENIX-TS-STRICT in pre-commit & CI.",
+      "resolution": "Active across 4 finding(s); enforce PHOENIX-TS-STRICT in pre-commit & CI.",
       "enforcedRuleId": "PHOENIX-TS-STRICT",
-      "recordedAt": "2026-12-10T07:48:57.319Z"
+      "recordedAt": "2026-12-10T11:38:12.219Z"
     },
     {
       "id": "scan-rule-WC-UI-ALERT",
@@ -16,15 +16,15 @@
       "pattern": "WC-UI-ALERT",
       "resolution": "RESOLVED (0 findings in latest scan). Enforced permanently.",
       "enforcedRuleId": "WC-UI-ALERT",
-      "recordedAt": "2026-12-10T07:48:57.322Z"
+      "recordedAt": "2026-12-10T11:38:12.221Z"
     },
     {
       "id": "scan-rule-AEG-042",
       "category": "scan-finding",
       "pattern": "AEG-042",
-      "resolution": "Active across 104 finding(s); enforce AEG-042 in pre-commit & CI.",
+      "resolution": "Active across 103 finding(s); enforce AEG-042 in pre-commit & CI.",
       "enforcedRuleId": "AEG-042",
-      "recordedAt": "2026-12-10T07:48:57.316Z"
+      "recordedAt": "2026-12-10T11:38:12.218Z"
     },
     {
       "id": "scan-rule-AEGIS-TS-MIGRATION",
@@ -32,7 +32,7 @@
       "pattern": "AEGIS-TS-MIGRATION",
       "resolution": "Active across 27 finding(s); enforce AEGIS-TS-MIGRATION in pre-commit & CI.",
       "enforcedRuleId": "AEGIS-TS-MIGRATION",
-      "recordedAt": "2026-12-10T07:48:57.321Z"
+      "recordedAt": "2026-12-10T11:38:12.220Z"
     },
     {
       "id": "scan-rule-TURING-ROOT-007",
@@ -40,7 +40,7 @@
       "pattern": "TURING-ROOT-007",
       "resolution": "RESOLVED (0 findings in latest scan). Enforced permanently.",
       "enforcedRuleId": "TURING-ROOT-007",
-      "recordedAt": "2026-12-10T07:48:57.323Z"
+      "recordedAt": "2026-12-10T11:38:12.222Z"
     }
   ]
 }
