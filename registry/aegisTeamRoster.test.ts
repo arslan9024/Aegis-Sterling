@@ -5,9 +5,14 @@ import path from 'node:path';
 import {
   AEGIS_DIRECTORS,
   AEGIS_SUBAGENTS,
+  getAegisTeamReadiness,
   getAegisTeamSummary,
+  getAgentsByTool,
   getDirectorByDomain,
+  getSubagentByName,
+  getSubagentsBySkill,
   getSubagentsForDirector,
+  routeTaskToAegisAgent,
 } from './aegisTeamRoster.ts';
 import { getEnforcedPatterns, loadLearningLog, recordLearningEntry } from '../knowledge/learningLoop.ts';
 
@@ -52,5 +57,28 @@ describe('AEGIS Team 12 Directors -> 108 Subagents Roster', () => {
     expect(log.entries).toHaveLength(1);
     expect(getEnforcedPatterns(tmpLog)).toContain('AEG-042 <350-line limit');
     fs.rmSync(tmpLog, { force: true });
+  });
+
+  it('enforces explicit modelTier on all 12 Directors and 120/120 readiness', () => {
+    const readiness = getAegisTeamReadiness();
+    expect(readiness.ready).toBe(true);
+    expect(readiness.directorsWithModelTier).toBe(12);
+    expect(readiness.missingModelTiers).toEqual([]);
+  });
+
+  it('supports O(1) subagent lookup, skill/tool filtering, and intent routing', () => {
+    expect(getSubagentByName('@vonNeumann')?.directorId).toBe('aegis-dir-01');
+    expect(getSubagentByName('Milner')?.directorId).toBe('aegis-dir-02');
+    expect(getSubagentsBySkill('ts-typecheck-triage').length).toBeGreaterThanOrEqual(9);
+    expect(getAgentsByTool('read_file')).toHaveLength(120);
+
+    const prismaRoute = routeTaskToAegisAgent('Fix prisma schema migration');
+    expect(prismaRoute.director.id).toBe('aegis-dir-07');
+    expect(prismaRoute.matchedBy).toBe('domain-keyword');
+    expect(prismaRoute.subagents).toHaveLength(3);
+
+    const fallbackRoute = routeTaskToAegisAgent('unknown general request');
+    expect(fallbackRoute.director.id).toBe('aegis-dir-01');
+    expect(fallbackRoute.matchedBy).toBe('fallback-architect');
   });
 });

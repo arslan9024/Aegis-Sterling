@@ -298,3 +298,98 @@
 152. **Disaster Recovery Drill**: Quarterly automated restore test for Postgres + Redis/session state.
 153. **AEGIS Self-Test Suite**: Run `Aegis-Sterling` unit tests on every change to `engines/orchestrator/`.
 154. **V7.0 Sovereign Scorecard**: Publish a weekly automated engineering health report to `Aegis-Sterling/.agents/`.
+
+---
+
+## 4. 77 AEGIS Team Self-Improvements (Points 155–231)
+
+> **Audit Scope**: `Aegis-Sterling/registry/` (1 Root Orchestrator + 12 Directors + 108 Subagents) & `AEGIS-V7-UPGRADE-BLUEPRINT.md`.
+
+### L. Routing & Dispatch Intelligence (155–167)
+155. **Explicit `modelTier` on All 12 Directors**: Require every `AegisDirectorSpec` to declare `pro | flash | flash_lite | inherit` (eliminating `undefined` tiers on `DIR-05`, `DIR-07`, `DIR-09`, `DIR-10`, `DIR-11`, `DIR-12`).
+156. **Subagent-Level `modelTier` Inheritance & Override**: Allow `AegisSubagentSpec` to inherit its Director's `modelTier` or override to `flash_lite` for high-volume read/audit tasks.
+157. **Keyword & Synonym Routing Index**: Replace naive `domain.toLowerCase().includes(q)` in `getDirectorByDomain` with a weighted keyword/synonym index (`ts`, `prisma`, `vitest`, `ejari`, `css`, `rtl`, `whatsapp`).
+158. **Direct Subagent Lookup (`getSubagentByName`)**: Add O(1) / indexed lookup by `@SubagentName` or `id` in `aegisTeamRoster.ts`.
+159. **Intent-to-Agent Router (`routeTaskToAegisAgent`)**: Route natural-language prompts directly to the best-matching Director + top 1–3 Subagents with confidence scores.
+160. **File-Path-to-Director Mapper**: Auto-route edits in `prisma/schema.prisma` -> `DIR-07`, `*.tsx` -> `DIR-08`, `engines/orchestrator/` -> `DIR-01`.
+161. **Fallback Escalation to `@Turing` (`DIR-01`)**: Route ambiguous or cross-cutting multi-repo tasks to `DIR-01` instead of returning `undefined`.
+162. **Blast-Radius Director Selection**: Automatically include `DIR-02` (TypeScript) and `DIR-03` (Testing) whenever `DIR-07` or `DIR-08` modifies shared contracts.
+163. **Zero-Overlap Domain Boundaries**: Ensure every domain keyword maps deterministically to a primary Director to prevent duplicate dispatch.
+164. **Workload-Aware Director Queueing**: Track active concurrent tasks per Director and spill over read-only audits to idle Subagents.
+165. **Skill-Based Subagent Filtering (`getSubagentsBySkill`)**: Enable querying all Subagents equipped with a specific skill (e.g., `security-audit`, `ts-typecheck-triage`).
+166. **Tool-Permission Filtering (`getAgentsByTool`)**: Filter agents by required capability (`read_file` vs `edit_file` vs `run_command`).
+167. **Routing Telemetry Log**: Record every dispatch decision and override for offline accuracy tuning.
+
+### M. Skills & Tooling Alignment (168–180)
+168. **Subagent-Specific Skill Specialization**: Stop copying Director skills verbatim to all 9 Subagents; assign targeted skills per role.
+169. **Least-Privilege Tool Scoping**: Restrict pure-auditor Subagents (e.g., `@Brooks`, `@Schneier`, `@Jackson`) to `['read_file']` instead of granting `edit_file`/`write_file`.
+170. **Skill Existence Validation Gate**: Fail `aegisTeamRoster.test.ts` if any Director/Subagent references a non-existent skill name.
+171. **AEGIS-Specific Skill Mapping**: Map `DIR-08` and `DIR-09` to `whitecaves-ui-library` and `web-perf`; map `DIR-12` to `git-manager` and `wrangler`.
+172. **Dynamic Skill Pre-Loading**: Pre-load only the 1–2 relevant `SKILL.md` files for the dispatched Director instead of scanning all skills.
+173. **Read-Only vs Write Subagent Split**: Clearly tag each Subagent's `mode: 'audit' | 'implement' | 'verify'` in `aegisTeamTypes.ts`.
+174. **MCP Tool Allowlist per Department**: Restrict `dak-*` / database MCP tools to `DIR-07` (Backend/Prisma) and `DIR-04` (Security).
+175. **Browser Subagent Delegation Rule**: Route `DIR-08`/`DIR-09` visual/E2E checks to the `browser` subagent automatically.
+176. **CLI Ergonomics (`aegis:route`)**: Add a CLI command to preview which Director + Subagents handle a given prompt or file path.
+177. **Skill Version & Checksum Pinning**: Track skill file hashes in `.agents/manifest.json` to detect stale skill instructions.
+178. **Cross-Repo Contract Skill**: Add a dedicated skill for `shared/contracts/` and `openapi.json` synchronization.
+179. **Hardware Fail-Fast Skill**: Equip `DIR-12` (`@Allman`, `@Gamma`) with `TURING-HARDWARE-FAILFAST-020` verification checklists.
+180. **Skill Usage Analytics**: Track which skills are actually invoked per department to prune unused/redundant skills.
+
+### N. Multi-Agent Coordination & Handover (181–193)
+181. **Typed Handover Envelope**: Standardize inter-agent messages with `{ from, to, taskId, changedFiles, gateStatus, nextAction }`.
+182. **Director-to-Director Handoff Protocol**: Define explicit handoff rules (e.g., `DIR-07` schema change -> `DIR-02` typecheck -> `DIR-03` vitest).
+183. **DAG Dependency Execution**: Execute independent Director waves in parallel and dependent waves sequentially.
+184. **Conflict-Free File Locking**: Prevent two Subagents from editing the same `.ts`/`.tsx` file concurrently in a wave.
+185. **Single-Owner Escalation**: Require every multi-agent task to have one accountable Director (`ownerDirectorId`) for final sign-off.
+186. **Automated Wave Summary**: Aggregate Subagent outputs into a concise 5-line Director summary before reporting to `@Sterling` (`AEGIS Sterling`).
+187. **Blocked-State Fast-Fail**: Require Subagents to emit `BLOCKED: <reason>` immediately instead of retrying failing commands >2 times.
+188. **Cross-Repo Sync Lockstep**: Force `DIR-01` to verify `Server`, `Frontend`, `Web`, and `Aegis-Sterling` stay in sync on hierarchy/domain changes.
+189. **PR Review Quorum**: Require sign-off from `DIR-02` (Types), `DIR-03` (Tests), and `DIR-04` (Security) on high-risk diffs.
+190. **Subagent Pair-Programming Mode**: Pair an `implement` Subagent with a `verify` Subagent on critical `COMPLETED` deal/payment paths.
+191. **Graceful Subagent Timeout**: Bound long-running Subagent tasks and salvage partial progress into `session-handover`.
+192. **Swarm Board Hygiene**: Keep swarm briefs concise (<150 words) with explicit file paths and done criteria.
+193. **Zero-Duplicate Effort Guard**: Check active Subagent assignments before spawning a new Subagent for the same module.
+
+### O. Memory, Context & Learning Loop (194–206)
+194. **Department-Scoped Memory Shards**: Partition `.agents/memory/` by `departmentSlug` so `DIR-08` doesn't load `DIR-07` Postgres notes.
+195. **Automatic Learning Capture**: Auto-record every `aegis:fast` gate failure + fix into `learningLoop.ts` with `enforcedRuleId`.
+196. **Recency-Weighted Memory Retrieval**: Prioritize the last 30 days of `learningLoop` entries when briefing Subagents.
+197. **Canonical File-Slice Caching**: Cache `git grep -n` symbol locations per session to avoid redundant repo scans.
+198. **Negative-Constraint Memory**: Store "what NOT to do" anti-patterns (e.g., `TURING-DEV-SERVER-BAN-013`, inline `style={{}}`) per department.
+199. **Session Handover Auto-Diff**: Include exact `git status --short` and failing/passing gate counts in every handover.
+200. **Cross-Session Subagent Warmup**: Inject top 3 relevant `learningLoop` patterns into each Subagent's initial prompt.
+201. **Stale Memory Pruning**: Archive or compact `learningLoop` entries older than 90 days that haven't recurred.
+202. **Symbol-Level Context Budget**: Cap Subagent file reads to `<150` lines per slice (`efficient_code_reading`).
+203. **Error-to-Rule Lookup Table**: Map common `tsc` and `vitest` errors directly to `AEG-XXX` / `TURING-XXX` rules.
+204. **Decision Log (`ADR`) Linking**: Link every `DIR-01` architectural decision in `Aegis-Sterling/.agents/` to its implementing commit SHA.
+205. **Zero-Hallucination File Verification**: Require Subagents to verify file paths exist before citing them in handover notes.
+206. **Shared Glossary Enforcement**: Enforce `1-12-108 Mesh` modern CS terminology across all memory entries (`AEG-047`).
+
+### P. Execution Speed & Parallelism (207–219)
+207. **Parallel Batching Enforcer**: Batch independent `read_file` and `run_command` calls in a single turn (`TURING-LAW-000`).
+208. **Targeted Vitest-First Loop**: Run `npx vitest run <file.test.ts>` (<2s) during Subagent iteration; defer full `aegis:fast` to final verification.
+209. **Incremental `tsc --noEmit` Caching**: Use `--incremental` / `.tsbuildinfo` for sub-second typecheck feedback.
+210. **Changed-Files-Only Gate Default**: Run `aegis:limits -- --changed` during active development; reserve full-repo scan for pre-merge.
+211. **Tiered Model Cost/Speed Routing**: Route trivial/read-only Subagent scans to `flash_lite`, standard edits to `flash`, and architecture/security to `pro`.
+212. **Early-Exit Gate Pipeline**: Abort `aegis:fast` immediately if `aegis:strict` or `aegis:v7` detects a blocking violation.
+213. **AST-Free Fast Regex Pre-Check**: Run fast regex pre-filters for `any`, `console.log`, and `style={{}}` before invoking heavier AST parsers.
+214. **Parallel Repo Scanning**: Scan `Server`, `Frontend`, `Web`, `Mobile`, and `Aegis-Sterling` concurrently in `worker_threads` or parallel processes.
+215. **Skip Unchanged Workspaces**: Skip `typecheck` and `vitest` for repos with 0 changed files in `git diff`.
+216. **Pre-Computed Roster Index**: Export pre-indexed `Map`s (`DIRECTOR_BY_ID`, `SUBAGENT_BY_NAME`) in `aegisTeamRoster.ts` for O(1) lookups.
+217. **Compact Prompt Templates**: Strip boilerplate from Subagent briefs to reduce input token latency by >30%.
+218. **Background Subagent Streaming**: Launch independent research/audit Subagents in parallel and process results reactively.
+219. **Sub-15s `aegis:fast` SLA**: Enforce a `<15s` p95 runtime budget on `npm run aegis:fast` across the monorepo.
+
+### Q. Governance, Telemetry & Enforcement (220–231)
+220. **Roster Completeness Gate**: Enforce `12` Directors + `108` Subagents = `120` unique agents in `aegis:fast` / `aegisTeamRoster.test.ts`.
+221. **Mandatory `modelTier` Audit**: Fail roster tests if any Director lacks an explicit `modelTier`.
+222. **350-Line Ceiling on Registry Files**: Enforce `AEG-042` (`<350` lines) on all `Aegis-Sterling/registry/*.ts` files.
+223. **Director-to-Subagent Ratio Lock**: Enforce exactly `9` Subagents per Director (`1-12-108 Mesh` invariant).
+224. **Rule Citation Completeness**: Verify every gate output in `Aegis-Sterling/engines/orchestrator/` cites an `AEG-XXX` or `TURING-XXX` code.
+225. **Agent Readiness Scorecard**: Add `getAegisTeamReadiness()` to report missing `modelTier`s, empty skills, or unmapped domains.
+226. **Zero-`any` in AEGIS Core**: Enforce `aegis:v7` zero-`any` and zero-`@ts-ignore` across `Aegis-Sterling/registry/` and `engines/`.
+227. **Audit Trail for Team Mutations**: Log any changes to `aegisDirectors.ts` or `aegisSubagents.ts` in `Aegis-Sterling/.agents/`.
+228. **Automated Orphan-Subagent Check**: Fail if any Subagent in `aegisSubagents.ts` references an invalid `directorId`.
+229. **Department Scope Uniqueness**: Verify no two Directors claim identical `departmentSlug` or `departmentId`.
+230. **AEGIS Self-Healing Check**: Run `Aegis-Sterling/registry/*.test.ts` automatically whenever `registry/` files are modified.
+231. **V7.0 Mesh Readiness Badge**: Surface live `120/120 Agents Ready` + `aegis:fast` pass status in AEGIS UI (`:3333`).
