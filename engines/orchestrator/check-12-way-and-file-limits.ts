@@ -5,6 +5,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { auditAtomicBarrelFolder } from '../../protocols/wilkes12Way/atomicFolderBarrel.protocol.ts';
 
@@ -183,26 +184,69 @@ export function resolveTargets(argv: string[]): string[] {
   return [cwd];
 }
 
+function getChangedSourceFiles(targetRoot: string): string[] {
+  try {
+    const tracked = execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', 'HEAD'], {
+      cwd: targetRoot,
+      encoding: 'utf8',
+    });
+    const untracked = execFileSync('git', ['ls-files', '--others', '--exclude-standard'], {
+      cwd: targetRoot,
+      encoding: 'utf8',
+    });
+    const rels = new Set(
+      `${tracked}\n${untracked}`
+        .split(/\r?\n/)
+        .map(s => s.trim())
+        .filter(Boolean)
+    );
+    return [...rels]
+      .filter(rel => /\.(ts|tsx|js|jsx)$/.test(rel) && !/\.(test|spec)\./.test(rel))
+      .map(rel => path.join(targetRoot, rel))
+      .filter(abs => fs.existsSync(abs));
+  } catch {
+    return [];
+  }
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const targets = resolveTargets(process.argv.slice(2));
+  const args = process.argv.slice(2);
+  const changedOnly = args.includes('--changed');
+  const targets = resolveTargets(args);
   let totalFiles = 0;
   let totalOversized = 0;
 
-  for (const target of targets) {
-    const result = auditFileLimits(target);
-    totalFiles += result.total;
-    totalOversized += result.oversizedCount;
-    auditTwelveWayInventory(target);
-    const atomicMatrixDir = path.join(target, 'src', 'aegis-protocols', 'canonical-108-divisions-matrix');
-    if (fs.existsSync(atomicMatrixDir)) {
-      const atomic = auditAtomicBarrelFolder(atomicMatrixDir);
-      console.log(
-        `\n🧬 [Atomic Folder & Barrel Protocol] canonical-108-divisions-matrix: ${atomic.totalFoldersAudited} folders, ${atomic.totalFilesAudited} files (max=${atomic.maxLinesObserved} lines <= 150 leaf target, valid=${atomic.valid})`
-      );
-      if (!atomic.valid) process.exitCode = 1;
+  if (changedOnly) {
+    for (const target of targets) {
+      const changed = getChangedSourceFiles(target);
+      totalFiles += changed.length;
+      for (const file of changed) {
+        const lines = getLinesCount(file);
+        if (lines > MAX_LINES) {
+          totalOversized++;
+          console.error(`❌ [AEG-042] ${path.relative(target, file)} (${lines} lines > ${MAX_LINES})`);
+        }
+      }
     }
-  }
+    console.log(`⚡ [AEGIS Limits --changed] Repos: ${targets.length} | Changed Files: ${totalFiles} | Oversized (>350 lines): ${totalOversized}`);
+    if (totalOversized > 0) process.exitCode = 1;
+  } else {
+    for (const target of targets) {
+      const result = auditFileLimits(target);
+      totalFiles += result.total;
+      totalOversized += result.oversizedCount;
+      auditTwelveWayInventory(target);
+      const atomicMatrixDir = path.join(target, 'src', 'aegis-protocols', 'canonical-108-divisions-matrix');
+      if (fs.existsSync(atomicMatrixDir)) {
+        const atomic = auditAtomicBarrelFolder(atomicMatrixDir);
+        console.log(
+          `\n🧬 [Atomic Folder & Barrel Protocol] canonical-108-divisions-matrix: ${atomic.totalFoldersAudited} folders, ${atomic.totalFilesAudited} files (max=${atomic.maxLinesObserved} lines <= 150 leaf target, valid=${atomic.valid})`
+        );
+        if (!atomic.valid) process.exitCode = 1;
+      }
+    }
 
-  console.log(`\n📊 [AEGIS Limits Aggregate] Repos: ${targets.length} | Total Files: ${totalFiles} | Oversized (>350 lines): ${totalOversized}`);
-  if (totalOversized > 0) process.exitCode = 1;
+    console.log(`\n📊 [AEGIS Limits Aggregate] Repos: ${targets.length} | Total Files: ${totalFiles} | Oversized (>350 lines): ${totalOversized}`);
+    if (totalOversized > 0) process.exitCode = 1;
+  }
 }
