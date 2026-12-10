@@ -47,10 +47,10 @@ export function evaluateCreditAndSpeedBudget(context: PromptEvaluationContext): 
   };
 }
 
-/** Validate that only allowed context triad names are used */
+/** Validate that only registered 12-Context Sovereign Cap names are used */
 export function validateContextTriad(contextNames: string[]): { valid: boolean; unauthorized: string[] } {
   const unauthorized = contextNames.filter(name => !CONTEXT_SET.has(name));
-  return { valid: unauthorized.length === 0 && contextNames.length <= 3, unauthorized };
+  return { valid: unauthorized.length === 0 && contextNames.length <= 12, unauthorized };
 }
 
 /** File line‑count compliance check */

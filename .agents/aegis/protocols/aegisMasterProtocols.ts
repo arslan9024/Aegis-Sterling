@@ -59,9 +59,9 @@ export const AEGIS_42_PROTOCOLS: Record<`AEG-${string}`, AegisProtocolRule> = {
     departmentCode: 'WC-EXE',
     orchestrationDomain: 'Executive System',
     ruleDefinition:
-      'Enforce the Context Triad boundary: restricted strictly to Theme + Language + Currency variations.',
+      'Enforce the 12-Context Sovereign Cap (4 active: ThemeContext, LanguageContext, CurrencyContext, AuthSessionContext; 8 open) and Zero Server-Data Rule.',
     executionTrigger: 'Context Node Injection',
-    validationCriteria: 'Total global React Context count must remain equal to exactly 3.',
+    validationCriteria: 'Total global React Context count must not exceed 12, and all contexts must be registered.',
     verificationTarget: 'software_docs/ARCHITECTURE_OVERVIEW.md',
   },
   'AEG-004': {
@@ -565,10 +565,10 @@ export function enforceProtocolGuard(options: {
 }): { pass: boolean; violations: string[] } {
   const violations: string[] = [];
 
-  // AEG-003: Context Triad Check
-  if (options.contextCount !== undefined && options.contextCount > 3) {
+  // AEG-003: 12-Context Sovereign Cap Check
+  if (options.contextCount !== undefined && options.contextCount > 12) {
     violations.push(
-      'Violation [AEG-003]: Global React Context count exceeds strictly allowed Triad (Theme, Language, Currency). Use Redux Toolkit instead.'
+      'Violation [AEG-003]: Global React Context count exceeds 12-Context Sovereign Cap. Use TanStack Query or Redux Toolkit instead.'
     );
   }
 

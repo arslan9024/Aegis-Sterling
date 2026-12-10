@@ -224,14 +224,14 @@ export class TuringOrchestratorCore {
   }
 
   /**
-   * Validate that only allowed Context Triad names (Theme, Language, Currency) are used.
+   * Validate that only registered 12-Context Sovereign Cap names are used (max 12).
    * @see AEG-003
    * @see AEG-041
    */
   public validateContextTriad(contextNames: string[]): { valid: boolean; unauthorized: string[] } {
     const allowed = new Set<string>(ALLOWED_CONTEXT_TRIAD);
     const unauthorized = contextNames.filter(name => !allowed.has(name));
-    return { valid: unauthorized.length === 0 && contextNames.length <= 3, unauthorized };
+    return { valid: unauthorized.length === 0 && contextNames.length <= 12, unauthorized };
   }
 
   /**

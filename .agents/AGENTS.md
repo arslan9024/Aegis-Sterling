@@ -68,7 +68,7 @@
 
 - `.agents/aegis.agent.json` — Sovereign Orchestrator runtime definition (`V5.0.0`)
 - `.agents/orchestrator/policy.json` & `.agents/orchestrator/aegis-engine.js` — Policy & CLI (`npm run aegis:health`, `aegis:squads`, `aegis:dedup`)
-- `.agents/aegis/core-loop/turingOrchestrator.ts` — Enforces `TURING-LAW-000` (Credit/Speed), `AEG-003`/`041` (Context Triad), and `AEG-012` (DLD/Ejari idempotency)
+- `.agents/aegis/core-loop/turingOrchestrator.ts` — Enforces `TURING-LAW-000` (Credit/Speed), `AEG-003`/`041` (12-Context Sovereign Cap: 4 Active / 8 Open), and `AEG-012` (DLD/Ejari idempotency)
 - `.agents/aegis/protocols/` — The 5 V5.0 CSV Protocol Matrices (`AEG-001`–`AEG-042`), `ZERO_CONTEXT_OVERCROWDING_MATRIX.md`, and `leaderboardXpHooks.ts` (`AEG-037`–`039`)
 
 ---
@@ -97,7 +97,7 @@
 
 ## 4. Mandatory AEGIS V5.0 Engineering Laws (`AEG-001` – `AEG-042`)
 
-1. **PROMETHEUS (`AEG-001`–`009`):** Right-Sidebar-only Explorer, Context Triad (`Theme`, `Language`, `Currency`), Level 5 RBAC, native RTL (`dir="rtl"`), filter cache, 12-Way co-location, White Caves Red (`#EF4444`).
+1. **PROMETHEUS (`AEG-001`–`009`):** Right-Sidebar-only Explorer, 12-Context Sovereign Cap (`Theme`, `Language`, `Currency`, `AuthSession` + 8 Open), Level 5 RBAC, native RTL (`dir="rtl"`), filter cache, 12-Way co-location, White Caves Red (`#EF4444`).
 2. **TURING (`AEG-010`–`017`):** Zero-runtime CSS variables, 1500ms gov API timeouts, idempotent DLD/Ejari keys, Redux Toolkit slices, relational Prisma models, Husky secret scan, unit door masking.
 3. **PHOENIX (`AEG-018`–`025`):** Secret abstraction, streaming shells, strict `tsc --noEmit`, Vitest assertions, Playwright LTR/RTL E2E, stateless DLD parsing.
 4. **VALKYRIE (`AEG-026`–`033`):** Static DLD PDF overlays, 90/60/30-day Ejari alerts, 5% UAE FTA VAT + 9% corporate tax reserves, sequential receipts, Zoho Books sync, immutable `COMPLETED` deals.

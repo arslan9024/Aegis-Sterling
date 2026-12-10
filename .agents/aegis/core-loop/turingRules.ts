@@ -108,24 +108,25 @@ export function getDefaultRules(): TuringAuditRule[] {
     },
     {
       id: 'AEG-041',
-      name: 'Zero Context Overcrowding & Context Triad Enforcement',
+      name: 'Zero Context Overcrowding & 12-Context Sovereign Cap',
       description:
-        'Halt any context generation requests attempting to introduce custom transactional variables outside Theme, Language, and Currency.',
+        'Enforce the 12-Context Sovereign Cap (4 active: ThemeContext, LanguageContext, CurrencyContext, AuthSessionContext; 8 open) and Zero Server-Data Rule (raw DB lists belong in TanStack Query / Redux Toolkit).',
       check: ctx => {
         const text = ctx.promptText.toLowerCase();
         const createsContext =
           text.includes('createcontext') ||
           text.includes('new react context') ||
           text.includes('transactional context');
-        const isTriadOnly =
+        const isRegisteredContext =
           text.includes('themecontext') ||
           text.includes('languagecontext') ||
-          text.includes('currencycontext');
-        if (createsContext && !isTriadOnly) {
+          text.includes('currencycontext') ||
+          text.includes('authsessioncontext');
+        if (createsContext && !isRegisteredContext) {
           return {
             valid: false,
             message:
-              'Violation [AEG-003/AEG-041]: Custom transactional React Context nodes are forbidden. Use Redux Toolkit slices.',
+              'Violation [AEG-003/AEG-041]: Unregistered or server-data React Contexts are forbidden (12-Context Sovereign Cap: 4 Active / 8 Open). Use TanStack Query or Redux Toolkit.',
           };
         }
         return { valid: true };

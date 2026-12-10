@@ -38,15 +38,22 @@ export const AEGIS_PROTOCOL_TS_MODULES = [
 ] as const;
 
 /**
- * Strict Context Triad boundary (Theme, Language, Currency).
+ * 12-Context Sovereign Cap (4 Active / 8 Open).
+ * Slots 1-4: ThemeContext, LanguageContext, CurrencyContext, AuthSessionContext.
+ * Slots 5-12: [OPEN] — unassigned until explicitly approved by the Managing Director.
  * @see AEG-003
  * @see AEG-041
  */
+export const MAX_SOVEREIGN_CONTEXTS = 12 as const;
+
 export const ALLOWED_CONTEXT_TRIAD = [
   'ThemeContext',
   'LanguageContext',
   'CurrencyContext',
+  'AuthSessionContext',
 ] as const;
+
+export const ALLOWED_SOVEREIGN_CONTEXTS = ALLOWED_CONTEXT_TRIAD;
 
 /**
  * Supreme Laws V5.1 Codification IDs
