@@ -99,7 +99,7 @@ export function evaluateEcosystemReadiness(root: string = WORKSPACE_ROOT): Ecosy
       passed: schemaContent.includes('model DepartmentAccess') && schemaContent.includes('model RoleAssignment'),
     },
     {
-      label: 'Bhakti 1-12-108 repeating fractal formula protocol',
+      label: '1-12-108 Mesh repeating fractal formula protocol',
       passed: fs.existsSync(path.join(root, 'Aegis-Sterling', 'protocols', 'bhakti')),
     },
     {

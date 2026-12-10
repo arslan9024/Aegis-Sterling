@@ -54,7 +54,7 @@ export function runHealth(options: { json?: boolean } = {}) {
     `✅ V5.1 Typed Protocol Rules Active: ${protocolRules.length}/42 (${protocolRules[0]?.ruleId}–${protocolRules[protocolRules.length - 1]?.ruleId})`
   );
   console.log(
-    `✅ Bhakti Fractal Matrix: 1 MD -> ${cap.DIRECTOR} Dir -> ${cap.MANAGER} Mgr -> ${cap.ASSISTANT_MANAGER} AM -> ${cap.SUPERVISOR} Sup (Fixed=${bhaktiMatrix.fixedSeatsTotal} + Manual Teams/Employees)`
+    `✅ 1-12-108 Mesh: 1 MD -> ${cap.DIRECTOR} Dir -> ${cap.MANAGER} Mgr -> ${cap.ASSISTANT_MANAGER} AM -> ${cap.SUPERVISOR} Sup (Fixed=${bhaktiMatrix.fixedSeatsTotal} + Manual Teams/Employees)`
   );
   console.log('=== Aegis Health Summary: PASS ===\n');
 
@@ -156,7 +156,7 @@ export function runSquads() {
   console.log(`🏛️ [Track 1 — Engineering] ${engDepts.length} Departments | ${totalEngNodes} Engineering Nodes`);
   console.log(`💼 [Track 2 — Zoe Business] ${zoeManagersCount} Managers | ${zoeSupervisorsCount} Supervisors`);
   console.log(
-    `🔱 [Bhakti 1-12-108 Repeating Fractal] 1 MD | ${cap.DIRECTOR} Dir | ${cap.MANAGER} Mgr | ${cap.ASSISTANT_MANAGER} AM | ${cap.SUPERVISOR} Sup (Stop Boundary -> Manual CRUD Teams/Employees)`
+    `🔱 [1-12-108 Mesh] 1 MD | ${cap.DIRECTOR} Dir | ${cap.MANAGER} Mgr | ${cap.ASSISTANT_MANAGER} AM | ${cap.SUPERVISOR} Sup (Stop Boundary -> Manual CRUD Teams/Employees)`
   );
   const aegisTeam = getAegisTeamSummary();
   const learningLog = loadLearningLog();
