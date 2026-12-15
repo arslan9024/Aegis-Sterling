@@ -6,9 +6,9 @@ description: "Coding standards, operational procedures, and engineering rules fo
 # Department 12: Defensive Coding, SQA & Automated End-to-End Testing
 
 > **Framework:** White Caves Engineering Matrix V2 (1-12-108 Software Core)  
-> **Protocol:** Bhakti 1-12-108  
+> **Protocol:** Sovereign Mesh Topology (1-12-108 Mesh)  
 > **Director:** `@Rachel_QA` — Principal Software Quality Assurance Architect  
-> **Tech Stack:** Vitest, Playwright, TypeScript, Testing Library, MSW (Mock Service Worker)  
+> **Tech Stack:** Vitest (3-Tier Pipeline), Playwright, TypeScript, Testing Library, MSW (Mock Service Worker)  
 
 ---
 
@@ -52,16 +52,35 @@ description: "Coding standards, operational procedures, and engineering rules fo
 
 ---
 
+## Clean-Context QA Reviewer Gate (Mandatory Pre-Merge)
+
+Every frontend/backend PR or wave MUST trigger a clean-context QA verification pass (`@Rachel_QA` / `@Nina_QA` / `@Nadia_QA`) that **only inspects** without modifying production code:
+1. **Diff & Boundary Audit**: Inspect `git diff` for `AEG-042` (`< 350` lines/file), `AEG-046` (OOP vs Pure `*.fp.ts` separation), and zero `any` / `@ts-ignore`.
+2. **`AEG-043-P` Masking Audit**: Verify zero leaked `doorNumber`, `plotNumber`, `sdNumber`, `municipalityNo`, `dewaPremiseNo`, or owner contacts in fixtures, snapshots, SSR HTML, or logs.
+3. **3-Tier Test Execution**:
+   - `npm run test:fast` — Core unit & `*.fp.ts` tests (`--pool=forks`, node env, `< 45s` feedback)
+   - `npm test` — Full unit + component suite (`jsdom` for `*.tsx`, `node` for `*.fp.ts`)
+   - `npm run test:stress` — Heavy fuzz/stress suites (isolated from rapid UI pushes)
+   - `npm run test:e2e` — Playwright smoke specs (`e2e/`)
+
+---
+
 ## Standard Operating Procedures
 
-### Full Test Suite
+### Tier 1: Fast Unit & Pure FP Suite (< 45s)
 ```bash
-npx vitest run
+npm run test:fast
 ```
 
-### E2E Tests
+### Tier 2: Full Unit & Component Suite
 ```bash
-npx playwright test
+npm test
+```
+
+### Tier 3: Stress & E2E Smoke Suites
+```bash
+npm run test:stress
+npm run test:e2e
 ```
 
 ### Coverage Report
