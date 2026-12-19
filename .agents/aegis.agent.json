@@ -394,11 +394,35 @@
       ]
     },
     "zoeAiCorporateWorkforce": {
-      "description": "White Caves Corporate Real Estate Brokerage Business Assistants",
+      "description": "White Caves Corporate Real Estate Brokerage Business Assistants — Dual Business Activities: Leasing & Buying/Selling (Off-Plan Primary + Secondary Resale)",
       "rootFolder": ".agents/zoe-business-assistants",
       "uiHubFolder": "src/config/ai-command-center",
-      "protocol": "BHAKTI_1_12_108",
+      "protocol": "MESH_1_12_108",
       "executiveLeader": "@Zoe (Chief Operations Officer & Executive AI Partner)",
+      "buyingAndSellingActivitySplit": {
+        "OFF_PLAN_PRIMARY": {
+          "label": "Buying & Selling — Off-Plan Primary (Developer SPA & Oqood Registration)",
+          "floor": 6,
+          "departmentCode": "DEPT-05",
+          "divisionCode": "MGR-05-1",
+          "supervisorCode": "SUP-OP-06",
+          "supervisorName": "Claire Sinclair",
+          "actorId": "EMP-CLAIRE",
+          "trusteeGateRequired": false
+        },
+        "SECONDARY_RESALE": {
+          "label": "Buying & Selling — Secondary Resale (DLD Registration Trustee Transfer)",
+          "floor": 6,
+          "departmentCode": "DEPT-05",
+          "divisionCode": "MGR-05-3",
+          "supervisorCode": "SUP-SM-06",
+          "supervisorName": "Victoria Sterling",
+          "actorId": "EMP-VICTORIA",
+          "trusteeGateRequired": true,
+          "trusteeRecipientEmail": "info@sealra.com",
+          "trusteeChecklistCount": 9
+        }
+      },
       "departmentsCount": 12,
       "managersCount": 12,
       "supervisorsCount": 108,
@@ -406,12 +430,12 @@
       "departments": [
         {
           "code": "DEPT-01",
-          "name": "Luxury Sales & Brokerage",
+          "name": "Luxury Sales & Brokerage (Off-Plan Primary: Claire Sinclair SUP-OP-06 | Secondary Resale: Victoria Sterling SUP-SM-06)",
           "manager": "@Clara"
         },
         {
           "code": "DEPT-02",
-          "name": "Strategic Off-Plan Allocations",
+          "name": "Strategic Off-Plan Allocations (Developer SPA & Oqood Registration — SUP-OP-06 Claire Sinclair)",
           "manager": "@Zara"
         },
         {
@@ -456,7 +480,7 @@
         },
         {
           "code": "DEPT-11",
-          "name": "Conveyancing & Trustee Transfers",
+          "name": "Conveyancing & DLD Registration Trustee Transfers (1-9 Gate & info@sealra.com Dispatch — SUP-SM-06 Victoria Sterling)",
           "manager": "@Evangeline"
         },
         {
