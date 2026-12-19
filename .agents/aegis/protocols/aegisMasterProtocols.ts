@@ -549,6 +549,95 @@ export const AEGIS_42_PROTOCOLS: Record<`AEG-${string}`, AegisProtocolRule> = {
       'prisma/schema.prisma uses integer code fields + LandlordProfile relation; akoyaPmsCodec.fp.ts hydrates CRM & Public DTOs.',
     verificationTarget: 'White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts',
   },
+  'AEG-044': {
+    ruleId: 'AEG-044',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-INF',
+    orchestrationDomain: 'Cross-Repo Shared Contract Parity Law',
+    ruleDefinition:
+      'Keep shared/contracts/openapi.json and shared/contracts/ports.manifest.json byte-identical across Server, Frontend, Web, and Mobile via automated sync.',
+    executionTrigger: 'Pre-Commit & CI Contract Gate',
+    validationCriteria:
+      'sync-contracts.ts --check exits 0 with identical SHA-256 digests across all 4 app repos.',
+    verificationTarget: 'Aegis-Sterling/engines/orchestrator/sync-contracts.ts',
+  },
+  'AEG-045': {
+    ruleId: 'AEG-045',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-INF',
+    orchestrationDomain: 'Canonical Fixed Dev Port Registry Law',
+    ruleDefinition:
+      'Enforce canonical fixed ports (Server :5001, Frontend :3000, Web :3001, Aegis :3333, Mobile :8081) in ports.manifest.json across all repos.',
+    executionTrigger: 'Boot & Preflight Check',
+    validationCriteria: 'Zero port drift between AGENTS.md and ports.manifest.json.',
+    verificationTarget: 'ports.manifest.json',
+  },
+  'AEG-046': {
+    ruleId: 'AEG-046',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-SQA',
+    orchestrationDomain: 'Pure FP & OOP Paradigm Separation Law',
+    ruleDefinition:
+      'Isolate pure stateless logic into *.fp.ts modules (zero filesystem/network I/O, zero singleton imports) and stateful orchestration into *.service.ts classes.',
+    executionTrigger: 'Code Review & Static AST Audit',
+    validationCriteria: 'No *.fp.ts file mixes OOP class state or uninjected side effects.',
+    verificationTarget: 'Aegis-Sterling/engines/orchestrator/check-12-way-and-file-limits.ts',
+  },
+  'AEG-047': {
+    ruleId: 'AEG-047',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-SQA',
+    orchestrationDomain: 'Atomic Typecheck-First, Modern CS Naming & Zero-Replit Hygiene',
+    ruleDefinition:
+      'Verify DTOs/contracts before writing, run typecheck after every TS/TSX edit, ban mythology/esoteric naming, and enforce zero Replit artifacts across all repos.',
+    executionTrigger: 'Pre-Commit & AEGIS Health Gate',
+    validationCriteria: 'Zero @ts-ignore/@ts-nocheck, zero Replit artifacts, zero typecheck errors.',
+    verificationTarget: 'AGENTS.md',
+  },
+  'AEG-048': {
+    ruleId: 'AEG-048',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-INF',
+    orchestrationDomain: 'Offline-First Mobile Sync Idempotency Law',
+    ruleDefinition:
+      'Attach deterministic idempotency keys and bounded exponential retry backoff constants to every offline mobile viewing/lead mutation.',
+    executionTrigger: 'Mobile Offline Queue Flush',
+    validationCriteria: 'offlineSync.service.ts & viewingSync.service.ts emit idempotency keys with bounded retries.',
+    verificationTarget: 'White-Caves-Mobile/src/services/offlineSync.service.ts',
+  },
+  'AEG-049': {
+    ruleId: 'AEG-049',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-LMS',
+    orchestrationDomain: 'UAE DLD/Ejari Statutory Resilience & Deal Immutability Law',
+    ruleDefinition:
+      'Enforce 1500ms timeouts and idempotency keys on external UAE gov APIs and treat COMPLETED deals as strictly immutable.',
+    executionTrigger: 'DLD/Ejari Sync & Deal Mutation',
+    validationCriteria: 'All DLD/Ejari clients enforce 1500ms timeout and immutable COMPLETED guards.',
+    verificationTarget: 'White-Caves-Server/server/services/',
+  },
+  'AEG-050': {
+    ruleId: 'AEG-050',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-EXE',
+    orchestrationDomain: 'Single-Source 1-12-108 Mesh Ontology Synchronization Law',
+    ruleDefinition:
+      'Propagate all 1-12-108 Mesh seats, open positions, and supervisor chains from a single canonical source across DMS, ERMS, TMS, and public /careers.',
+    executionTrigger: 'Org / Task / Career Update',
+    validationCriteria: 'Every TMS task records one accountable SUP-XX-Y-ZZ-W actor with auto-derived chain.',
+    verificationTarget: 'White-Caves-Server/prisma/schema.prisma',
+  },
+  'AEG-051': {
+    ruleId: 'AEG-051',
+    pillar: 'APOCALYPSE',
+    departmentCode: 'WC-SEC',
+    orchestrationDomain: '3-Tier Need-to-Know & Fail-Closed Allowlist Law',
+    ruleDefinition:
+      'Every API endpoint and SSR loader declares PUBLIC | INTERNAL | CONFIDENTIAL, emits X-Data-Classification, and projects responses through fail-closed *.fp.ts allowlist DTOs.',
+    executionTrigger: 'API Response & SSR Loader Gate',
+    validationCriteria: 'X-Data-Classification header present and non-allowlisted fields stripped.',
+    verificationTarget: 'White-Caves-Server/server/middleware/',
+  },
 };
 
 /**

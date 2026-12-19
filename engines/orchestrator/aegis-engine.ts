@@ -34,7 +34,7 @@ export function runHealth(options: { json?: boolean } = {}) {
     console.log(JSON.stringify(status, null, 2));
     return status;
   }
-  console.log('🛡️ [AEGIS Health] Executing V5.1 governance, policy, and protocol matrix audit...');
+  console.log('🛡️ [AEGIS Health] Executing V6.0 governance, policy, and protocol matrix audit...');
   const policy = loadPolicy();
   const protocolRules = loadProtocolRules();
   const bhaktiMatrix = computeFixedOrgMatrix();
@@ -51,7 +51,7 @@ export function runHealth(options: { json?: boolean } = {}) {
     Object.keys(policy.deduplicationAndOptimizationEngine?.continuousAutopilotPillars ?? {}).join(', ')
   );
   console.log(
-    `✅ V5.1 Typed Protocol Rules Active: ${protocolRules.length}/42 (${protocolRules[0]?.ruleId}–${protocolRules[protocolRules.length - 1]?.ruleId})`
+    `✅ V6.0 Typed Protocol Rules Active: ${protocolRules.length}/51 (${protocolRules[0]?.ruleId}–${protocolRules[protocolRules.length - 1]?.ruleId})`
   );
   console.log(
     `✅ 1-12-108 Mesh: 1 MD -> ${cap.DIRECTOR} Dir -> ${cap.MANAGER} Mgr -> ${cap.ASSISTANT_MANAGER} AM -> ${cap.SUPERVISOR} Sup (Fixed=${bhaktiMatrix.fixedSeatsTotal} + Manual Teams/Employees)`
@@ -88,7 +88,7 @@ export function runScanner(targets?: string[]) {
 
 export function runDedup() {
   console.log('🧹 [AEGIS Dedup] Auditing repos for forbidden loose root folders (TURING-ROOT-007)...');
-  const repos = ['White-Caves-Frontend', 'White-Caves-Server', 'White-Caves-Web', 'Aegis-Sterling'];
+  const repos = ['White-Caves-Frontend', 'White-Caves-Server', 'White-Caves-Web', 'White-Caves-Mobile', 'Aegis-Sterling'];
   const ghostFolders: string[] = [];
 
   for (const repo of repos) {
