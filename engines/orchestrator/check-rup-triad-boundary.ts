@@ -6,7 +6,7 @@ import {
   type MemberRupTriadAudit,
 } from './domainBoundary.constants.ts';
 
-const AEGIS_ROOT = path.resolve(import.meta.dirname, '..', '..');
+import { AEGIS_ROOT } from './gateTargets.constants.ts';
 
 function collectJson(dir: string, filterFn: (name: string) => boolean): string[] {
   if (!fs.existsSync(dir)) return [];

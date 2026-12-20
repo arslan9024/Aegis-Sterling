@@ -5,7 +5,7 @@ import {
   getSubagentsForDirector,
 } from '../../registry/aegisTeamRoster.ts';
 
-const AEGIS_ROOT = path.resolve(import.meta.dirname, '..', '..');
+import { AEGIS_ROOT } from './gateTargets.constants.ts';
 
 function cleanName(handle: string): string {
   return handle.replace(/^@/, '');

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const AEGIS_ROOT = path.resolve(import.meta.dirname, '..', '..');
+import { AEGIS_ROOT } from './gateTargets.constants.ts';
 const ZOE_ROOT = path.join(AEGIS_ROOT, '.agents', 'zoe-business-assistants');
 
 function collectFiles(dir: string): string[] {
