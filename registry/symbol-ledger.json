@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T14:20:26.128Z",
+  "generatedAt": "2026-12-20T14:25:46.484Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16560,
+  "totalSymbols": 16555,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -908,56 +908,6 @@
       "line": 1008,
       "hash": "7378c97162ff",
       "signature": "export getDivisionDepartmentByCode"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts#BHAKTI_CANONICAL_BUILDING",
-      "name": "BHAKTI_CANONICAL_BUILDING",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts",
-      "line": 18,
-      "hash": "236ba94ba199",
-      "signature": "export BHAKTI_CANONICAL_BUILDING"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts#validateBhaktiRatio",
-      "name": "validateBhaktiRatio",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts",
-      "line": 138,
-      "hash": "c8ce88865c01",
-      "signature": "validateBhaktiRatio(departmentsCount: number,managersCount: number)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts#computeRecursiveScale",
-      "name": "computeRecursiveScale",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts",
-      "line": 142,
-      "hash": "cddbb1f8724a",
-      "signature": "computeRecursiveScale(leaderCount: number,depth: number)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/scaffoldTwelveWayModule.ts#scaffoldTwelveWayModule",
-      "name": "scaffoldTwelveWayModule",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/.agents/scripts/scaffoldTwelveWayModule.ts",
-      "line": 16,
-      "hash": "f47ed0461790",
-      "signature": "scaffoldTwelveWayModule(options: ScaffoldOptions)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/verifySchemaParity.ts#verifySchemaParity",
-      "name": "verifySchemaParity",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/.agents/scripts/verifySchemaParity.ts",
-      "line": 20,
-      "hash": "8de1571cacc1",
-      "signature": "verifySchemaParity(targetRoots: string[] = ['src/components/crm', 'prisma'])"
     },
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/subagent-registry-108.ts#AEGIS_SUBAGENT_REGISTRY_108",
@@ -48075,7 +48025,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaPoolAccountsConfig.ts",
-      "line": 127,
+      "line": 132,
       "hash": "52811eb658be",
       "signature": "syncPoolAccountFromPolicy(policy: Pick<\n    FleetSimPolicyRecord,\n    'simIndex' | 'simId' | 'sessionId' | 'displayName' | 'roleTier'\n  >,opts?: { phoneNumber?: string; configPath?: string })"
     },
@@ -48085,7 +48035,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaPoolAccountsConfig.ts",
-      "line": 182,
+      "line": 187,
       "hash": "0e4cb31b2429",
       "signature": "removePoolAccountBySim(simIdOrIndex: string | number,opts?: { configPath?: string })"
     },
@@ -165668,46 +165618,6 @@
       "similarity": 1
     },
     {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts#BHAKTI_CANONICAL_BUILDING",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/engines/scripts/bhakti-recursive-engine.ts#BHAKTI_CANONICAL_BUILDING",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts#validateBhaktiRatio",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/engines/scripts/bhakti-recursive-engine.ts#validateBhaktiRatio",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/bhakti-recursive-engine.ts#computeRecursiveScale",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/engines/scripts/bhakti-recursive-engine.ts#computeRecursiveScale",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/scaffoldTwelveWayModule.ts#scaffoldTwelveWayModule",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/engines/scripts/scaffoldTwelveWayModule.ts#scaffoldTwelveWayModule",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/.agents/scripts/verifySchemaParity.ts#verifySchemaParity",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/engines/scripts/verifySchemaParity.ts#verifySchemaParity",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/.agents/subagent-registry-108.ts#getDepartmentById",
       "symbolB": "Aegis-Sterling:Aegis-Sterling/core/siddhanta/index.ts#getDepartmentById",
       "repoA": "Aegis-Sterling",
@@ -167610,6 +167520,46 @@
       "repoB": "White-Caves-Frontend",
       "reason": "ast-overlap",
       "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/auth/authCommon.ts#SUPERUSER_EMAIL",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/hooks/signIn/useSignIn.rules.ts#SUPERUSER_EMAIL",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/auth/authCommon.ts#getRouteParam",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/clients/clientCommon.ts#getRouteParam",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/auth/authCommon.ts#parseIsoDate",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/features/finance/financeEngineRecurringInvoice/financeEngineRecurringInvoice.logic.ts#parseIsoDate",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.25
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/clients/clientCrudController.ts#createClient",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmExtendedService.ts#createClient",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/clients/clientCrudController.ts#updateClient",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmExtendedService.ts#updateClient",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.14
     }
   ],
   "rupLinks": {}
