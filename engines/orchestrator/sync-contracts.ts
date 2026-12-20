@@ -19,7 +19,10 @@ const TARGET_REPOS = ['White-Caves-Frontend', 'White-Caves-Web', 'White-Caves-Mo
 const CONTRACT_PAIRS: ReadonlyArray<{ readonly sourceRel: string; readonly targets: ReadonlyArray<{ readonly repo: string; readonly rel: string }> }> = [
   {
     sourceRel: 'shared/contracts/openapi.json',
-    targets: TARGET_REPOS.map((repo) => ({ repo, rel: 'shared/contracts/openapi.json' })),
+    targets: [
+      ...TARGET_REPOS.map((repo) => ({ repo, rel: 'shared/contracts/openapi.json' })),
+      { repo: 'Aegis-Sterling', rel: 'shared/contracts/openapi.json' },
+    ],
   },
   {
     sourceRel: 'ports.manifest.json',
