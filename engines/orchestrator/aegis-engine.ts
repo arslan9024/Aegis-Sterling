@@ -16,6 +16,9 @@ import { runDispatch } from './aegis-dispatch.ts';
 import { runSkillsAudit } from './aegis-skills-audit.ts';
 import { runAstAudit } from './aegis-ast-analyzer.ts';
 import { runTuringIndex } from '../../../scripts/turingIndexer.fp.ts';
+import { buildAstSymbolLedger } from '../../src/governance/astLedger.fp.ts';
+import { computeLiveMetrics } from '../../src/telemetry/dynamicRegistryCounter.fp.ts';
+import { syncMarkdownTelemetry, checkStaleHardcodes } from '../../src/governance/markdownTelemetrySync.fp.ts';
 import './aegis-file-ops.ts';
 
 const WORKSPACE_ROOT = path.resolve(AEGIS_ROOT, '..');
@@ -65,6 +68,22 @@ export function runHealth(options: { json?: boolean } = {}) {
     console.error('❌ [AEGIS Health] Turing Verification Gate FAILED.');
     process.exitCode = 1;
     return { status: 'FAIL', policyVersion: policy.version, protocolRulesCount: protocolRules.length, bhaktiMatrix, ledger };
+  }
+
+  const astLedger = buildAstSymbolLedger(WORKSPACE_ROOT, true);
+  const liveMetrics = computeLiveMetrics(WORKSPACE_ROOT, astLedger, true);
+  const syncedDocs = syncMarkdownTelemetry(WORKSPACE_ROOT, liveMetrics);
+  const staleViolations = checkStaleHardcodes(WORKSPACE_ROOT);
+  console.log(
+    `✅ AST Symbol Ledger: ${astLedger.totalSymbols} symbols | ${astLedger.collisions.length} collisions | ${Object.keys(astLedger.rupLinks).length} RUP links`
+  );
+  console.log(
+    `✅ Live Metrics: ${liveMetrics.actors.totalAiAgents} AI actors | ${liveMetrics.codebase.totalFiles} files | synced=${syncedDocs.length} docs`
+  );
+  if (staleViolations.length > 0) {
+    console.error('❌ [AEGIS Health] AEG-059 Stale Hardcode Linter Gate FAILED:', staleViolations);
+    process.exitCode = 1;
+    return { status: 'FAIL', policyVersion: policy.version, protocolRulesCount: protocolRules.length, bhaktiMatrix, ledger, staleViolations };
   }
   console.log('=== Aegis Health Summary: PASS ===\n');
 

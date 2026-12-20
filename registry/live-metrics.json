@@ -1,0 +1,42 @@
+{
+  "version": "6.1.0",
+  "generatedAt": "2026-12-20T14:14:08.884Z",
+  "actors": {
+    "totalAiAgents": 266,
+    "aegisEngineeringDirectors": 12,
+    "aegisEngineeringSubagents": 133,
+    "zoeBusinessAssistants": 121,
+    "floorBreakdown": {
+      "Floor 00": 0,
+      "Floor 01": 0,
+      "Floor 02": 0,
+      "Floor 03": 0,
+      "Floor 04": 0,
+      "Floor 05": 0,
+      "Floor 06": 0,
+      "Floor 07": 0,
+      "Floor 08": 0,
+      "Floor 09": 0,
+      "Floor 10": 0,
+      "Floor 11": 0,
+      "Floor 12": 0,
+      "Floor 13": 0
+    }
+  },
+  "rupTriads": {
+    "totalActions": 492,
+    "domainObjects": 0,
+    "linkedSymbols": 0,
+    "unlinkedActions": 492
+  },
+  "codebase": {
+    "totalSymbols": 16558,
+    "totalFiles": 6897,
+    "oopServices": 798,
+    "fpModules": 1637,
+    "reactComponents": 2439,
+    "apiRoutes": 274,
+    "prismaModels": 143,
+    "collisions": 250
+  }
+}
