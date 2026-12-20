@@ -6,10 +6,13 @@ export const MONOREPO_ROOT = path.resolve(AEGIS_ROOT, '..');
 
 export const GOVERNED_FRONTEND_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'components', 'TopNavbar'),
-  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aegis'),
-  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'roster'),
-  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'formulas'),
-  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'sanctum-data'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'buyer'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'employee'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'landlord'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'seller'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'shared'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'tenant'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'admin'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'architecture-tree'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'aurora'),
