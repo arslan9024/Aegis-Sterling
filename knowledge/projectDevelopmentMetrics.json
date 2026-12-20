@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "law": "AEG-111",
+  "description": "Canonical Measurable Project Development Improvement ledger for White Caves ecosystem sessions.",
+  "targets": {
+    "serverServicesGovernedPct": 90,
+    "frontendFeaturesGovernedPct": 90,
+    "oversizedFiles": 0,
+    "gatesPassing": "15/15"
+  },
+  "snapshots": [
+    {
+      "sessionDate": "2026-12-20T11:00:00.000Z",
+      "label": "AEGIS-112 Baseline",
+      "commits": {
+        "White-Caves-Frontend": "e92db9841",
+        "White-Caves-Server": "fbec958",
+        "Aegis-Sterling": "ddd7a50",
+        "White-Caves-Web": "d262f8e",
+        "White-Caves-Mobile": "3c7956c"
+      },
+      "metrics": {
+        "governedFiles": 98,
+        "serverServicesGoverned": 10,
+        "serverServicesTotal": 64,
+        "serverServicesGovernedPct": 15.6,
+        "frontendFeaturesGoverned": 0,
+        "frontendFeaturesTotal": 19,
+        "frontendFeaturesGovernedPct": 0.0,
+        "governedTestFiles": 20,
+        "openApiPaths": 22,
+        "syncedRepos": 4,
+        "frontendTotalFiles": 6981,
+        "frontendOversizedFiles": 0,
+        "gatesPassing": "15/15",
+        "gateDurationMs": 2920
+      }
+    },
+    {
+      "sessionDate": "2026-12-20T11:32:00.000Z",
+      "label": "Guardrail Ratchet Wave 1 + Feature Bridge v2",
+      "commits": {
+        "White-Caves-Frontend": "c34b8c352",
+        "White-Caves-Server": "d5a1c10",
+        "Aegis-Sterling": "a1d25e2",
+        "White-Caves-Web": "6f8652c",
+        "White-Caves-Mobile": "50d3fa4"
+      },
+      "metrics": {
+        "governedFiles": 278,
+        "serverServicesGoverned": 52,
+        "serverServicesTotal": 64,
+        "serverServicesGovernedPct": 81.3,
+        "frontendFeaturesGoverned": 7,
+        "frontendFeaturesTotal": 19,
+        "frontendFeaturesGovernedPct": 36.8,
+        "governedTestFiles": 79,
+        "openApiPaths": 23,
+        "syncedRepos": 5,
+        "frontendTotalFiles": 6982,
+        "frontendOversizedFiles": 0,
+        "gatesPassing": "15/15",
+        "gateDurationMs": 6840
+      },
+      "deltas": {
+        "governedFilesPct": "+184%",
+        "serverServicesGovernedPts": "+65.7pp",
+        "frontendFeaturesGovernedPts": "+36.8pp",
+        "governedTestFilesPct": "+295%"
+      },
+      "highlights": [
+        "Added 32 gate-clean directories + remediated 17 quick-fix directories (AEG-062, AEG-064, AEG-074, AEG-075, AEG-085).",
+        "Shipped AEG-112 Feature Bridge v2 (PATCH /api/aegis/feature-bridge/:id + Director triage controls).",
+        "Updated sync-contracts.ts to auto-sync Aegis-Sterling/shared/contracts/openapi.json across all 5 repos."
+      ]
+    }
+  ]
+}
