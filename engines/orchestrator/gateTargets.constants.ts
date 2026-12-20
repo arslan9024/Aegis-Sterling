@@ -8,6 +8,8 @@ export const GOVERNED_FRONTEND_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'components', 'TopNavbar'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aegis'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'roster'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'formulas'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'sanctum-data'),
 ];
 
 export const GOVERNED_SERVER_DIRS: readonly string[] = [
@@ -16,6 +18,10 @@ export const GOVERNED_SERVER_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'tms'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'governance'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'rbac'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'dld'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'pricing'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'security'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'valuation'),
 ];
 
 export const GOVERNED_ALL_DIRS: readonly string[] = [

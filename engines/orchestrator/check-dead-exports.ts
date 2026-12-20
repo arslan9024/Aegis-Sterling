@@ -10,8 +10,18 @@ import {
 const EXPORT_RE = /export\s+(?:async\s+)?(?:function|const|class)\s+([A-Za-z_][A-Za-z0-9_]*)/g;
 
 const allFiles = collectSourceFiles(GOVERNED_FRONTEND_DIRS);
-const nonTestFiles = allFiles.filter(f => !isTestFile(f) && path.basename(f) !== 'index.ts');
-const corpus = allFiles.map(f => ({ file: f, content: fs.readFileSync(f, 'utf8') }));
+const consumerSearchFiles = collectSourceFiles([
+  ...GOVERNED_FRONTEND_DIRS,
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc'),
+]);
+const nonTestFiles = allFiles.filter(
+  f =>
+    !isTestFile(f) &&
+    path.basename(f) !== 'index.ts' &&
+    !f.endsWith('.formula.ts') &&
+    !f.includes('sanctum-data'),
+);
+const corpus = consumerSearchFiles.map(f => ({ file: f, content: fs.readFileSync(f, 'utf8') }));
 
 const orphans: string[] = [];
 let exportsChecked = 0;
