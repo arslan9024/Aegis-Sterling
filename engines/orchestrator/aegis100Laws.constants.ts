@@ -27,7 +27,7 @@ export const AEGIS_36_EXPANSION_LAWS: readonly AegisExpansionLaw[] = [
   { id: 'AEG-076', pillar: 'TypeSafety', title: 'No Math.random() in pure *.fp.ts', scope: 'FP_ONLY', pattern: /\bMath\.random\s*\(/ },
 
   // Pillar 3: React, UI & Brand Compliance (AEG-077..082)
-  { id: 'AEG-077', pillar: 'UI', title: 'No browser alert/confirm/prompt', scope: 'TSX_ONLY', pattern: /\b(?:window\.)?(?:alert|confirm|prompt)\s*\(/ },
+  { id: 'AEG-077', pillar: 'UI', title: 'No browser alert/confirm/prompt', scope: 'TSX_ONLY', pattern: /(?:window\.|(?<![.\w]))(?:alert|confirm|prompt)\s*\(/ },
   { id: 'AEG-078', pillar: 'UI', title: 'No inline style={{}} in TSX views', scope: 'TSX_ONLY', pattern: /\bstyle=\{\{/ },
   { id: 'AEG-079', pillar: 'UI', title: 'No <style> tags inside TSX', scope: 'TSX_ONLY', pattern: /<style[\s>]/ },
   { id: 'AEG-080', pillar: 'UI', title: 'No document.write or innerHTML =', scope: 'TSX_ONLY', pattern: /\b(?:document\.write|\.innerHTML\s*=)/ },

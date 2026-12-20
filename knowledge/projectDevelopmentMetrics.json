@@ -73,6 +73,46 @@
         "Shipped AEG-112 Feature Bridge v2 (PATCH /api/aegis/feature-bridge/:id + Director triage controls).",
         "Updated sync-contracts.ts to auto-sync Aegis-Sterling/shared/contracts/openapi.json across all 5 repos."
       ]
+    },
+    {
+      "sessionDate": "2026-12-20T11:58:00.000Z",
+      "label": "Guardrail Ratchet Wave 2 — 95.2% Ecosystem Governance",
+      "commits": {
+        "White-Caves-Frontend": "56adba945",
+        "White-Caves-Server": "ba45db8",
+        "Aegis-Sterling": "HEAD",
+        "White-Caves-Web": "fa51047",
+        "White-Caves-Mobile": "acffd85"
+      },
+      "metrics": {
+        "governedFiles": 584,
+        "serverServicesGoverned": 62,
+        "serverServicesTotal": 64,
+        "serverServicesGovernedPct": 96.9,
+        "frontendFeaturesGoverned": 17,
+        "frontendFeaturesTotal": 19,
+        "frontendFeaturesGovernedPct": 89.5,
+        "combinedEcosystemGovernedPct": 95.2,
+        "governedTestFiles": 173,
+        "openApiPaths": 51,
+        "syncedRepos": 5,
+        "frontendTotalFiles": 6991,
+        "frontendOversizedFiles": 0,
+        "gatesPassing": "15/15",
+        "gateDurationMs": 6058
+      },
+      "deltas": {
+        "governedFilesPct": "+110%",
+        "serverServicesGovernedPts": "+15.6pp",
+        "frontendFeaturesGovernedPts": "+52.7pp",
+        "governedTestFilesPct": "+119%"
+      },
+      "highlights": [
+        "Crossed 90% Server governance: remediated 10 server service dirs (daisy, linda, nadia, scheduling, staging, ai, deals, documents, leasing, nina) -> 62/64 (96.9%).",
+        "Pushed Frontend feature governance to 89.5%: remediated 10 feature dirs (aurora, auth, hr-offers, leads-dedupe, captain, profile, whatsapp, journeys, henry, server-status) -> 17/19.",
+        "Registered 28 missing API routes in canonical openapi.json (23 -> 51 paths) and synced byte-identically across all 5 repos.",
+        "Tightened AEG-077 regex in aegis100Laws.constants.ts to avoid false-positive on Firebase confirmationResult.confirm(otp)."
+      ]
     }
   ]
 }
