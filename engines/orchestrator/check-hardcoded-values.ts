@@ -35,6 +35,13 @@ function collectFiles(dir: string): string[] {
 const targetDirs = [
   path.join(AEGIS_ROOT, '.agents', 'zoe-business-assistants'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'components', 'TopNavbar'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aegis'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc', 'roster'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'sanctum'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'zoe'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'tms'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'governance'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'rbac'),
 ];
 
 const violations: string[] = [];

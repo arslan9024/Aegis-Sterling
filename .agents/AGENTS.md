@@ -141,3 +141,21 @@ All orchestration and task executions by **Aegis Sterling** are perpetually boun
 6. **Cross-Repo Modular Skills:** Centralized skill library under Aegis-Sterling/.agents/skills/ serving all specialized requirements across frontend, backend, mobile, and devops repositories.
 7. **Strict Team Separation & Dynamic ESM Zero-Hardcoded Protocol (`AEG-058`):** AEGIS Engineering (100% Male CS Greats) and Zoe's AICC-Sanctum (100% Female company AI employees) are strictly separated; every team member declares `ontology: { object, actor, action }`; all URLs, ports, routes, timeouts, and lookup tables live exclusively in `*.constants.*` / `*.data.*` and are imported dynamically via ESM; enforced automatically by `npm --prefix .. run aegis:gates` (`check-roster-separation.ts` + `check-hardcoded-values.ts`).
 8. **Single Source of Truth Law (`TURING-SSOT-021`):** Every roster, schema, port, route, and constant MUST have exactly one canonical SSOT (`Aegis-Sterling/registry/aegisTeamRoster.ts` for AEGIS; `sanctumRoster.names.json` + `.agents/zoe-business-assistants/` for Zoe; `White-Caves-Server/prisma/schema.prisma` for DB); all consumers import or generate from the SSOT with zero duplicate mirrors.
+9. **Mechanical Engineering Excellence Gates (`AEG-059`–`AEG-064`):** Enforced automatically on every `npm --prefix .. run aegis:gates` run via `gateTargets.constants.ts`:
+   - `AEG-059` (`check-dead-exports.ts`): Zero orphaned/unused exports in governed modules.
+   - `AEG-060` (`check-api-contract-parity.ts`): Every frontend `/api/...` call must match a registered path in `shared/contracts/openapi.json`.
+   - `AEG-061` (`check-silent-catches.ts`): Zero empty silent `catch {}` blocks in non-test source files.
+   - `AEG-062` (`check-test-coverage-gate.ts`): Every governed `*.fp.ts` module must have a co-located `*.test.ts` file.
+   - `AEG-063` (`check-import-boundaries.ts`): Strict one-way 12-Way layer imports (`fp` never imports React or OOP services; `constants`/`data` never import UI/hooks).
+   - `AEG-064` (`check-hygiene-ratchet.ts`): Zero `@ts-ignore`, `@ts-expect-error`, unsafe `as any`, or unticketed `TODO`s.
+10. **AEGIS-100 Sovereign Lawbook Expansion (`AEG-065`–`AEG-100`):** 36 additional single-pass laws defined in `aegis100Laws.constants.ts` and enforced by `check-aegis-100-laws.ts` across 6 pillars: Security (`AEG-065`–`070`), Type Safety & Determinism (`AEG-071`–`076`), React/UI/Brand (`AEG-077`–`082`), Async/Reliability (`AEG-083`–`088`), Clean Code (`AEG-089`–`094`), and Governance/Hygiene (`AEG-095`–`100`).
+11. **Velocity & Automation Laws (`AEG-101`–`AEG-105`):**
+    - `AEG-101` (`shared/contracts/result.types.ts` + `result.fp.ts`): Typed `AegisResult<T, E>` boundary contract (`ok`, `err`, `tryCatchAsync`, `unwrapOr`) for system I/O.
+    - `AEG-102` (`aegis:diff` / `aegis-diff-gate.ts`): Fast diff-aware pre-commit gate across all repos.
+    - `AEG-103` (`aegis:contracts:sync` / `aegis:contracts:check`): Automated OpenAPI & shared DTO synchronization.
+    - `AEG-104` (`aegis:scaffold` / `aegis-scaffold.ts`): 1-second 12-Way feature slice scaffolder compliant with all 105 AEGIS laws.
+    - `AEG-105` (`check-test-determinism.ts`): Zero-flake test determinism gate blocking `Math.random()`, live `fetch()`, and slow `>=1000ms` timers in unit tests.
+12. **Full-Cycle End-to-End Delivery Laws (`AEG-106`–`AEG-108` — Completing the 108-Law Sovereign Lawbook):**
+    - `AEG-106` (**Full Vertical-Slice Completion Law**): Every feature session MUST complete the full end-to-end cycle — **Ontology → DB/Prisma → I/O & API Contracts → Backend Logic (FP/OOP) → Frontend/GUI/TUI → Live Verification** — before reporting "done". Partial-layer delivery is forbidden; if blocked externally, report the exact blocker immediately.
+    - `AEG-107` (**Zero-Stub Shipping Law** — `check-no-stubs.ts`): Mechanically blocks `Not implemented` errors, `TODO: implement`, and placeholder stubs in governed non-test source files.
+    - `AEG-108` (**Session Definition-of-Done Proof Gate**): Every completed task must pass `npm run aegis:diff` (all 13 gates), targeted Vitest, and `typecheck`, and report the 6-point vertical-slice status (`Ontology | DB/Prisma | API/I/O | Logic | UI/TUI | Verified`).
