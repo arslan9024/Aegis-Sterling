@@ -16,9 +16,11 @@ export const GOVERNED_FRONTEND_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'auth'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'captain'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'documents'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'finance'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'henry'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'hr-offers'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'inbox2'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'inbox3'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'journeys'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'leads-dedupe'),
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'features', 'profile'),
@@ -41,6 +43,7 @@ export const GOVERNED_SERVER_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'captain'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'cobroke'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'codeAnalysis'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'compliance'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'contracts'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'daisy'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'deals'),
@@ -91,6 +94,7 @@ export const GOVERNED_SERVER_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'user'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'valuation'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'viewings'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'whatsapp'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'zoe'),
 ];
 
