@@ -22,6 +22,7 @@ export const GOVERNED_SERVER_DIRS: readonly string[] = [
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'pricing'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'security'),
   path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'valuation'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Server', 'server', 'services', 'ontology'),
 ];
 
 export const GOVERNED_ALL_DIRS: readonly string[] = [
