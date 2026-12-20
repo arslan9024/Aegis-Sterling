@@ -1,8 +1,8 @@
 # AEGIS Real Codebase Scan Report
-> Generated: 2026-12-20T18:17:44.119Z | Repos: White-Caves-Frontend, White-Caves-Server, White-Caves-Web, Aegis-Sterling | Files Scanned: 10479 | Findings: 138
+> Generated: 2026-12-20T21:55:31.536Z | Repos: White-Caves-Frontend, White-Caves-Server, White-Caves-Web, Aegis-Sterling | Files Scanned: 10491 | Findings: 137
 
 ## Summary by Rule
-- **AEG-042**: 106
+- **AEG-042**: 105
 - **WC-UI-ALERT**: 1
 - **PHOENIX-TS-STRICT**: 4
 - **AEGIS-TS-MIGRATION**: 27
