@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T14:25:46.484Z",
+  "generatedAt": "2026-12-20T15:03:48.458Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16555,
+  "totalSymbols": 16545,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -1660,22 +1660,12 @@
       "signature": "recordLearningEvent(event: LearningLoopEvent)"
     },
     {
-      "id": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/policy-loader.ts#AEGIS_ROOT",
-      "name": "AEGIS_ROOT",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 15,
-      "hash": "d937e822a502",
-      "signature": "export AEGIS_ROOT"
-    },
-    {
       "id": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/policy-loader.ts#AGENTS_ROOT",
       "name": "AGENTS_ROOT",
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 16,
+      "line": 17,
       "hash": "51d61a4060d2",
       "signature": "export AGENTS_ROOT"
     },
@@ -1685,7 +1675,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 17,
+      "line": 18,
       "hash": "bb94485383e2",
       "signature": "export POLICY_PATH"
     },
@@ -1695,7 +1685,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 202,
+      "line": 203,
       "hash": "c8c5e47a56cf",
       "signature": "loadPolicy()"
     },
@@ -1705,7 +1695,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 206,
+      "line": 207,
       "hash": "ae600e876e15",
       "signature": "validatePolicy(policy: AegisPolicy)"
     },
@@ -1715,7 +1705,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 241,
+      "line": 242,
       "hash": "912b407ada5e",
       "signature": "getCanaryPercent(policy: AegisPolicy)"
     },
@@ -1725,7 +1715,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 250,
+      "line": 251,
       "hash": "e378cc1c524b",
       "signature": "isFeatureEnabled(policy: AegisPolicy,feature: string)"
     },
@@ -1735,7 +1725,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 257,
+      "line": 258,
       "hash": "fe7209102394",
       "signature": "getContextBudget(policy: AegisPolicy,agentTier: string = 'free')"
     },
@@ -1745,7 +1735,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 267,
+      "line": 268,
       "hash": "e92c54c82457",
       "signature": "createTraceContext(policy: AegisPolicy,extra: Record<string, unknown> = {})"
     },
@@ -1755,7 +1745,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 279,
+      "line": 280,
       "hash": "1973d4b7c0a5",
       "signature": "ensurePolicyBaseline(policy: AegisPolicy)"
     },
@@ -1765,7 +1755,7 @@
       "kind": "export",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/engines/orchestrator/policy-loader.ts",
-      "line": 288,
+      "line": 289,
       "hash": "cc7496e4e4a7",
       "signature": "runPolicyDiffGate(policy: AegisPolicy)"
     },
@@ -1968,96 +1958,6 @@
       "line": 20,
       "hash": "8de1571cacc1",
       "signature": "verifySchemaParity(targetRoots: string[] = ['src/components/crm', 'prisma'])"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDevServerBan",
-      "name": "checkDevServerBan",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts",
-      "line": 13,
-      "hash": "796ca2641246",
-      "signature": "checkDevServerBan(cmd: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkPowerShellHeadBan",
-      "name": "checkPowerShellHeadBan",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts",
-      "line": 28,
-      "hash": "4acd4a3349df",
-      "signature": "checkPowerShellHeadBan(cmd: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDestructiveCommand",
-      "name": "checkDestructiveCommand",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts",
-      "line": 38,
-      "hash": "227e9f8d43d5",
-      "signature": "checkDestructiveCommand(cmd: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkRootCleanlinessPath",
-      "name": "checkRootCleanlinessPath",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts",
-      "line": 52,
-      "hash": "f73824c468ef",
-      "signature": "checkRootCleanlinessPath(rawPath: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#evaluateToolCall",
-      "name": "evaluateToolCall",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts",
-      "line": 73,
-      "hash": "054df8333cba",
-      "signature": "evaluateToolCall(input: PreToolUseInput)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkDevServerBan",
-      "name": "checkDevServerBan",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts",
-      "line": 10,
-      "hash": "796ca2641246",
-      "signature": "checkDevServerBan(cmd: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkPowerShellHeadBan",
-      "name": "checkPowerShellHeadBan",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts",
-      "line": 25,
-      "hash": "4acd4a3349df",
-      "signature": "checkPowerShellHeadBan(cmd: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkDestructiveCommand",
-      "name": "checkDestructiveCommand",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts",
-      "line": 36,
-      "hash": "227e9f8d43d5",
-      "signature": "checkDestructiveCommand(cmd: string)"
-    },
-    {
-      "id": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkRootCleanlinessPath",
-      "name": "checkRootCleanlinessPath",
-      "kind": "export",
-      "repo": "Aegis-Sterling",
-      "file": "Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts",
-      "line": 51,
-      "hash": "f73824c468ef",
-      "signature": "checkRootCleanlinessPath(rawPath: string)"
     },
     {
       "id": "Aegis-Sterling:Aegis-Sterling/formulas/bhaktiFractalLoop.formula.ts#BHAKTI_LOCKED_DEPARTMENTS_12",
@@ -48875,7 +48775,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 35,
+      "line": 36,
       "hash": "d07b7c2ec84c",
       "signature": "export PAIRING_SINGLE_ATTEMPT_POLICY"
     },
@@ -48885,7 +48785,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 41,
+      "line": 42,
       "hash": "1be01a055172",
       "signature": "class SimUnderReviewError{statusCode,code}"
     },
@@ -48895,7 +48795,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 66,
+      "line": 67,
       "hash": "46ade3f23720",
       "signature": "class PairingHandshakeService{activeClients,cachedResults,teardownService,getCachedResult,resolveCanonicalPairingSim,startHandshake,awaitSingleAttemptPair}"
     },
@@ -48905,7 +48805,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 329,
+      "line": 331,
       "hash": "c810f7c395e7",
       "signature": "export pairingHandshakeService"
     },
@@ -120045,7 +119945,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "line": 15,
+      "line": 16,
       "hash": "c9b76cce1dfd",
       "signature": "react-component PairingCodePanel"
     },
@@ -132095,7 +131995,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/pairingMachine.fp.ts",
-      "line": 26,
+      "line": 27,
       "hash": "0ea5b17fb818",
       "signature": "fp-function INITIAL_PAIRING_MACHINE_STATE"
     },
@@ -132105,7 +132005,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/pairingMachine.fp.ts",
-      "line": 34,
+      "line": 35,
       "hash": "b83d64371ab8",
       "signature": "pairingMachineReducer(state: PairingMachineState,action: PairingMachineAction)"
     },
@@ -132115,7 +132015,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/pairingMachine.fp.ts",
-      "line": 102,
+      "line": 122,
       "hash": "84283ba77716",
       "signature": "resolveSimActionButtons(status: string)"
     },
@@ -132125,7 +132025,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/pairingMachine.fp.ts",
-      "line": 121,
+      "line": 141,
       "hash": "c72f8e22cd1b",
       "signature": "maskPhoneDisplay(rawPhone: string)"
     },
@@ -161015,7 +160915,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/viteProxy.fp.ts",
-      "line": 120,
+      "line": 151,
       "hash": "66f68640833d",
       "signature": "createViteProxyConfig(apiPortEnv?: string)"
     },
@@ -165674,122 +165574,10 @@
       "similarity": 1
     },
     {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/gateTargets.constants.ts#AEGIS_ROOT",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/policy-loader.ts#AEGIS_ROOT",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/staleLockCleaner.fp.ts#isPidAlive",
       "symbolB": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/chromiumLockHygiene.fp.ts#isPidAlive",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDevServerBan",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkDevServerBan",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDevServerBan",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkDevServerBan",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDevServerBan",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkDevServerBan",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkPowerShellHeadBan",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkPowerShellHeadBan",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkPowerShellHeadBan",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkPowerShellHeadBan",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkPowerShellHeadBan",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkPowerShellHeadBan",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDestructiveCommand",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkDestructiveCommand",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDestructiveCommand",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkDestructiveCommand",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDestructiveCommand",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkDestructiveCommand",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkRootCleanlinessPath",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkRootCleanlinessPath",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkRootCleanlinessPath",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkRootCleanlinessPath",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkRootCleanlinessPath",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkRootCleanlinessPath",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#evaluateToolCall",
-      "symbolB": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#evaluateToolCall",
-      "repoA": "Aegis-Sterling",
-      "repoB": "Aegis-Sterling",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -165830,6 +165618,38 @@
       "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/formulas/meshFractalLoop.formula.ts#getLockedDepartmentByCode",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkDevServerBan",
+      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkDevServerBan",
+      "repoA": "Aegis-Sterling",
+      "repoB": "Aegis-Sterling",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkPowerShellHeadBan",
+      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkPowerShellHeadBan",
+      "repoA": "Aegis-Sterling",
+      "repoB": "Aegis-Sterling",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkDestructiveCommand",
+      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkDestructiveCommand",
+      "repoA": "Aegis-Sterling",
+      "repoB": "Aegis-Sterling",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "Aegis-Sterling:Aegis-Sterling/hooks/aegis-guard.ts#checkRootCleanlinessPath",
+      "symbolB": "Aegis-Sterling:Aegis-Sterling/rules/shellHygiene.rule.ts#checkRootCleanlinessPath",
+      "repoA": "Aegis-Sterling",
+      "repoB": "Aegis-Sterling",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -167560,6 +167380,86 @@
       "repoB": "White-Caves-Frontend",
       "reason": "duplicate-name",
       "similarity": 0.14
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/clients/clientCrudController.ts#deleteClient",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmExtendedService.ts#deleteClient",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.25
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/compliance/complianceOverviewController.ts#getComplianceOverview",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/compliance/complianceOverviewAndEjari.ts#getComplianceOverview",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "duplicate-name",
+      "similarity": 0.2
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/tabs/aiAssistants/constants.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/tabs/EmployeesCRMTab/EmployeesCRMTab.data.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/config/assistantRegistryData/departments.data.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/config/departmentsRegistry.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/config/navigationMap.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/departments.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/zoeKnowledgeBase/companyAndDepartments.data.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#DEPARTMENTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/utils/relationalSidebarUtils.constants.ts#DEPARTMENTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
     }
   ],
   "rupLinks": {}
