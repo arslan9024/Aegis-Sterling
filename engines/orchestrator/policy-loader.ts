@@ -8,11 +8,12 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
+import { AEGIS_ROOT } from './gateTargets.constants.ts';
+export { AEGIS_ROOT };
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-export const AEGIS_ROOT = resolve(__dirname, '..', '..');
 export const AGENTS_ROOT = join(AEGIS_ROOT, '.agents');
 export const POLICY_PATH = join(AGENTS_ROOT, 'orchestrator', 'policy.json');
 const LOGS_DIR = join(AEGIS_ROOT, 'engines', 'orchestrator', 'logs');
