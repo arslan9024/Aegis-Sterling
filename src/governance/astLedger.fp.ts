@@ -245,17 +245,37 @@ function linkRupTriads(workspaceRoot: string, symbols: LedgerSymbol[]): Record<s
   if (!fs.existsSync(rupPath)) return links;
 
   const rupRaw = JSON.parse(fs.readFileSync(rupPath, 'utf8')) as {
-    triads?: Array<{ id?: string; actor?: string; action?: string; object?: string; symbol?: string }>;
+    triads?: Array<{
+      id?: string;
+      a?: string;
+      u?: string;
+      o?: string;
+      m?: string[];
+      actor?: string;
+      action?: string;
+      object?: string;
+      symbol?: string;
+    }>;
   };
   const byName = new Map(symbols.map(s => [s.name.toLowerCase(), s]));
 
   for (const triad of rupRaw.triads ?? []) {
-    if (!triad.id) continue;
-    const key = (triad.symbol ?? triad.action ?? '').toLowerCase();
-    const match = byName.get(key);
-    if (match) {
-      match.rupId = triad.id;
-      links[triad.id] = match.hash;
+    const rupId = triad.id ?? triad.a;
+    if (!rupId) continue;
+    const candidates = [
+      triad.symbol,
+      triad.action,
+      triad.a,
+      triad.o,
+      ...(triad.m ?? []),
+    ].filter((v): v is string => Boolean(v));
+    for (const candidate of candidates) {
+      const match = byName.get(candidate.toLowerCase());
+      if (match) {
+        match.rupId = rupId;
+        links[rupId] = match.hash;
+        break;
+      }
     }
   }
   return links;

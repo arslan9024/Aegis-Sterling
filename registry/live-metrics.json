@@ -1,6 +1,6 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T14:14:08.884Z",
+  "generatedAt": "2026-12-20T14:20:26.231Z",
   "actors": {
     "totalAiAgents": 266,
     "aegisEngineeringDirectors": 12,
@@ -30,10 +30,10 @@
     "unlinkedActions": 492
   },
   "codebase": {
-    "totalSymbols": 16558,
-    "totalFiles": 6897,
+    "totalSymbols": 16560,
+    "totalFiles": 6898,
     "oopServices": 798,
-    "fpModules": 1637,
+    "fpModules": 1636,
     "reactComponents": 2439,
     "apiRoutes": 274,
     "prismaModels": 143,

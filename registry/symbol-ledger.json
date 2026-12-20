@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T14:14:08.716Z",
+  "generatedAt": "2026-12-20T14:20:26.128Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16558,
+  "totalSymbols": 16560,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -3275,7 +3275,7 @@
       "kind": "fp-function",
       "repo": "Aegis-Sterling",
       "file": "Aegis-Sterling/src/governance/astLedger.fp.ts",
-      "line": 264,
+      "line": 284,
       "hash": "7bcc80656d13",
       "signature": "buildAstSymbolLedger(workspaceRoot: string,write = true)"
     },
@@ -33885,7 +33885,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/localAuthLockSanitizer.ts",
-      "line": 83,
+      "line": 75,
       "hash": "087532d7e8aa",
       "signature": "acquireSessionWriterLock(sessionDir: string)"
     },
@@ -33895,7 +33895,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/localAuthLockSanitizer.ts",
-      "line": 115,
+      "line": 107,
       "hash": "1d0f0d437c8b",
       "signature": "releaseSessionWriterLock(sessionDir: string)"
     },
@@ -49475,19 +49475,9 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts",
-      "line": 13,
+      "line": 15,
       "hash": "b0483f877428",
       "signature": "fp-function CHROMIUM_LOCK_ARTIFACTS"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts#isPidAlive",
-      "name": "isPidAlive",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts",
-      "line": 29,
-      "hash": "610bbf72c901",
-      "signature": "isPidAlive(pid: number)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts#extractPidFromLockTarget",
@@ -49495,7 +49485,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts",
-      "line": 42,
+      "line": 31,
       "hash": "04e1b09d4f5e",
       "signature": "extractPidFromLockTarget(target: string)"
     },
@@ -49505,7 +49495,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts",
-      "line": 53,
+      "line": 42,
       "hash": "754a6ba04f63",
       "signature": "cleanSessionLockArtifacts(sessionsBaseDir: string,canonicalSessionId: string)"
     },
@@ -50865,7 +50855,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/worker/lindaWorkerAutoRestore.ts",
-      "line": 30,
+      "line": 21,
       "hash": "85e64484faed",
       "signature": "isWorkerSessionUnderReview(clientId: string)"
     },
@@ -50875,7 +50865,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/worker/lindaWorkerAutoRestore.ts",
-      "line": 59,
+      "line": 50,
       "hash": "f192ca7644d4",
       "signature": "autoRestoreSavedSessions(opts: AutoRestoreOptions)"
     },
@@ -142980,6 +142970,36 @@
       "signature": "react-component DirectorResponsibilitiesPanel"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/formulas/aiAssistantSupervisorHierarchy.formula.ts#CANONICAL_AI_SUPERVISOR_CHAINS",
+      "name": "CANONICAL_AI_SUPERVISOR_CHAINS",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/portals/md/aicc/formulas/aiAssistantSupervisorHierarchy.formula.ts",
+      "line": 138,
+      "hash": "67d40321f1cd",
+      "signature": "export CANONICAL_AI_SUPERVISOR_CHAINS"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/formulas/aiAssistantSupervisorHierarchy.formula.ts#CANONICAL_AI_SUPERVISOR_LIST",
+      "name": "CANONICAL_AI_SUPERVISOR_LIST",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/portals/md/aicc/formulas/aiAssistantSupervisorHierarchy.formula.ts",
+      "line": 264,
+      "hash": "2c8bca2e1475",
+      "signature": "export CANONICAL_AI_SUPERVISOR_LIST"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/formulas/aiAssistantSupervisorHierarchy.formula.ts#getNamedSeatOverrideForManager",
+      "name": "getNamedSeatOverrideForManager",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/portals/md/aicc/formulas/aiAssistantSupervisorHierarchy.formula.ts",
+      "line": 268,
+      "hash": "7dca0b03d2cf",
+      "signature": "getNamedSeatOverrideForManager(deptSlot: number,managerSlot: number)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/formulas/meshFractalLoop.formula.ts#MESH_TOPOLOGY_LOCKED_DEPARTMENTS_12",
       "name": "MESH_TOPOLOGY_LOCKED_DEPARTMENTS_12",
       "kind": "export",
@@ -165760,14 +165780,6 @@
       "similarity": 1
     },
     {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/staleLockCleaner.fp.ts#isPidAlive",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts#isPidAlive",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/hooks/aegis-guard.ts#checkDevServerBan",
       "symbolB": "Aegis-Sterling:Aegis-Sterling/extensions/plugins/aegis-sterling/rules/shellHygiene.rule.ts#checkDevServerBan",
       "repoA": "Aegis-Sterling",
@@ -167588,6 +167600,14 @@
       "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/clients/clientCommon.ts#VALID_TYPES",
       "repoA": "White-Caves-Server",
       "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/assistants/assistantRegistry.data.ts#ASSISTANT_REGISTRY",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/serviceRecommendation/orchestrationMatrix.ts#ASSISTANT_REGISTRY",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
       "reason": "ast-overlap",
       "similarity": 1
     }
