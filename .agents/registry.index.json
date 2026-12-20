@@ -1,24 +1,24 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-20T18:51:41.842Z",
-    "totalIndexed": 21380,
+    "generatedAt": "2026-12-20T19:16:01.550Z",
+    "totalIndexed": 21304,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 6893,
-      "FE": 14056,
-      "WEB": 431,
+      "SRV": 6868,
+      "FE": 14023,
+      "WEB": 413,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 12412,
-      "ACT": 494,
+      "OBJ": 12382,
+      "ACT": 488,
       "CMP": 2315,
-      "API": 717,
+      "API": 710,
       "OOP": 787,
-      "FP": 4655
+      "FP": 4622
     },
     "nextSeq": {
       "FE-ACT-00": 67,
@@ -97,7 +97,7 @@
       "SRV-ACT-11": 26,
       "SRV-ACT-12": 10,
       "SRV-ACT-13": 3,
-      "SRV-API-00": 132,
+      "SRV-API-00": 133,
       "SRV-API-01": 10,
       "SRV-API-03": 5,
       "SRV-API-04": 9,
@@ -123,7 +123,7 @@
       "SRV-FP-11": 279,
       "SRV-FP-12": 39,
       "SRV-FP-13": 18,
-      "SRV-OBJ-00": 533,
+      "SRV-OBJ-00": 534,
       "SRV-OBJ-01": 17,
       "SRV-OBJ-02": 21,
       "SRV-OBJ-03": 40,
@@ -408,45 +408,21 @@
           "SRV-OBJ-00-076",
           "SRV-OBJ-00-088",
           "SRV-OBJ-00-121",
+          "SRV-OBJ-00-533",
           "SRV-OBJ-01-002",
-          "SRV-OBJ-05-041",
           "SRV-OBJ-05-066",
           "SRV-OBJ-06-053",
           "SRV-OBJ-06-066",
           "SRV-OBJ-11-016"
         ],
         "files": [
-          "White-Caves-Server/server/controllers/agents/agentCommon.ts",
           "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
           "White-Caves-Server/server/controllers/auth/authCommon.ts",
           "White-Caves-Server/server/controllers/clients/clientCommon.ts",
           "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
           "White-Caves-Server/server/controllers/leads/leadCommon.ts",
           "White-Caves-Server/server/controllers/orchestration/orchestrationTypes.ts",
-          "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
-          "White-Caves-Server/server/controllers/users/userCommon.ts"
-        ]
-      },
-      {
-        "hash": "261a2b58a32d",
-        "kind": "API",
-        "ids": [
-          "SRV-API-00-001",
-          "SRV-API-00-022",
-          "SRV-API-00-099",
-          "SRV-API-05-001",
-          "SRV-API-05-055",
-          "SRV-API-06-011",
-          "SRV-API-06-055",
-          "SRV-API-10-003"
-        ],
-        "files": [
-          "White-Caves-Server/server/controllers/agents/agentCommon.ts",
-          "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-          "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
-          "White-Caves-Server/server/controllers/finance/financeCommon.ts",
-          "White-Caves-Server/server/controllers/leads/leadCommon.ts",
-          "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
+          "White-Caves-Server/server/controllers/shared/routeParams.fp.ts",
           "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
           "White-Caves-Server/server/controllers/users/userCommon.ts"
         ]
@@ -476,126 +452,6 @@
         ]
       },
       {
-        "hash": "066fc49b6e22",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-008",
-          "FE-OBJ-07-609",
-          "SRV-OBJ-07-129",
-          "SRV-OBJ-07-154",
-          "WEB-OBJ-07-008",
-          "WEB-OBJ-07-044"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "0e7a283ee6b4",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-008",
-          "FE-FP-07-069",
-          "SRV-FP-07-114",
-          "SRV-FP-07-128",
-          "WEB-FP-07-008",
-          "WEB-FP-07-024"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "1ed4f4780859",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-004",
-          "FE-FP-07-065",
-          "SRV-FP-07-110",
-          "SRV-FP-07-124",
-          "WEB-FP-07-004",
-          "WEB-FP-07-020"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "33e2f5a38dd5",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-010",
-          "FE-OBJ-07-611",
-          "SRV-OBJ-07-131",
-          "SRV-OBJ-07-156",
-          "WEB-OBJ-07-010",
-          "WEB-OBJ-07-046"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "344b2314eba4",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-007",
-          "FE-OBJ-07-608",
-          "SRV-OBJ-07-128",
-          "SRV-OBJ-07-153",
-          "WEB-OBJ-07-007",
-          "WEB-OBJ-07-043"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "458835d12ed2",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-001",
-          "FE-OBJ-07-602",
-          "SRV-OBJ-07-122",
-          "SRV-OBJ-07-147",
-          "WEB-OBJ-07-001",
-          "WEB-OBJ-07-037"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
         "hash": "7af7b7be0730",
         "kind": "OBJ",
         "ids": [
@@ -613,206 +469,6 @@
           "White-Caves-Frontend/src/components/crm/EmployeeManager/EmployeeManager.i18n.ts",
           "White-Caves-Frontend/src/components/crm/Leaderboard/Leaderboard.i18n.ts",
           "White-Caves-Frontend/src/components/crm/TaskManager/TaskManager.i18n.ts"
-        ]
-      },
-      {
-        "hash": "8197ee0f24d2",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-005",
-          "FE-FP-07-066",
-          "SRV-FP-07-111",
-          "SRV-FP-07-125",
-          "WEB-FP-07-005",
-          "WEB-FP-07-021"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "9b0a57d05df2",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-002",
-          "FE-FP-07-063",
-          "SRV-FP-07-108",
-          "SRV-FP-07-122",
-          "WEB-FP-07-002",
-          "WEB-FP-07-018"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "9f82f2a4969f",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-003",
-          "FE-FP-07-064",
-          "SRV-FP-07-109",
-          "SRV-FP-07-123",
-          "WEB-FP-07-003",
-          "WEB-FP-07-019"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "b779aaffa302",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-006",
-          "FE-OBJ-07-607",
-          "SRV-OBJ-07-127",
-          "SRV-OBJ-07-152",
-          "WEB-OBJ-07-006",
-          "WEB-OBJ-07-042"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "b780da5e2d5b",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-004",
-          "FE-OBJ-07-605",
-          "SRV-OBJ-07-125",
-          "SRV-OBJ-07-150",
-          "WEB-OBJ-07-004",
-          "WEB-OBJ-07-040"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "c9d1645b6db7",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-003",
-          "FE-OBJ-07-604",
-          "SRV-OBJ-07-124",
-          "SRV-OBJ-07-149",
-          "WEB-OBJ-07-003",
-          "WEB-OBJ-07-039"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "d29c64dcb850",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-007",
-          "FE-FP-07-068",
-          "SRV-FP-07-113",
-          "SRV-FP-07-127",
-          "WEB-FP-07-007",
-          "WEB-FP-07-023"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "d8ea081d0c30",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-001",
-          "FE-FP-07-062",
-          "SRV-FP-07-107",
-          "SRV-FP-07-121",
-          "WEB-FP-07-001",
-          "WEB-FP-07-017"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "e6241e82eee1",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-009",
-          "FE-OBJ-07-610",
-          "SRV-OBJ-07-130",
-          "SRV-OBJ-07-155",
-          "WEB-OBJ-07-009",
-          "WEB-OBJ-07-045"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
-        "hash": "fd65872f0d95",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-002",
-          "FE-OBJ-07-603",
-          "SRV-OBJ-07-123",
-          "SRV-OBJ-07-148",
-          "WEB-OBJ-07-002",
-          "WEB-OBJ-07-038"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -1386,22 +1042,6 @@
         ]
       },
       {
-        "hash": "2f2c380fb31b",
-        "kind": "OBJ",
-        "ids": [
-          "SRV-OBJ-07-126",
-          "SRV-OBJ-07-151",
-          "WEB-OBJ-07-005",
-          "WEB-OBJ-07-041"
-        ],
-        "files": [
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
         "hash": "49737444212f",
         "kind": "OBJ",
         "ids": [
@@ -1618,6 +1258,20 @@
         ]
       },
       {
+        "hash": "066fc49b6e22",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-008",
+          "SRV-OBJ-07-154",
+          "WEB-OBJ-07-008"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "08d0f8b6dc04",
         "kind": "OBJ",
         "ids": [
@@ -1657,6 +1311,20 @@
           "White-Caves-Frontend/src/components/crm/HenryDocumentStudio/contractScanner/ContractScanner.styles.ts",
           "White-Caves-Frontend/src/components/crm/HenryDocumentStudio/passportScanner/styles.ts",
           "White-Caves-Frontend/src/components/crm/HenryDocumentStudio/titleDeedScanner/TitleDeedScanner.styles.ts"
+        ]
+      },
+      {
+        "hash": "0e7a283ee6b4",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-008",
+          "SRV-FP-07-128",
+          "WEB-FP-07-008"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -1741,6 +1409,20 @@
           "White-Caves-Frontend/src/components/documents/DocumentGenerationHub/DocumentGenerationHub.style.ts",
           "White-Caves-Frontend/src/components/media/CloudinaryUploader/CloudinaryUploader.style.ts",
           "White-Caves-Frontend/src/components/settings/AutomationControlPanel/AutomationControlPanel.style.ts"
+        ]
+      },
+      {
+        "hash": "1ed4f4780859",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-004",
+          "SRV-FP-07-124",
+          "WEB-FP-07-004"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -1940,6 +1622,34 @@
         ]
       },
       {
+        "hash": "33e2f5a38dd5",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-010",
+          "SRV-OBJ-07-156",
+          "WEB-OBJ-07-010"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
+        "hash": "344b2314eba4",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-007",
+          "SRV-OBJ-07-153",
+          "WEB-OBJ-07-007"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "3874c76d09a0",
         "kind": "FP",
         "ids": [
@@ -1965,6 +1675,20 @@
           "White-Caves-Frontend/shared/contracts/ontologyDomain.contract.ts",
           "White-Caves-Server/shared/contracts/ontologyDomain.contract.ts",
           "White-Caves-Web/shared/contracts/ontologyDomain.contract.ts"
+        ]
+      },
+      {
+        "hash": "458835d12ed2",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-001",
+          "SRV-OBJ-07-147",
+          "WEB-OBJ-07-001"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -2346,6 +2070,20 @@
         ]
       },
       {
+        "hash": "8197ee0f24d2",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-005",
+          "SRV-FP-07-125",
+          "WEB-FP-07-005"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "83d97e3f4f93",
         "kind": "OBJ",
         "ids": [
@@ -2584,6 +2322,20 @@
         ]
       },
       {
+        "hash": "9b0a57d05df2",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-002",
+          "SRV-FP-07-122",
+          "WEB-FP-07-002"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "9e60320a50b7",
         "kind": "OBJ",
         "ids": [
@@ -2595,6 +2347,20 @@
           "White-Caves-Frontend/shared/phone/phoneValidator.fp.ts",
           "White-Caves-Server/shared/phone/phoneValidator.fp.ts",
           "White-Caves-Web/shared/phone/phoneValidator.fp.ts"
+        ]
+      },
+      {
+        "hash": "9f82f2a4969f",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-003",
+          "SRV-FP-07-123",
+          "WEB-FP-07-003"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -2878,6 +2644,34 @@
         ]
       },
       {
+        "hash": "b779aaffa302",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-006",
+          "SRV-OBJ-07-152",
+          "WEB-OBJ-07-006"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
+        "hash": "b780da5e2d5b",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-004",
+          "SRV-OBJ-07-150",
+          "WEB-OBJ-07-004"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "b91b302bf9ea",
         "kind": "FP",
         "ids": [
@@ -3046,6 +2840,34 @@
         ]
       },
       {
+        "hash": "c923ed81f6fd",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-005",
+          "SRV-OBJ-07-151",
+          "WEB-OBJ-07-005"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
+        "hash": "c9d1645b6db7",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-003",
+          "SRV-OBJ-07-149",
+          "WEB-OBJ-07-003"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "ccb3cf44f37e",
         "kind": "OBJ",
         "ids": [
@@ -3088,6 +2910,20 @@
         ]
       },
       {
+        "hash": "d29c64dcb850",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-007",
+          "SRV-FP-07-127",
+          "WEB-FP-07-007"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "d3fb89d4bbd5",
         "kind": "OBJ",
         "ids": [
@@ -3127,6 +2963,20 @@
           "White-Caves-Frontend/shared/contracts/leadStatus.constants.ts",
           "White-Caves-Server/shared/contracts/leadStatus.constants.ts",
           "White-Caves-Web/shared/contracts/leadStatus.constants.ts"
+        ]
+      },
+      {
+        "hash": "d8ea081d0c30",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-07-001",
+          "SRV-FP-07-121",
+          "WEB-FP-07-001"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -3225,6 +3075,20 @@
           "White-Caves-Frontend/shared/domain/whiteCavesActionQueues.fp.ts",
           "White-Caves-Server/shared/domain/whiteCavesActionQueues.fp.ts",
           "White-Caves-Web/shared/domain/whiteCavesActionQueues.fp.ts"
+        ]
+      },
+      {
+        "hash": "e6241e82eee1",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-009",
+          "SRV-OBJ-07-155",
+          "WEB-OBJ-07-009"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -3424,6 +3288,20 @@
         ]
       },
       {
+        "hash": "fd65872f0d95",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-07-002",
+          "SRV-OBJ-07-148",
+          "WEB-OBJ-07-002"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
+          "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts"
+        ]
+      },
+      {
         "hash": "fdaa59a124e5",
         "kind": "OBJ",
         "ids": [
@@ -3519,18 +3397,6 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/salesActivity.types.ts",
           "White-Caves-Server/shared/contracts/salesActivity.types.ts"
-        ]
-      },
-      {
-        "hash": "08ce1d4f41aa",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-00-015",
-          "SRV-FP-00-036"
-        ],
-        "files": [
-          "White-Caves-Frontend/scripts/validate-structure.ts",
-          "White-Caves-Server/scripts/validate-structure.ts"
         ]
       },
       {
@@ -3690,18 +3556,6 @@
         ]
       },
       {
-        "hash": "11fb9beacbe7",
-        "kind": "ACT",
-        "ids": [
-          "FE-ACT-12-002",
-          "SRV-ACT-12-002"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
-        ]
-      },
-      {
         "hash": "138c8d97db6b",
         "kind": "CMP",
         "ids": [
@@ -3795,18 +3649,6 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/TaskManager/TaskManager.data.ts",
           "White-Caves-Server/server/components/crm/TaskManager/TaskManager.data.ts"
-        ]
-      },
-      {
-        "hash": "15b2dba547cb",
-        "kind": "ACT",
-        "ids": [
-          "FE-ACT-12-005",
-          "SRV-ACT-12-005"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
         ]
       },
       {
@@ -3951,18 +3793,6 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/ontologyRelation.contract.ts",
           "White-Caves-Server/shared/contracts/ontologyRelation.contract.ts"
-        ]
-      },
-      {
-        "hash": "1ed8ab1ba267",
-        "kind": "ACT",
-        "ids": [
-          "FE-ACT-12-001",
-          "SRV-ACT-12-001"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
         ]
       },
       {
@@ -4251,30 +4081,6 @@
         "files": [
           "White-Caves-Server/server/services/leads/leadMigration.fp.ts",
           "White-Caves-Server/server/services/sync/contactNormalizer.fp.ts"
-        ]
-      },
-      {
-        "hash": "31593d37856e",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-12-008",
-          "SRV-FP-12-006"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
-        ]
-      },
-      {
-        "hash": "31e80ddf8da8",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-12-009",
-          "SRV-FP-12-007"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
         ]
       },
       {
@@ -5442,18 +5248,6 @@
         ]
       },
       {
-        "hash": "7028406a3797",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-12-005",
-          "SRV-FP-12-003"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
-        ]
-      },
-      {
         "hash": "70ab0f09ea2c",
         "kind": "OBJ",
         "ids": [
@@ -5799,18 +5593,6 @@
         "files": [
           "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts"
-        ]
-      },
-      {
-        "hash": "81b6d5b16598",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-00-017",
-          "SRV-FP-00-038"
-        ],
-        "files": [
-          "White-Caves-Frontend/scripts/validate-structure.ts",
-          "White-Caves-Server/scripts/validate-structure.ts"
         ]
       },
       {
@@ -6426,18 +6208,6 @@
         ]
       },
       {
-        "hash": "a6accb7ba348",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-00-016",
-          "SRV-FP-00-037"
-        ],
-        "files": [
-          "White-Caves-Frontend/scripts/validate-structure.ts",
-          "White-Caves-Server/scripts/validate-structure.ts"
-        ]
-      },
-      {
         "hash": "a6ccd46dbd3b",
         "kind": "FP",
         "ids": [
@@ -6699,18 +6469,6 @@
         "files": [
           "White-Caves-Frontend/src/services/subagentOrchestrationService.types.ts",
           "White-Caves-Server/server/controllers/orchestration/orchestrationTypes.ts"
-        ]
-      },
-      {
-        "hash": "b224f57f6cda",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-12-004",
-          "SRV-FP-12-002"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
         ]
       },
       {
@@ -7134,18 +6892,6 @@
         ]
       },
       {
-        "hash": "c923ed81f6fd",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-07-005",
-          "FE-OBJ-07-606"
-        ],
-        "files": [
-          "White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts",
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts"
-        ]
-      },
-      {
         "hash": "c93b2d349258",
         "kind": "OBJ",
         "ids": [
@@ -7215,18 +6961,6 @@
         "files": [
           "White-Caves-Frontend/src/services/socketPayloads.types.ts",
           "White-Caves-Server/server/services/socketPayloads.ts"
-        ]
-      },
-      {
-        "hash": "cd2d55bcd67a",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-12-007",
-          "SRV-FP-12-005"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
         ]
       },
       {
@@ -7347,18 +7081,6 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/leadLifecycle.fp.ts",
           "White-Caves-Server/shared/contracts/leadLifecycle.fp.ts"
-        ]
-      },
-      {
-        "hash": "d36630e24a21",
-        "kind": "ACT",
-        "ids": [
-          "FE-ACT-12-003",
-          "SRV-ACT-12-003"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
         ]
       },
       {
@@ -7866,18 +7588,6 @@
         ]
       },
       {
-        "hash": "ebd3a1271e05",
-        "kind": "ACT",
-        "ids": [
-          "FE-ACT-12-004",
-          "SRV-ACT-12-004"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-          "White-Caves-Server/server/app/(dashboard)/departments/actions.ts"
-        ]
-      },
-      {
         "hash": "ec04ff6d52d4",
         "kind": "OBJ",
         "ids": [
@@ -7911,18 +7621,6 @@
         "files": [
           "White-Caves-Frontend/src/components/dashboard/styles/dashboardControls.styles.ts",
           "White-Caves-Frontend/src/components/owner/tabs/propertiesTab/styles.ts"
-        ]
-      },
-      {
-        "hash": "ed2fc0c88864",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-07-067",
-          "SRV-FP-07-112"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-          "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts"
         ]
       },
       {
@@ -10495,7 +10193,7 @@
       "n": "createSubDepartment",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "1ed8ab1ba267",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-ACT-12-002",
@@ -10505,7 +10203,7 @@
       "n": "createTeamSquad",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "11fb9beacbe7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-ACT-12-003",
@@ -10515,7 +10213,7 @@
       "n": "updateAIPersonaPrompt",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "d36630e24a21",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-ACT-12-004",
@@ -10525,7 +10223,7 @@
       "n": "createDepartment",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "ebd3a1271e05",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-ACT-12-005",
@@ -10535,7 +10233,7 @@
       "n": "updateDepartmentDetails",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "15b2dba547cb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-ACT-12-006",
@@ -10545,7 +10243,7 @@
       "n": "deleteDepartmentNode",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "8df3e78a1ac7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-ACT-12-007",
@@ -33485,7 +33183,7 @@
       "n": "importedModules",
       "p": "White-Caves-Frontend/scripts/validate-structure.ts",
       "h": "08ce1d4f41aa",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-00-016",
@@ -33495,7 +33193,7 @@
       "n": "comparePathDebt",
       "p": "White-Caves-Frontend/scripts/validate-structure.ts",
       "h": "a6accb7ba348",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-00-017",
@@ -33505,7 +33203,7 @@
       "n": "validateStructure",
       "p": "White-Caves-Frontend/scripts/validate-structure.ts",
       "h": "81b6d5b16598",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-00-018",
@@ -49765,7 +49463,7 @@
       "n": "encodePropertyStatus",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "d8ea081d0c30",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-063",
@@ -49775,7 +49473,7 @@
       "n": "encodeProjectCluster",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "9b0a57d05df2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-064",
@@ -49785,7 +49483,7 @@
       "n": "encodeLayout",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "9f82f2a4969f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-065",
@@ -49795,7 +49493,7 @@
       "n": "encodeView",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "1ed4f4780859",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-066",
@@ -49805,7 +49503,7 @@
       "n": "encodeResponseStatus",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "8197ee0f24d2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-067",
@@ -49815,7 +49513,7 @@
       "n": "normalizePhoneE164",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "ed2fc0c88864",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-068",
@@ -49825,7 +49523,7 @@
       "n": "hydratePropertyForCrm",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "d29c64dcb850",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-069",
@@ -49835,7 +49533,7 @@
       "n": "hydratePropertyForPublicWeb",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "0e7a283ee6b4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-07-070",
@@ -55545,7 +55243,7 @@
       "n": "assertSuperUser",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "b224f57f6cda",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-005",
@@ -55555,7 +55253,7 @@
       "n": "renameDepartmentNode",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "7028406a3797",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-006",
@@ -55565,7 +55263,7 @@
       "n": "reorderDepartmentNodes",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "60ec1f919745",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-007",
@@ -55575,7 +55273,7 @@
       "n": "renameTeamSquad",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "cd2d55bcd67a",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-008",
@@ -55585,7 +55283,7 @@
       "n": "assignMemberToSquad",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "31593d37856e",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-009",
@@ -55595,7 +55293,7 @@
       "n": "promoteDemotePersonnel",
       "p": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
       "h": "31e80ddf8da8",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-010",
@@ -119975,7 +119673,7 @@
       "n": "CodeEntry",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "458835d12ed2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-603",
@@ -119985,7 +119683,7 @@
       "n": "PROPERTY_STATUS_CODES",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "fd65872f0d95",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-604",
@@ -119995,7 +119693,7 @@
       "n": "PROJECT_D2_CODES",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "c9d1645b6db7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-605",
@@ -120005,7 +119703,7 @@
       "n": "LayoutMeta",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "b780da5e2d5b",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-606",
@@ -120015,7 +119713,7 @@
       "n": "LAYOUT_CODES",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "c923ed81f6fd",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-607",
@@ -120025,7 +119723,7 @@
       "n": "VIEW_CODES",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "b779aaffa302",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-608",
@@ -120035,7 +119733,7 @@
       "n": "RESPONSE_STATUS_CODES",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "344b2314eba4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-609",
@@ -120045,7 +119743,7 @@
       "n": "RawPropertyRecord",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "066fc49b6e22",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-610",
@@ -120055,7 +119753,7 @@
       "n": "HydratedCrmProperty",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "e6241e82eee1",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-611",
@@ -120065,7 +119763,7 @@
       "n": "HydratedPublicProperty",
       "p": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "33e2f5a38dd5",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-612",
@@ -151575,7 +151273,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-00-002",
@@ -151594,7 +151292,7 @@
       "f": 0,
       "n": "appendGoogleEventMetaToNotes",
       "p": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "h": "1963c308f07a",
+      "h": "9b7779b1bc3f",
       "s": 1
     },
     {
@@ -151785,7 +151483,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-00-023",
@@ -152555,7 +152253,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/users/userCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-00-100",
@@ -152878,6 +152576,16 @@
       "s": 1
     },
     {
+      "i": "SRV-API-00-132",
+      "r": "SRV",
+      "k": "API",
+      "f": 0,
+      "n": "routeParamToString",
+      "p": "White-Caves-Server/server/controllers/shared/routeParams.fp.ts",
+      "h": "261a2b58a32d",
+      "s": 1
+    },
+    {
       "i": "SRV-API-01-001",
       "r": "SRV",
       "k": "API",
@@ -153095,7 +152803,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/agents/agentCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-05-002",
@@ -153635,7 +153343,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-05-056",
@@ -155205,7 +154913,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/leads/leadCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-06-012",
@@ -155645,7 +155353,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-06-056",
@@ -156955,7 +156663,7 @@
       "n": "routeParamToString",
       "p": "White-Caves-Server/server/controllers/finance/financeCommon.ts",
       "h": "261a2b58a32d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-API-10-004",
@@ -171424,7 +171132,7 @@
       "f": 5,
       "n": "writeAtomicDeviceStatus",
       "p": "White-Caves-Server/server/services/whatsapp/deviceStatusSync.fp.ts",
-      "h": "6de13ac944d3",
+      "h": "11b6c9a0f437",
       "s": 1
     },
     {
@@ -171434,7 +171142,7 @@
       "f": 5,
       "n": "buildPairingStageEvent",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
-      "h": "daada65be95f",
+      "h": "22f9044a2131",
       "s": 1
     },
     {
@@ -174755,7 +174463,7 @@
       "n": "encodePropertyStatus",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "d8ea081d0c30",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-108",
@@ -174765,7 +174473,7 @@
       "n": "encodeProjectCluster",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "9b0a57d05df2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-109",
@@ -174775,7 +174483,7 @@
       "n": "encodeLayout",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "9f82f2a4969f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-110",
@@ -174785,7 +174493,7 @@
       "n": "encodeView",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "1ed4f4780859",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-111",
@@ -174795,7 +174503,7 @@
       "n": "encodeResponseStatus",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "8197ee0f24d2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-112",
@@ -174805,7 +174513,7 @@
       "n": "normalizePhoneE164",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "ed2fc0c88864",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-113",
@@ -174815,7 +174523,7 @@
       "n": "hydratePropertyForCrm",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "d29c64dcb850",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-114",
@@ -174825,7 +174533,7 @@
       "n": "hydratePropertyForPublicWeb",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "0e7a283ee6b4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-07-115",
@@ -185248,6 +184956,16 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-00-533",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "RouteRequest",
+      "p": "White-Caves-Server/server/controllers/shared/routeParams.fp.ts",
+      "h": "fb64a78b8562",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-01-001",
       "r": "SRV",
       "k": "OBJ",
@@ -186555,7 +186273,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/agents/agentCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-05-042",
@@ -203245,7 +202963,7 @@
       "n": "CodeEntry",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "458835d12ed2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-123",
@@ -203255,7 +202973,7 @@
       "n": "PROPERTY_STATUS_CODES",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "fd65872f0d95",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-124",
@@ -203265,7 +202983,7 @@
       "n": "PROJECT_D2_CODES",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "c9d1645b6db7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-125",
@@ -203275,7 +202993,7 @@
       "n": "LayoutMeta",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "b780da5e2d5b",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-126",
@@ -203285,7 +203003,7 @@
       "n": "LAYOUT_CODES",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "2f2c380fb31b",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-127",
@@ -203295,7 +203013,7 @@
       "n": "VIEW_CODES",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "b779aaffa302",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-128",
@@ -203305,7 +203023,7 @@
       "n": "RESPONSE_STATUS_CODES",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "344b2314eba4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-129",
@@ -203315,7 +203033,7 @@
       "n": "RawPropertyRecord",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "066fc49b6e22",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-130",
@@ -203325,7 +203043,7 @@
       "n": "HydratedCrmProperty",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "e6241e82eee1",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-131",
@@ -203335,7 +203053,7 @@
       "n": "HydratedPublicProperty",
       "p": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
       "h": "33e2f5a38dd5",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-07-132",
@@ -203534,7 +203252,7 @@
       "f": 7,
       "n": "LAYOUT_CODES",
       "p": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "h": "2f2c380fb31b",
+      "h": "c923ed81f6fd",
       "s": 1
     },
     {
@@ -214694,7 +214412,7 @@
       "f": 5,
       "n": "PairingHandshakeService",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "h": "63e738563853",
+      "h": "996927823f01",
       "s": 1
     },
     {
@@ -219565,7 +219283,7 @@
       "n": "encodePropertyStatus",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "d8ea081d0c30",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-018",
@@ -219575,7 +219293,7 @@
       "n": "encodeProjectCluster",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "9b0a57d05df2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-019",
@@ -219585,7 +219303,7 @@
       "n": "encodeLayout",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "9f82f2a4969f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-020",
@@ -219595,7 +219313,7 @@
       "n": "encodeView",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "1ed4f4780859",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-021",
@@ -219605,7 +219323,7 @@
       "n": "encodeResponseStatus",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "8197ee0f24d2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-022",
@@ -219615,7 +219333,7 @@
       "n": "normalizePhoneE164",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "9d43201ea3f2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-023",
@@ -219625,7 +219343,7 @@
       "n": "hydratePropertyForCrm",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "d29c64dcb850",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-024",
@@ -219635,7 +219353,7 @@
       "n": "hydratePropertyForPublicWeb",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "0e7a283ee6b4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-FP-07-025",
@@ -221354,7 +221072,7 @@
       "f": 7,
       "n": "LAYOUT_CODES",
       "p": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "h": "2f2c380fb31b",
+      "h": "c923ed81f6fd",
       "s": 1
     },
     {
@@ -221675,7 +221393,7 @@
       "n": "CodeEntry",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "458835d12ed2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-038",
@@ -221685,7 +221403,7 @@
       "n": "PROPERTY_STATUS_CODES",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "fd65872f0d95",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-039",
@@ -221695,7 +221413,7 @@
       "n": "PROJECT_D2_CODES",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "c9d1645b6db7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-040",
@@ -221705,7 +221423,7 @@
       "n": "LayoutMeta",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "b780da5e2d5b",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-041",
@@ -221715,7 +221433,7 @@
       "n": "LAYOUT_CODES",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "2f2c380fb31b",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-042",
@@ -221725,7 +221443,7 @@
       "n": "VIEW_CODES",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "b779aaffa302",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-043",
@@ -221735,7 +221453,7 @@
       "n": "RESPONSE_STATUS_CODES",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "344b2314eba4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-044",
@@ -221745,7 +221463,7 @@
       "n": "RawPropertyRecord",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "066fc49b6e22",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-045",
@@ -221755,7 +221473,7 @@
       "n": "HydratedCrmProperty",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "e6241e82eee1",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-046",
@@ -221765,7 +221483,7 @@
       "n": "HydratedPublicProperty",
       "p": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
       "h": "33e2f5a38dd5",
-      "s": 1
+      "s": 0
     },
     {
       "i": "WEB-OBJ-07-047",

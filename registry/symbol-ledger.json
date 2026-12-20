@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T18:57:01.721Z",
+  "generatedAt": "2026-12-20T19:17:15.921Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16565,
+  "totalSymbols": 16504,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -6217,22 +6217,12 @@
       "signature": "export CACHE_TTL_AGENTS"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/agents/agentCommon.ts",
-      "line": 11,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#VALID_STATUSES",
       "name": "VALID_STATUSES",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/agents/agentCommon.ts",
-      "line": 22,
+      "line": 11,
       "hash": "f8ea4ac3fe29",
       "signature": "export VALID_STATUSES"
     },
@@ -6242,7 +6232,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/agents/agentCommon.ts",
-      "line": 23,
+      "line": 12,
       "hash": "6527d4ca98a2",
       "signature": "export VALID_DEPARTMENTS"
     },
@@ -6297,22 +6287,12 @@
       "signature": "export getAgentById"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/appointments/appointmentCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 11,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/appointments/appointmentCommon.ts#db",
       "name": "db",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 23,
+      "line": 14,
       "hash": "8c69fbce539f",
       "signature": "export db"
     },
@@ -6322,7 +6302,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 25,
+      "line": 16,
       "hash": "7af0cdb162e2",
       "signature": "export VALID_TYPES"
     },
@@ -6332,7 +6312,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 28,
+      "line": 19,
       "hash": "f8ea4ac3fe29",
       "signature": "export VALID_STATUSES"
     },
@@ -6342,7 +6322,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 31,
+      "line": 22,
       "hash": "dcd40f7fb30e",
       "signature": "export GOOGLE_CALENDAR_SETTING_KEY"
     },
@@ -6352,7 +6332,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 33,
+      "line": 24,
       "hash": "98a89d66fb8c",
       "signature": "export getStoredGoogleCalendarTokens"
     },
@@ -6362,7 +6342,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-      "line": 41,
+      "line": 32,
       "hash": "5fc6c40cca2c",
       "signature": "export appendGoogleEventMetaToNotes"
     },
@@ -7947,22 +7927,12 @@
       "signature": "export COLORS"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
-      "line": 23,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#lastNMonths",
       "name": "lastNMonths",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
-      "line": 40,
+      "line": 31,
       "hash": "5f852c9aacba",
       "signature": "lastNMonths(n: number)"
     },
@@ -8095,16 +8065,6 @@
       "line": 10,
       "hash": "7189d301b529",
       "signature": "export EXPENSE_SCHEMA_PATH"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/finance/financeCommon.ts",
-      "line": 12,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeExpenseController.ts#getExpenses",
@@ -8937,22 +8897,12 @@
       "signature": "export SLA_MS"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/leads/leadCommon.ts",
-      "line": 79,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCommon.ts#normalizeJsonRecord",
       "name": "normalizeJsonRecord",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/leads/leadCommon.ts",
-      "line": 90,
+      "line": 81,
       "hash": "a51423e5009f",
       "signature": "export normalizeJsonRecord"
     },
@@ -10877,22 +10827,12 @@
       "signature": "assignQueueEntry(req: Request,res: Response)"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 15,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts#orchestrationTasks",
       "name": "orchestrationTasks",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 26,
+      "line": 17,
       "hash": "417f66dcb72a",
       "signature": "export orchestrationTasks"
     },
@@ -10902,7 +10842,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 28,
+      "line": 19,
       "hash": "b7139044849b",
       "signature": "export quotaState"
     },
@@ -10912,7 +10852,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 34,
+      "line": 25,
       "hash": "621074d019f7",
       "signature": "export ORCHESTRATION_STATE_FILE"
     },
@@ -10922,7 +10862,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 35,
+      "line": 26,
       "hash": "16c6ca7bf90e",
       "signature": "export ORCHESTRATION_SNAPSHOT_DIR"
     },
@@ -10932,7 +10872,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 37,
+      "line": 28,
       "hash": "96adac416137",
       "signature": "computeMetrics(tasks: OrchestrationTask[])"
     },
@@ -10942,7 +10882,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 62,
+      "line": 53,
       "hash": "64de318089f7",
       "signature": "buildPersistedState(snapshotMeta?: SnapshotMeta)"
     },
@@ -10952,7 +10892,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 77,
+      "line": 68,
       "hash": "da217a9d81ed",
       "signature": "ensureDir(dirPath: string)"
     },
@@ -10962,7 +10902,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 85,
+      "line": 76,
       "hash": "07fe5a12a083",
       "signature": "writeStateToFile(filePath: string,snapshotMeta?: SnapshotMeta)"
     },
@@ -10972,7 +10912,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 92,
+      "line": 83,
       "hash": "3d665691bdd4",
       "signature": "persistState()"
     },
@@ -10982,7 +10922,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 100,
+      "line": 91,
       "hash": "87c96b41a19b",
       "signature": "applyPersistedState(parsed: Partial<PersistedOrchestrationState>)"
     },
@@ -10992,7 +10932,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 118,
+      "line": 109,
       "hash": "c4f175352f73",
       "signature": "readStateFile(filePath: string)"
     },
@@ -11002,7 +10942,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 125,
+      "line": 116,
       "hash": "049ab55910dc",
       "signature": "hydrateState()"
     },
@@ -11012,7 +10952,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 137,
+      "line": 128,
       "hash": "0df21ac9678c",
       "signature": "calculateDailyPremiumCap()"
     },
@@ -11022,7 +10962,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts",
-      "line": 142,
+      "line": 133,
       "hash": "256eb4f4e238",
       "signature": "getTaskState(profile: AssistantExecutionProfile,requestedTier: ModelTier)"
     },
@@ -12107,14 +12047,14 @@
       "signature": "export secondarySalesDealsController"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/tenants/tenantCommon.ts#routeParamToString",
+      "id": "White-Caves-Server:White-Caves-Server/server/controllers/shared/routeParams.fp.ts#routeParamToString",
       "name": "routeParamToString",
-      "kind": "export",
+      "kind": "fp-function",
       "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
-      "line": 9,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
+      "file": "White-Caves-Server/server/controllers/shared/routeParams.fp.ts",
+      "line": 10,
+      "hash": "d10a820b1622",
+      "signature": "fp-function routeParamToString"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/tenants/tenantCommon.ts#VALID_TENANT_STATUSES",
@@ -12122,7 +12062,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
-      "line": 20,
+      "line": 11,
       "hash": "86d7a480be01",
       "signature": "export VALID_TENANT_STATUSES"
     },
@@ -12267,22 +12207,12 @@
       "signature": "export getTransactionById"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/controllers/users/userCommon.ts#routeParamToString",
-      "name": "routeParamToString",
-      "kind": "export",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/controllers/users/userCommon.ts",
-      "line": 10,
-      "hash": "b877434324bf",
-      "signature": "export routeParamToString"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/users/userCommon.ts#ALL_VALID_ROLES",
       "name": "ALL_VALID_ROLES",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/users/userCommon.ts",
-      "line": 23,
+      "line": 14,
       "hash": "0563be545186",
       "signature": "export ALL_VALID_ROLES"
     },
@@ -12292,7 +12222,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/users/userCommon.ts",
-      "line": 26,
+      "line": 17,
       "hash": "f8ea4ac3fe29",
       "signature": "export VALID_STATUSES"
     },
@@ -33010,8 +32940,8 @@
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/deviceStatusSync.fp.ts",
       "line": 16,
-      "hash": "455b45ad4c84",
-      "signature": "writeAtomicDeviceStatus(digits: string,sessionId: string,baseDir: string = path.resolve(process.cwd(), 'data', 'device-status'))"
+      "hash": "2c52839f939c",
+      "signature": "writeAtomicDeviceStatus(digits: string,sessionId: string,baseDir: string = path.resolve(process.cwd(), 'data', 'device-status'),linkedAt: string = '',tmpSuffix: string = `${process.pid}`)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/dh2AkoyaSheetIngestor.ts#DEFAULT_AKOYA_SHEET_ID",
@@ -49129,7 +49059,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 300,
+      "line": 306,
       "hash": "c810f7c395e7",
       "signature": "export pairingHandshakeService"
     },
@@ -49140,8 +49070,8 @@
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
       "line": 74,
-      "hash": "bfec75fc3a9f",
-      "signature": "buildPairingStageEvent(simId: string,stage: PairingSessionStage,rawPhone?: string,timestamp: string = new Date().toISOString(),opts?: BuildPairingStageOptions)"
+      "hash": "70f5e49cf8fd",
+      "signature": "buildPairingStageEvent(simId: string,stage: PairingSessionStage,rawPhone?: string,timestamp: string = '',opts?: BuildPairingStageOptions)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts#isMinifiedPairingRejectionError",
@@ -51465,136 +51395,6 @@
       "signature": "calculateZoeConfidence(intent: string,matchedItems: number)"
     },
     {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "name": "PROPERTY_STATUS_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 14,
-      "hash": "8aff8ffc0f6e",
-      "signature": "fp-function PROPERTY_STATUS_CODES"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "name": "PROJECT_D2_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 25,
-      "hash": "2c40a54fd55d",
-      "signature": "fp-function PROJECT_D2_CODES"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "name": "LAYOUT_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 55,
-      "hash": "e9c502e24b45",
-      "signature": "fp-function LAYOUT_CODES"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "name": "VIEW_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 69,
-      "hash": "7a5c416ecfff",
-      "signature": "fp-function VIEW_CODES"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "name": "RESPONSE_STATUS_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 81,
-      "hash": "6467ff894708",
-      "signature": "fp-function RESPONSE_STATUS_CODES"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "name": "encodePropertyStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 121,
-      "hash": "d575e0e20da6",
-      "signature": "fp-function encodePropertyStatus"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "name": "encodeProjectCluster",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 124,
-      "hash": "7d114a693bdb",
-      "signature": "fp-function encodeProjectCluster"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeLayout",
-      "name": "encodeLayout",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 127,
-      "hash": "48933c1af5dc",
-      "signature": "fp-function encodeLayout"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeView",
-      "name": "encodeView",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 130,
-      "hash": "e327cc051fbc",
-      "signature": "fp-function encodeView"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "name": "encodeResponseStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 133,
-      "hash": "5e611e1be677",
-      "signature": "fp-function encodeResponseStatus"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "name": "normalizePhoneE164",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 140,
-      "hash": "4c0bb445acd3",
-      "signature": "normalizePhoneE164(raw: string | null | undefined,defaultCountryCode = '971')"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "name": "hydratePropertyForCrm",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 214,
-      "hash": "9ba10a3d1054",
-      "signature": "hydratePropertyForCrm(record: RawPropertyRecord)"
-    },
-    {
-      "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "name": "hydratePropertyForPublicWeb",
-      "kind": "fp-function",
-      "repo": "White-Caves-Server",
-      "file": "White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts",
-      "line": 235,
-      "hash": "57a457485786",
-      "signature": "hydratePropertyForPublicWeb(record: RawPropertyRecord)"
-    },
-    {
       "id": "White-Caves-Server:White-Caves-Server/server/shared/codecs/meshTopologyMatrix.fp.ts#MESH_TOPOLOGY_LIMITS",
       "name": "MESH_TOPOLOGY_LIMITS",
       "kind": "fp-function",
@@ -53103,7 +52903,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 69,
+      "line": 74,
       "hash": "7a5c416ecfff",
       "signature": "fp-function VIEW_CODES"
     },
@@ -53113,7 +52913,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 81,
+      "line": 86,
       "hash": "6467ff894708",
       "signature": "fp-function RESPONSE_STATUS_CODES"
     },
@@ -53123,7 +52923,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 121,
+      "line": 126,
       "hash": "d575e0e20da6",
       "signature": "fp-function encodePropertyStatus"
     },
@@ -53133,7 +52933,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 124,
+      "line": 129,
       "hash": "7d114a693bdb",
       "signature": "fp-function encodeProjectCluster"
     },
@@ -53143,7 +52943,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 127,
+      "line": 132,
       "hash": "48933c1af5dc",
       "signature": "fp-function encodeLayout"
     },
@@ -53153,7 +52953,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 130,
+      "line": 135,
       "hash": "e327cc051fbc",
       "signature": "fp-function encodeView"
     },
@@ -53163,7 +52963,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 133,
+      "line": 138,
       "hash": "5e611e1be677",
       "signature": "fp-function encodeResponseStatus"
     },
@@ -53173,7 +52973,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 142,
+      "line": 147,
       "hash": "4c0bb445acd3",
       "signature": "normalizePhoneE164(raw: string | null | undefined,defaultCountryCode = '971')"
     },
@@ -53183,7 +52983,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 205,
+      "line": 213,
       "hash": "9ba10a3d1054",
       "signature": "hydratePropertyForCrm(record: RawPropertyRecord)"
     },
@@ -53193,7 +52993,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 226,
+      "line": 234,
       "hash": "57a457485786",
       "signature": "hydratePropertyForPublicWeb(record: RawPropertyRecord)"
     },
@@ -55365,36 +55165,6 @@
       "line": 102,
       "hash": "b3944c7b1bbf",
       "signature": "resolveSuitesForFiles(files)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/scripts/validate-structure.ts#importedModules",
-      "name": "importedModules",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/scripts/validate-structure.ts",
-      "line": 87,
-      "hash": "4adb84f0b44a",
-      "signature": "importedModules(content,fileName = 'source.ts')"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/scripts/validate-structure.ts#comparePathDebt",
-      "name": "comparePathDebt",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/scripts/validate-structure.ts",
-      "line": 113,
-      "hash": "99b9cda0b122",
-      "signature": "comparePathDebt(current,baseline)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/scripts/validate-structure.ts#validateStructure",
-      "name": "validateStructure",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/scripts/validate-structure.ts",
-      "line": 174,
-      "hash": "52918152e934",
-      "signature": "validateStructure()"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
@@ -59357,132 +59127,6 @@
       "line": 58,
       "hash": "483afea70bd4",
       "signature": "export INITIAL_STANDBY_ROSTER"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#assertSuperUser",
-      "name": "assertSuperUser",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 13,
-      "hash": "6c9a45435ebe",
-      "signature": "assertSuperUser(sessionUserEmail?: string)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#renameDepartmentNode",
-      "name": "renameDepartmentNode",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 24,
-      "hash": "40ad456649de",
-      "signature": "renameDepartmentNode(nodeId: string,newTitle: string,userEmail?: string)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#reorderDepartmentNodes",
-      "name": "reorderDepartmentNodes",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 44,
-      "hash": "ce7d73dbd5d1",
-      "signature": "reorderDepartmentNodes(orderedIds: string[],userEmail?: string)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#createSubDepartment",
-      "name": "createSubDepartment",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 63,
-      "hash": "4afc3db8e39d",
-      "signature": "createSubDepartment(parentDeptId: string,title: string,slug: string,code: string,userEmail?: string)",
-      "rupId": "ACT-12-001"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#createTeamSquad",
-      "name": "createTeamSquad",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 95,
-      "hash": "5e0ccd883106",
-      "signature": "createTeamSquad(subDepartmentId: string,name: string,supervisorId: string,userEmail?: string)",
-      "rupId": "ACT-12-002"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#renameTeamSquad",
-      "name": "renameTeamSquad",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 117,
-      "hash": "57bcf6b7ed30",
-      "signature": "renameTeamSquad(squadId: string,newName: string,userEmail?: string)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#assignMemberToSquad",
-      "name": "assignMemberToSquad",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 133,
-      "hash": "2e59692e11e5",
-      "signature": "assignMemberToSquad(personnelId: string,targetSquadId: string | null,userEmail?: string)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#promoteDemotePersonnel",
-      "name": "promoteDemotePersonnel",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 178,
-      "hash": "59746b03bffb",
-      "signature": "promoteDemotePersonnel(personnelId: string,newRole: 'DIRECTOR' | 'MANAGER' | 'SUPERVISOR' | 'EMPLOYEE' | 'INTERN',userEmail?: string)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#updateAIPersonaPrompt",
-      "name": "updateAIPersonaPrompt",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 196,
-      "hash": "0dbb614e73da",
-      "signature": "updateAIPersonaPrompt(personnelId: string,newPrompt: string,userEmail?: string)",
-      "rupId": "ACT-12-003"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#createDepartment",
-      "name": "createDepartment",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 212,
-      "hash": "b70c5733199c",
-      "signature": "createDepartment(title: string,slug: string,code: string,color?: string,icon?: string,description?: string,userEmail?: string)",
-      "rupId": "ACT-12-004"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#updateDepartmentDetails",
-      "name": "updateDepartmentDetails",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 248,
-      "hash": "f6c18afd8e21",
-      "signature": "updateDepartmentDetails(nodeId: string,updates: {\n    title?: string;\n    description?: string;\n    color?: string;\n    icon?: string;\n  },userEmail?: string)",
-      "rupId": "ACT-12-005"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#deleteDepartmentNode",
-      "name": "deleteDepartmentNode",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts",
-      "line": 271,
-      "hash": "a7fed6381810",
-      "signature": "deleteDepartmentNode(nodeId: string,userEmail?: string)",
-      "rupId": "ACT-12-006"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/DepartmentDetailPage.tsx#DepartmentDetailPage",
@@ -135244,136 +134888,6 @@
       "signature": "react-component UnifiedWorkspaceUserFooter"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "name": "PROPERTY_STATUS_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 14,
-      "hash": "8aff8ffc0f6e",
-      "signature": "fp-function PROPERTY_STATUS_CODES"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "name": "PROJECT_D2_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 25,
-      "hash": "2c40a54fd55d",
-      "signature": "fp-function PROJECT_D2_CODES"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "name": "LAYOUT_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 55,
-      "hash": "e9c502e24b45",
-      "signature": "fp-function LAYOUT_CODES"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "name": "VIEW_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 74,
-      "hash": "7a5c416ecfff",
-      "signature": "fp-function VIEW_CODES"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "name": "RESPONSE_STATUS_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 86,
-      "hash": "6467ff894708",
-      "signature": "fp-function RESPONSE_STATUS_CODES"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "name": "encodePropertyStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 126,
-      "hash": "d575e0e20da6",
-      "signature": "fp-function encodePropertyStatus"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "name": "encodeProjectCluster",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 129,
-      "hash": "7d114a693bdb",
-      "signature": "fp-function encodeProjectCluster"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeLayout",
-      "name": "encodeLayout",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 132,
-      "hash": "48933c1af5dc",
-      "signature": "fp-function encodeLayout"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeView",
-      "name": "encodeView",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 135,
-      "hash": "e327cc051fbc",
-      "signature": "fp-function encodeView"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "name": "encodeResponseStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 138,
-      "hash": "5e611e1be677",
-      "signature": "fp-function encodeResponseStatus"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "name": "normalizePhoneE164",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 145,
-      "hash": "4c0bb445acd3",
-      "signature": "normalizePhoneE164(raw: string | null | undefined,defaultCountryCode = '971')"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "name": "hydratePropertyForCrm",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 222,
-      "hash": "9ba10a3d1054",
-      "signature": "hydratePropertyForCrm(record: RawPropertyRecord)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "name": "hydratePropertyForPublicWeb",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 243,
-      "hash": "57a457485786",
-      "signature": "hydratePropertyForPublicWeb(record: RawPropertyRecord)"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/meshTopologyMatrix.fp.ts#MESH_TOPOLOGY_LIMITS",
       "name": "MESH_TOPOLOGY_LIMITS",
       "kind": "fp-function",
@@ -161644,7 +161158,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 69,
+      "line": 74,
       "hash": "7a5c416ecfff",
       "signature": "fp-function VIEW_CODES"
     },
@@ -161654,7 +161168,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 81,
+      "line": 86,
       "hash": "6467ff894708",
       "signature": "fp-function RESPONSE_STATUS_CODES"
     },
@@ -161664,7 +161178,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 121,
+      "line": 126,
       "hash": "d575e0e20da6",
       "signature": "fp-function encodePropertyStatus"
     },
@@ -161674,7 +161188,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 124,
+      "line": 129,
       "hash": "7d114a693bdb",
       "signature": "fp-function encodeProjectCluster"
     },
@@ -161684,7 +161198,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 127,
+      "line": 132,
       "hash": "48933c1af5dc",
       "signature": "fp-function encodeLayout"
     },
@@ -161694,7 +161208,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 130,
+      "line": 135,
       "hash": "e327cc051fbc",
       "signature": "fp-function encodeView"
     },
@@ -161704,7 +161218,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 133,
+      "line": 138,
       "hash": "5e611e1be677",
       "signature": "fp-function encodeResponseStatus"
     },
@@ -161714,7 +161228,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 142,
+      "line": 147,
       "hash": "4c0bb445acd3",
       "signature": "normalizePhoneE164(raw: string | null | undefined,defaultCountryCode = '971')"
     },
@@ -161724,7 +161238,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 205,
+      "line": 213,
       "hash": "9ba10a3d1054",
       "signature": "hydratePropertyForCrm(record: RawPropertyRecord)"
     },
@@ -161734,7 +161248,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts",
-      "line": 226,
+      "line": 234,
       "hash": "57a457485786",
       "signature": "hydratePropertyForPublicWeb(record: RawPropertyRecord)"
     },
@@ -164153,136 +163667,6 @@
       "signature": "useLocale()"
     },
     {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "name": "PROPERTY_STATUS_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 14,
-      "hash": "8aff8ffc0f6e",
-      "signature": "fp-function PROPERTY_STATUS_CODES"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "name": "PROJECT_D2_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 25,
-      "hash": "2c40a54fd55d",
-      "signature": "fp-function PROJECT_D2_CODES"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "name": "LAYOUT_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 55,
-      "hash": "e9c502e24b45",
-      "signature": "fp-function LAYOUT_CODES"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "name": "VIEW_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 69,
-      "hash": "7a5c416ecfff",
-      "signature": "fp-function VIEW_CODES"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "name": "RESPONSE_STATUS_CODES",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 81,
-      "hash": "6467ff894708",
-      "signature": "fp-function RESPONSE_STATUS_CODES"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "name": "encodePropertyStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 121,
-      "hash": "d575e0e20da6",
-      "signature": "fp-function encodePropertyStatus"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "name": "encodeProjectCluster",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 124,
-      "hash": "7d114a693bdb",
-      "signature": "fp-function encodeProjectCluster"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeLayout",
-      "name": "encodeLayout",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 127,
-      "hash": "48933c1af5dc",
-      "signature": "fp-function encodeLayout"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeView",
-      "name": "encodeView",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 130,
-      "hash": "e327cc051fbc",
-      "signature": "fp-function encodeView"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "name": "encodeResponseStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 133,
-      "hash": "5e611e1be677",
-      "signature": "fp-function encodeResponseStatus"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "name": "normalizePhoneE164",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 140,
-      "hash": "4c0bb445acd3",
-      "signature": "normalizePhoneE164(raw: string | null | undefined,defaultCountryCode = '971')"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "name": "hydratePropertyForCrm",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 214,
-      "hash": "9ba10a3d1054",
-      "signature": "hydratePropertyForCrm(record: RawPropertyRecord)"
-    },
-    {
-      "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "name": "hydratePropertyForPublicWeb",
-      "kind": "fp-function",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts",
-      "line": 235,
-      "hash": "57a457485786",
-      "signature": "hydratePropertyForPublicWeb(record: RawPropertyRecord)"
-    },
-    {
       "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/meshTopologyMatrix.fp.ts#MESH_TOPOLOGY_LIMITS",
       "name": "MESH_TOPOLOGY_LIMITS",
       "kind": "fp-function",
@@ -166349,14 +165733,6 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
       "symbolB": "White-Caves-Server:White-Caves-Server/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Server",
@@ -166373,33 +165749,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#PROPERTY_STATUS_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166421,33 +165773,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#PROJECT_D2_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166469,33 +165797,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#LAYOUT_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166517,33 +165821,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#VIEW_CODES",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#VIEW_CODES",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#VIEW_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166565,33 +165845,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#RESPONSE_STATUS_CODES",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166613,33 +165869,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodePropertyStatus",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#encodePropertyStatus",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodePropertyStatus",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166661,33 +165893,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeProjectCluster",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#encodeProjectCluster",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeProjectCluster",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeLayout",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeLayout",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166709,33 +165917,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeLayout",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeLayout",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeLayout",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#encodeLayout",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeLayout",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeLayout",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeView",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeView",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166757,33 +165941,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeView",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeView",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeView",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#encodeView",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeView",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeView",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166805,33 +165965,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeResponseStatus",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#encodeResponseStatus",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#encodeResponseStatus",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166853,33 +165989,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#normalizePhoneE164",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#normalizePhoneE164",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#normalizePhoneE164",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166901,33 +166013,9 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForCrm",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/shared/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     },
@@ -166949,23 +166037,7 @@
     },
     {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
       "symbolB": "White-Caves-Web:White-Caves-Web/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "repoA": "Aegis-Sterling",
-      "repoB": "White-Caves-Web",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "Aegis-Sterling:Aegis-Sterling/shared/contracts/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
-      "symbolB": "White-Caves-Web:White-Caves-Web/src/lib/codecs/akoyaPmsCodec.fp.ts#hydratePropertyForPublicWeb",
       "repoA": "Aegis-Sterling",
       "repoB": "White-Caves-Web",
       "reason": "ast-overlap",
@@ -167452,30 +166524,6 @@
       "similarity": 0.2
     },
     {
-      "symbolA": "White-Caves-Server:White-Caves-Server/scripts/validate-structure.ts#importedModules",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/scripts/validate-structure.ts#importedModules",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/scripts/validate-structure.ts#comparePathDebt",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/scripts/validate-structure.ts#comparePathDebt",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/scripts/validate-structure.ts#validateStructure",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/scripts/validate-structure.ts#validateStructure",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
       "symbolA": "White-Caves-Server:White-Caves-Server/server/agents/registry/aiccHierarchy.ts#SANCTUM_DEPARTMENTS",
       "symbolB": "White-Caves-Server:White-Caves-Server/server/services/sanctum/sanctumTreeMath.fp.ts#SANCTUM_DEPARTMENTS",
       "repoA": "White-Caves-Server",
@@ -167570,102 +166618,6 @@
       "repoB": "White-Caves-Server",
       "reason": "duplicate-name",
       "similarity": 0.2
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#assertSuperUser",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#assertSuperUser",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#renameDepartmentNode",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#renameDepartmentNode",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#reorderDepartmentNodes",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#reorderDepartmentNodes",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#createSubDepartment",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#createSubDepartment",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#createTeamSquad",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#createTeamSquad",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#renameTeamSquad",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#renameTeamSquad",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#assignMemberToSquad",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#assignMemberToSquad",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#promoteDemotePersonnel",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#promoteDemotePersonnel",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#updateAIPersonaPrompt",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#updateAIPersonaPrompt",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#createDepartment",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#createDepartment",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#updateDepartmentDetails",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#updateDepartmentDetails",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/app/(dashboard)/departments/actions.ts#deleteDepartmentNode",
-      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/app/(dashboard)/departments/actions.ts#deleteDepartmentNode",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Frontend",
-      "reason": "ast-overlap",
-      "similarity": 1
     },
     {
       "symbolA": "White-Caves-Server:White-Caves-Server/server/auth/constants/authPolicy.constants.ts#FOUNDER_EMAIL",
@@ -167892,62 +166844,6 @@
       "similarity": 0.25
     },
     {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/appointments/appointmentCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/tenants/tenantCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#routeParamToString",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/users/userCommon.ts#routeParamToString",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
       "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/agents/agentCommon.ts#VALID_STATUSES",
       "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/appointments/appointmentCommon.ts#VALID_STATUSES",
       "repoA": "White-Caves-Server",
@@ -168152,6 +167048,494 @@
       "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/utils/relationalSidebarUtils.constants.ts#DEPARTMENTS",
       "repoA": "White-Caves-Server",
       "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentCommon.ts#COLORS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/styles/theme.legacy.ts#COLORS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentQueryController.ts#getDepartments",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/relationalSidebarAPI.ts#getDepartments",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/departments/departmentQueryController.ts#getDepartmentKpis",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/departmentAssistantMap.ts#getDepartmentKpis",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommissionController.ts#getSummary",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/deduplicationService.ts#getSummary",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "duplicate-name",
+      "similarity": 0.25
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommissionController.ts#createCommission",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/commissionsAPI.ts#createCommission",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.08
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommissionController.ts#createCommission",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmService.ts#createCommission",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommissionController.ts#updateCommission",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/commissionsAPI.ts#updateCommission",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/finance/financeCommissionController.ts#updateCommission",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmService.ts#updateCommission",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.14
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/henry/henryRecordController.ts#getHealth",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaConnectionController.ts#getHealth",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/henry/henryRecordController.ts#getHealth",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/phase6/phase6SecurityPresenceController.ts#getHealth",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadBulkImportController.ts#bulkImportLeads",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/leadsAPI.ts#bulkImportLeads",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.13
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCommon.ts#VALID_LEAD_STATUSES",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/leasing/leasingOpsSeeds.ts#VALID_LEAD_STATUSES",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCrudController.ts#createLead",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/leadsAPI.ts#createLead",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.13
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCrudController.ts#updateLead",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/leadsAPI.ts#updateLead",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadCrudController.ts#deleteLead",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/leadsAPI.ts#deleteLead",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.14
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leads/leadQueryController.ts#getLeadById",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/mocks/mockDataGenerated.ts#getLeadById",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/leases/leaseCommon.ts#createPdcSchedule",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/utils/generatePdcSchedule.ts#createPdcSchedule",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 0.83
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaConnectionController.ts#getStatus",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationStatusController.ts#getStatus",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaConnectionController.ts#connectLinda",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/store/slices/lindaSlice.ts#connectLinda",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaConnectionController.ts#disconnectLinda",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/store/slices/lindaSlice.ts#disconnectLinda",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaMessageController.ts#sendMessage",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/nadia/nadiaMessageController.ts#sendMessage",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaMessageController.ts#sendMessage",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/store/slices/nadiaSlice.ts#sendMessage",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/linda/lindaMessageController.ts#sendMessage",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/store/slices/whatsapp/thunks.ts#sendMessage",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/market/marketReportController.ts#getSnapshots",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationSnapshotController.ts#getSnapshots",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/nadia/nadiaConversationController.ts#closeConversation",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/store/slices/nadiaSlice.ts#closeConversation",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationCommon.ts#calculateDailyPremiumCap",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/config/subagentOrchestration.ts#calculateDailyPremiumCap",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.5
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/orchestration/orchestrationTypes.ts#ASSISTANT_EXECUTION_PROFILES",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/config/subagentOrchestration.ts#ASSISTANT_EXECUTION_PROFILES",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/phase6/phase6Common.ts#notificationService",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/NotificationService.ts#notificationService",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/phase6/phase6Common.ts#requireAuth",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/middleware/auth.ts#requireAuth",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/phase6/phase6QueueController.ts#getQueueStats",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/nadia/queueAnalyticsAndAssign.ts#getQueueStats",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "duplicate-name",
+      "similarity": 0.5
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/properties/propertyCreateController.ts#createProperty",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/propertiesAPI.ts#createProperty",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.13
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/properties/propertyDetailController.ts#getPropertyById",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/mocks/mockDataGenerated.ts#getPropertyById",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/properties/propertyUpdateController.ts#updateProperty",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/propertiesAPI.ts#updateProperty",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/properties/propertyUpdateController.ts#deleteProperty",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/propertiesAPI.ts#deleteProperty",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.14
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/transactions/transactionMutationController.ts#createTransaction",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmService.ts#createTransaction",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.17
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/transactions/transactionMutationController.ts#updateTransaction",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmService.ts#updateTransaction",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.14
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/transactions/transactionMutationController.ts#deleteTransaction",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmService.ts#deleteTransaction",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.25
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/transactions/transactionQueryController.ts#getTransactionById",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/mocks/mockDataGenerated.ts#getTransactionById",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/controllers/users/userMutationController.ts#updateUserStatus",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/services/crmExtendedService.ts#updateUserStatus",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "duplicate-name",
+      "similarity": 0.2
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/assistants108Registry.data.ts#EXECUTIVE_COMMAND_1",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/assistants108Registry.data.ts#EXECUTIVE_COMMAND_1",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/assistants108Registry.data.ts#CORPORATE_DEPARTMENTS_12",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/assistants108Registry.data.ts#CORPORATE_DEPARTMENTS_12",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/assistants108Registry.data.ts#CORPORATE_DEPARTMENTS_12",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/assistants35Registry/assistants35.departments.ts#CORPORATE_DEPARTMENTS_12",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/assistants108Registry.data.ts#SUPERVISORS_108",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/assistants108Registry.data.ts#SUPERVISORS_108",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/assistants108Registry.data.ts#CANONICAL_COUNTS",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/assistants108Registry.data.ts#CANONICAL_COUNTS",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/assistants108Taxonomy.data.ts#SUPERVISOR_TAXONOMY_108",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/data/assistants108Taxonomy.data.ts#SUPERVISOR_TAXONOMY_108",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/comprehensiveSeed.ts#DUBAI_COMMUNITIES",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/linda-core/imported/src/intelligence/DubaiCommunitiesEngine.ts#DUBAI_COMMUNITIES",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/comprehensiveSeed.ts#DUBAI_COMMUNITIES",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AgentListingForm/AgentListingForm.data.ts#DUBAI_COMMUNITIES",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/comprehensiveSeed.ts#DUBAI_COMMUNITIES",
+      "symbolB": "White-Caves-Frontend:White-Caves-Frontend/src/utils/faker/properties.ts#DUBAI_COMMUNITIES",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Frontend",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/index.ts#SERVICES_SEED",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/index.ts#SERVICES_SEED",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part1.ts#SERVICES_SEED_PART_1",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part1.ts#SERVICES_SEED_PART_1",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part1_chunks/part1.c1.ts#SERVICES_SEED_PART_1_CHUNK_1",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part1_chunks/part1.c1.ts#SERVICES_SEED_PART_1_CHUNK_1",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part1_chunks/part1.c2.ts#SERVICES_SEED_PART_1_CHUNK_2",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part1_chunks/part1.c2.ts#SERVICES_SEED_PART_1_CHUNK_2",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part1_chunks/part1.c3.ts#SERVICES_SEED_PART_1_CHUNK_3",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part1_chunks/part1.c3.ts#SERVICES_SEED_PART_1_CHUNK_3",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part1_chunks/part1.c4.ts#SERVICES_SEED_PART_1_CHUNK_4",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part1_chunks/part1.c4.ts#SERVICES_SEED_PART_1_CHUNK_4",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part2.ts#SERVICES_SEED_PART_2",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part2.ts#SERVICES_SEED_PART_2",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part2_chunks/part2.c1.ts#SERVICES_SEED_PART_2_CHUNK_1",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part2_chunks/part2.c1.ts#SERVICES_SEED_PART_2_CHUNK_1",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part2_chunks/part2.c2.ts#SERVICES_SEED_PART_2_CHUNK_2",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part2_chunks/part2.c2.ts#SERVICES_SEED_PART_2_CHUNK_2",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part2_chunks/part2.c3.ts#SERVICES_SEED_PART_2_CHUNK_3",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part2_chunks/part2.c3.ts#SERVICES_SEED_PART_2_CHUNK_3",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part3.ts#SERVICES_SEED_PART_3",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part3.ts#SERVICES_SEED_PART_3",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part3_chunks/part3.c1.ts#SERVICES_SEED_PART_3_CHUNK_1",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part3_chunks/part3.c1.ts#SERVICES_SEED_PART_3_CHUNK_1",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
+      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part3_chunks/part3.c2.ts#SERVICES_SEED_PART_3_CHUNK_2",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part3_chunks/part3.c2.ts#SERVICES_SEED_PART_3_CHUNK_2",
+      "repoA": "White-Caves-Server",
+      "repoB": "White-Caves-Server",
       "reason": "ast-overlap",
       "similarity": 1
     }
@@ -168372,12 +167756,6 @@
     "ACT-11-022": "3d8400f754d7",
     "ACT-11-023": "919e9b678d74",
     "ACT-11-024": "59090ac92df6",
-    "ACT-12-001": "4afc3db8e39d",
-    "ACT-12-002": "5e0ccd883106",
-    "ACT-12-003": "0dbb614e73da",
-    "ACT-12-004": "b70c5733199c",
-    "ACT-12-005": "f6c18afd8e21",
-    "ACT-12-006": "a7fed6381810",
     "ACT-12-007": "ef7b80c436f4",
     "ACT-12-008": "99fce8df068d",
     "ACT-12-009": "8a3d0b9ee991",

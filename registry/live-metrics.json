@@ -1,6 +1,6 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T18:57:01.798Z",
+  "generatedAt": "2026-12-20T19:17:16.106Z",
   "actors": {
     "totalAiAgents": 266,
     "aegisEngineeringDirectors": 12,
@@ -24,16 +24,16 @@
     }
   },
   "rupTriads": {
-    "totalActions": 494,
+    "totalActions": 488,
     "domainObjects": 0,
-    "linkedSymbols": 494,
+    "linkedSymbols": 488,
     "unlinkedActions": 0
   },
   "codebase": {
-    "totalSymbols": 16565,
-    "totalFiles": 6899,
+    "totalSymbols": 16504,
+    "totalFiles": 6895,
     "oopServices": 799,
-    "fpModules": 1645,
+    "fpModules": 1607,
     "reactComponents": 2439,
     "apiRoutes": 274,
     "prismaModels": 143,
