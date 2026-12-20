@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-10",
+  "name": "Gosling",
+  "handle": "@Gosling",
+  "title": "Director of Cross-Platform Mobile Engineering",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Cross-Platform Mobile Engineering",
+    "department": "Mobile",
+    "departmentId": 10,
+    "departmentSlug": "dept-10-mobile",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "flash",
+  "skills": [
+    "ts-typecheck-triage",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "White-Caves-Mobile Expo/React Native modules, offline sync, and mobile builds.",
+  "ontology": {
+    "object": "Mobile Engineering Artifact",
+    "actor": "aegis-dir-10 (@Gosling)",
+    "action": "DIRECT_DEPT_10_MOBILE"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d10-n1",
+      "handle": "@Jobs",
+      "file": "node-01-jobs.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d10-n2",
+      "handle": "@Rubin",
+      "file": "node-02-rubin.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d10-n3",
+      "handle": "@Matias",
+      "file": "node-03-matias.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d10-n4",
+      "handle": "@Federighi",
+      "file": "node-04-federighi.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d10-n5",
+      "handle": "@Cheyer",
+      "file": "node-05-cheyer.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d10-n6",
+      "handle": "@Forstall",
+      "file": "node-06-forstall.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d10-n7",
+      "handle": "@Hertzfeld",
+      "file": "node-07-hertzfeld.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d10-n8",
+      "handle": "@Atkinson",
+      "file": "node-08-atkinson.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d10-n9",
+      "handle": "@Kare",
+      "file": "node-09-kare.agent.json"
+    }
+  ]
+}

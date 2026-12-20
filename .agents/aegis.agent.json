@@ -149,23 +149,47 @@
     },
     "riskProfiles": {
       "security": {
-        "requiredChecks": ["test:run", "verify:runtime:dry", "audit"],
-        "optionalChecks": ["test:e2e:accessibility"]
+        "requiredChecks": [
+          "test:run",
+          "verify:runtime:dry",
+          "audit"
+        ],
+        "optionalChecks": [
+          "test:e2e:accessibility"
+        ]
       },
       "auth": {
-        "requiredChecks": ["test:run", "verify:runtime:dry", "test:assistant-contract"],
-        "optionalChecks": ["test:e2e:smoke"]
+        "requiredChecks": [
+          "test:run",
+          "verify:runtime:dry",
+          "test:assistant-contract"
+        ],
+        "optionalChecks": [
+          "test:e2e:smoke"
+        ]
       },
       "database": {
-        "requiredChecks": ["test:run", "verify:runtime:dry", "build"],
+        "requiredChecks": [
+          "test:run",
+          "verify:runtime:dry",
+          "build"
+        ],
         "optionalChecks": []
       },
       "payment": {
-        "requiredChecks": ["test:run", "verify:runtime:dry", "build"],
-        "optionalChecks": ["audit"]
+        "requiredChecks": [
+          "test:run",
+          "verify:runtime:dry",
+          "build"
+        ],
+        "optionalChecks": [
+          "audit"
+        ]
       },
       "general": {
-        "requiredChecks": ["test:run"],
+        "requiredChecks": [
+          "test:run"
+        ],
         "optionalChecks": []
       }
     }
@@ -195,27 +219,48 @@
       "googleAIStudio": {
         "model": "Gemini 2.0 Flash",
         "cost": "0 USD (Free Tier)",
-        "assignedAgents": ["@Victoria", "@Sofia", "@Nova", "@Quark", "@Margaret"]
+        "assignedAgents": [
+          "@Victoria",
+          "@Sofia",
+          "@Nova",
+          "@Quark",
+          "@Margaret"
+        ]
       },
       "groqConsole": {
         "model": "Llama 3.1 70B",
         "cost": "0 USD (Free Tier)",
-        "assignedAgents": ["@Invoice", "@Joelle", "@Orion", "@Zara"]
+        "assignedAgents": [
+          "@Invoice",
+          "@Joelle",
+          "@Orion",
+          "@Zara"
+        ]
       },
       "deepSeekChat": {
         "model": "DeepSeek V3",
         "cost": "0 USD (Free Tier)",
-        "assignedAgents": ["@Cassie", "@Pulse"]
+        "assignedAgents": [
+          "@Cassie",
+          "@Pulse"
+        ]
       }
     },
     "premiumTier": {
       "anthropic": {
         "model": "Claude 3.5 Sonnet / Opus",
-        "assignedAgents": ["@Ada", "@Grace", "@S5"]
+        "assignedAgents": [
+          "@Ada",
+          "@Grace",
+          "@S5"
+        ]
       },
       "openAI": {
         "model": "GPT-4o",
-        "assignedAgents": ["@Mira", "@Katherine"]
+        "assignedAgents": [
+          "@Mira",
+          "@Katherine"
+        ]
       }
     }
   },
@@ -285,111 +330,125 @@
   },
   "workforceSeparationArchitecture": {
     "aegisSoftwareEngineering": {
-      "description": "Autonomous Software Engineering, Architecture, Testing, CI/CD, and Codebase Orchestration Mesh — V2 Pure Engineering Matrix",
+      "description": "Autonomous Software Engineering, Architecture, Testing, CI/CD, and Codebase Orchestration Mesh — All-Male CS Greats",
       "rootFolder": ".agents/aegis-engineering",
-      "protocol": "BHAKTI_1_12_108",
-      "framework": "White Caves Engineering Matrix V2 (1-12-108 Software Core)",
-      "version": "v2",
-      "sovereignLeader": "AEGIS (Level 0 Orchestrator)",
+      "protocol": "SOVEREIGN_MESH_1_12_108",
+      "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+      "version": "v6",
+      "genderPolicy": "ALL_MALE",
+      "clientContactAllowed": false,
+      "sovereignLeader": "Aegis Sterling (RootOrchestrator)",
       "departmentsCount": 12,
       "nodesPerDepartment": 9,
       "totalEngineeringNodes": 108,
       "departments": [
         {
           "id": 1,
-          "name": "Autonomous Agent Orchestration & Prompt Engineering Core",
-          "slug": "dept-01-agent-orchestration",
-          "director": "@Ada",
-          "directorRole": "Principal Multi-Agent System Architect",
-          "manifest": ".agents/aegis-engineering/dept-01-agent-orchestration/dept-manifest.json"
+          "name": "Architecture",
+          "slug": "dept-01-architecture",
+          "director": "@Turing",
+          "directorRole": "Director of Architecture & Multi-Agent Orchestration",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-01-architecture/dept-manifest.json"
         },
         {
           "id": 2,
-          "name": "User Interface (UI/UX) View Primitive Architecture",
-          "slug": "dept-02-ui-ux-view-primitives",
-          "director": "@Una",
-          "directorRole": "Principal UI Component Palette Architect",
-          "manifest": ".agents/aegis-engineering/dept-02-ui-ux-view-primitives/dept-manifest.json"
+          "name": "TypeScript/Typecheck",
+          "slug": "dept-02-typescript",
+          "director": "@Hejlsberg",
+          "directorRole": "Director of TypeScript & Static Type Safety",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-02-typescript/dept-manifest.json"
         },
         {
           "id": 3,
-          "name": "Cross-Platform Mobile Engine Engineering",
-          "slug": "dept-03-cross-platform-mobile",
-          "director": "@Iris",
-          "directorRole": "Principal Cross-Platform Mobile Architect",
-          "manifest": ".agents/aegis-engineering/dept-03-cross-platform-mobile/dept-manifest.json"
+          "name": "Testing/Vitest",
+          "slug": "dept-03-testing",
+          "director": "@Beck",
+          "directorRole": "Director of Automated Testing & Vitest Verification",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-03-testing/dept-manifest.json"
         },
         {
           "id": 4,
-          "name": "High-Throughput Backend & Distributed Core Systems",
-          "slug": "dept-04-backend-distributed-systems",
-          "director": "@Mira",
-          "directorRole": "Principal Server Infrastructure Systems Architect",
-          "manifest": ".agents/aegis-engineering/dept-04-backend-distributed-systems/dept-manifest.json"
+          "name": "Security/Gates",
+          "slug": "dept-04-security",
+          "director": "@Diffie",
+          "directorRole": "Director of Security & Verification Gates",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-04-security/dept-manifest.json"
         },
         {
           "id": 5,
-          "name": "Relational Schemas & Cloud Object Key Data Stores",
-          "slug": "dept-05-relational-schemas-data",
-          "director": "@Barbara",
-          "directorRole": "Principal Relational Database Architect",
-          "manifest": ".agents/aegis-engineering/dept-05-relational-schemas-data/dept-manifest.json"
+          "name": "Deduplication/Optimization",
+          "slug": "dept-05-dedup",
+          "director": "@Knuth",
+          "directorRole": "Director of Deduplication & Algorithmic Optimization",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-05-dedup/dept-manifest.json"
         },
         {
           "id": 6,
-          "name": "Distributed Gateway Hubs & Cross-Service API Routers",
-          "slug": "dept-06-gateway-api-routers",
-          "director": "@Ruchi",
-          "directorRole": "Principal API Platform Gateway Architect",
-          "manifest": ".agents/aegis-engineering/dept-06-gateway-api-routers/dept-manifest.json"
+          "name": "12-Way Refactoring",
+          "slug": "dept-06-twelve-way",
+          "director": "@Dijkstra",
+          "directorRole": "Director of 12-Way Wilkes Architecture & File Limits",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-06-twelve-way/dept-manifest.json"
         },
         {
           "id": 7,
-          "name": "Application Defense & Cryptographic Integrity Gates (SecOps)",
-          "slug": "dept-07-secops-cryptographic-gates",
-          "director": "@Sofia",
-          "directorRole": "Principal Cyber Security Shield Architect",
-          "manifest": ".agents/aegis-engineering/dept-07-secops-cryptographic-gates/dept-manifest.json"
+          "name": "Backend/Prisma",
+          "slug": "dept-07-backend",
+          "director": "@Codd",
+          "directorRole": "Director of Backend Services & Prisma Schema",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-07-backend/dept-manifest.json"
         },
         {
           "id": 8,
-          "name": "DevOps CI/CD Pipelines & Site Reliability Automation (SRE)",
-          "slug": "dept-08-devops-cicd-sre",
-          "director": "@Gwynne",
-          "directorRole": "Principal Code Delivery Automation Director",
-          "manifest": ".agents/aegis-engineering/dept-08-devops-cicd-sre/dept-manifest.json"
+          "name": "Frontend/React",
+          "slug": "dept-08-frontend",
+          "director": "@Kay",
+          "directorRole": "Director of Frontend CRM & React Architecture",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-08-frontend/dept-manifest.json"
         },
         {
           "id": 9,
-          "name": "Vector Typography, UI Layout Assets & Canvas Tuning",
-          "slug": "dept-09-typography-layout-assets",
-          "director": "@Victoria",
-          "directorRole": "Principal Visual Branding Token Architect",
-          "manifest": ".agents/aegis-engineering/dept-09-typography-layout-assets/dept-manifest.json"
+          "name": "Next.js/Web",
+          "slug": "dept-09-web",
+          "director": "@BernersLee",
+          "directorRole": "Director of Next.js Web Portal & SEO",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-09-web/dept-manifest.json"
         },
         {
           "id": 10,
-          "name": "Localization i18n Translation & Bidirectional Compilers",
-          "slug": "dept-10-localization-i18n-rtl",
-          "director": "@Invoice",
-          "directorRole": "Principal Universal i18n Systems Architect",
-          "manifest": ".agents/aegis-engineering/dept-10-localization-i18n-rtl/dept-manifest.json"
+          "name": "Mobile",
+          "slug": "dept-10-mobile",
+          "director": "@Gosling",
+          "directorRole": "Director of Cross-Platform Mobile Engineering",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-10-mobile/dept-manifest.json"
         },
         {
           "id": 11,
-          "name": "Autonomous Machine Vision & Optical Character Recognition",
-          "slug": "dept-11-machine-vision-ocr",
-          "director": "@Rania",
-          "directorRole": "Principal Computer Vision Systems Lead",
-          "manifest": ".agents/aegis-engineering/dept-11-machine-vision-ocr/dept-manifest.json"
+          "name": "Knowledge/Learning",
+          "slug": "dept-11-knowledge",
+          "director": "@Shannon",
+          "directorRole": "Director of Knowledge Persistence & Learning Loop",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-11-knowledge/dept-manifest.json"
         },
         {
           "id": 12,
-          "name": "Defensive Coding, SQA & Automated End-to-End Testing",
-          "slug": "dept-12-sqa-e2e-testing",
-          "director": "@Rachel_QA",
-          "directorRole": "Principal Software Quality Assurance Architect",
-          "manifest": ".agents/aegis-engineering/dept-12-sqa-e2e-testing/dept-manifest.json"
+          "name": "Cross-Repo Sync",
+          "slug": "dept-12-sync",
+          "director": "@Lamport",
+          "directorRole": "Director of Cross-Repo Synchronization",
+          "gender": "Male",
+          "manifest": ".agents/aegis-engineering/dept-12-sync/dept-manifest.json"
         }
       ]
     },
@@ -398,6 +457,9 @@
       "rootFolder": ".agents/zoe-business-assistants",
       "uiHubFolder": "src/config/ai-command-center",
       "protocol": "MESH_1_12_108",
+      "genderPolicy": "ALL_FEMALE",
+      "orchestrationScope": "COMPANY_BUSINESS_OPERATIONS_ONLY",
+      "aegisDevSubagentPool": false,
       "executiveLeader": "@Zoe (Chief Operations Officer & Executive AI Partner)",
       "buyingAndSellingActivitySplit": {
         "OFF_PLAN_PRIMARY": {

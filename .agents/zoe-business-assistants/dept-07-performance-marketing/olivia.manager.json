@@ -22,5 +22,12 @@
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-07-performance-marketing/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-07-performance-marketing"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-07-performance-marketing",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Performance Marketing & Lead Acquisition (Marketing Director & Growth Engine Lead)",
+    "actor": "olivia (Olivia)",
+    "action": "MANAGE_META_GOOGLE_TIKTOK_LUXURY_AD_BUDGET_MANAGEMENT"
+  }
 }

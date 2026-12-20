@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-04",
+  "name": "Diffie",
+  "handle": "@Diffie",
+  "title": "Director of Security & Verification Gates",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Security & Verification Gates",
+    "department": "Security/Gates",
+    "departmentId": 4,
+    "departmentSlug": "dept-04-security",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "pro",
+  "skills": [
+    "security-audit",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "Security hardening, secrets vault enforcement, and deterministic verification gates.",
+  "ontology": {
+    "object": "Security/Gates Engineering Artifact",
+    "actor": "aegis-dir-04 (@Diffie)",
+    "action": "DIRECT_DEPT_04_SECURITY"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d04-n1",
+      "handle": "@Shamir",
+      "file": "node-01-shamir.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d04-n2",
+      "handle": "@Rivest",
+      "file": "node-02-rivest.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d04-n3",
+      "handle": "@Adleman",
+      "file": "node-03-adleman.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d04-n4",
+      "handle": "@Hellman",
+      "file": "node-04-hellman.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d04-n5",
+      "handle": "@Merkle",
+      "file": "node-05-merkle.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d04-n6",
+      "handle": "@Schneier",
+      "file": "node-06-schneier.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d04-n7",
+      "handle": "@Saltzer",
+      "file": "node-07-saltzer.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d04-n8",
+      "handle": "@Schroeder",
+      "file": "node-08-schroeder.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d04-n9",
+      "handle": "@Anderson",
+      "file": "node-09-anderson.agent.json"
+    }
+  ]
+}

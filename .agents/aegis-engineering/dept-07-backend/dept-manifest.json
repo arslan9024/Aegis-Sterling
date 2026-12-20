@@ -1,0 +1,70 @@
+{
+  "departmentId": 7,
+  "slug": "dept-07-backend",
+  "domain": "Backend/Prisma",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-07",
+    "handle": "@Codd",
+    "title": "Director of Backend Services & Prisma Schema",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d07-n1",
+      "name": "@Date",
+      "gender": "Male",
+      "file": "node-01-date.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n2",
+      "name": "@Chamberlin",
+      "gender": "Male",
+      "file": "node-02-chamberlin.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n3",
+      "name": "@Stonebraker",
+      "gender": "Male",
+      "file": "node-03-stonebraker.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n4",
+      "name": "@Gray",
+      "gender": "Male",
+      "file": "node-04-gray.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n5",
+      "name": "@Bernstein",
+      "gender": "Male",
+      "file": "node-05-bernstein.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n6",
+      "name": "@Selinger",
+      "gender": "Male",
+      "file": "node-06-selinger.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n7",
+      "name": "@codd-jr",
+      "gender": "Male",
+      "file": "node-07-codd-jr.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n8",
+      "name": "@Wong",
+      "gender": "Male",
+      "file": "node-08-wong.agent.json"
+    },
+    {
+      "id": "aegis-sub-d07-n9",
+      "name": "@DeWitt",
+      "gender": "Male",
+      "file": "node-09-de-witt.agent.json"
+    }
+  ]
+}

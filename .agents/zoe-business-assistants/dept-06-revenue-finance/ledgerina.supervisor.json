@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-06-revenue-finance/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-06-revenue-finance"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-06-revenue-finance",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Revenue, Finance & Treasury (General Ledger & Trial Balance Supervisor)",
+    "actor": "ledgerina (Ledgerina)",
+    "action": "EXECUTE_ASSETS_LIABILITIES_EQUITY_CHECK"
+  }
 }

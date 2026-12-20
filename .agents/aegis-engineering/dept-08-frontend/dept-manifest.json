@@ -1,0 +1,70 @@
+{
+  "departmentId": 8,
+  "slug": "dept-08-frontend",
+  "domain": "Frontend/React",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-08",
+    "handle": "@Kay",
+    "title": "Director of Frontend CRM & React Architecture",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d08-n1",
+      "name": "@Sutherland",
+      "gender": "Male",
+      "file": "node-01-sutherland.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n2",
+      "name": "@Engelbart",
+      "gender": "Male",
+      "file": "node-02-engelbart.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n3",
+      "name": "@Nielsen",
+      "gender": "Male",
+      "file": "node-03-nielsen.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n4",
+      "name": "@Norman",
+      "gender": "Male",
+      "file": "node-04-norman.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n5",
+      "name": "@Shneiderman",
+      "gender": "Male",
+      "file": "node-05-shneiderman.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n6",
+      "name": "@Eich",
+      "gender": "Male",
+      "file": "node-06-eich.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n7",
+      "name": "@Abramov",
+      "gender": "Male",
+      "file": "node-07-abramov.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n8",
+      "name": "@Crockford",
+      "gender": "Male",
+      "file": "node-08-crockford.agent.json"
+    },
+    {
+      "id": "aegis-sub-d08-n9",
+      "name": "@Resig",
+      "gender": "Male",
+      "file": "node-09-resig.agent.json"
+    }
+  ]
+}

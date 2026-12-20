@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-11",
+  "name": "Shannon",
+  "handle": "@Shannon",
+  "title": "Director of Knowledge Persistence & Learning Loop",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Knowledge Persistence & Learning Loop",
+    "department": "Knowledge/Learning",
+    "departmentId": 11,
+    "departmentSlug": "dept-11-knowledge",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "flash_lite",
+  "skills": [
+    "session-handover",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "AEGIS learning loop, scan finding persistence, and architectural decision records.",
+  "ontology": {
+    "object": "Knowledge/Learning Engineering Artifact",
+    "actor": "aegis-dir-11 (@Shannon)",
+    "action": "DIRECT_DEPT_11_KNOWLEDGE"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d11-n1",
+      "handle": "@Bush",
+      "file": "node-01-bush.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d11-n2",
+      "handle": "@Nelson",
+      "file": "node-02-nelson.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d11-n3",
+      "handle": "@Wiener",
+      "file": "node-03-wiener.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d11-n4",
+      "handle": "@Ashby",
+      "file": "node-04-ashby.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d11-n5",
+      "handle": "@Pearl",
+      "file": "node-05-pearl.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d11-n6",
+      "handle": "@Vapnik",
+      "file": "node-06-vapnik.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d11-n7",
+      "handle": "@Hinton",
+      "file": "node-07-hinton.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d11-n8",
+      "handle": "@LeCun",
+      "file": "node-08-le-cun.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d11-n9",
+      "handle": "@Bengio",
+      "file": "node-09-bengio.agent.json"
+    }
+  ]
+}

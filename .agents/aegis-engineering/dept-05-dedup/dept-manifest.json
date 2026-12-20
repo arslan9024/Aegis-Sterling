@@ -1,0 +1,70 @@
+{
+  "departmentId": 5,
+  "slug": "dept-05-dedup",
+  "domain": "Deduplication/Optimization",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-05",
+    "handle": "@Knuth",
+    "title": "Director of Deduplication & Algorithmic Optimization",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d05-n1",
+      "name": "@Tarjan",
+      "gender": "Male",
+      "file": "node-01-tarjan.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n2",
+      "name": "@Hopcroft",
+      "gender": "Male",
+      "file": "node-02-hopcroft.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n3",
+      "name": "@Karp",
+      "gender": "Male",
+      "file": "node-03-karp.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n4",
+      "name": "@Sedgewick",
+      "gender": "Male",
+      "file": "node-04-sedgewick.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n5",
+      "name": "@Bentley",
+      "gender": "Male",
+      "file": "node-05-bentley.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n6",
+      "name": "@Cormen",
+      "gender": "Male",
+      "file": "node-06-cormen.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n7",
+      "name": "@Leiserson",
+      "gender": "Male",
+      "file": "node-07-leiserson.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n8",
+      "name": "@Aho",
+      "gender": "Male",
+      "file": "node-08-aho.agent.json"
+    },
+    {
+      "id": "aegis-sub-d05-n9",
+      "name": "@Ullman",
+      "gender": "Male",
+      "file": "node-09-ullman.agent.json"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "departmentId": 12,
+  "slug": "dept-12-sync",
+  "domain": "Cross-Repo Sync",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-12",
+    "handle": "@Lamport",
+    "title": "Director of Cross-Repo Synchronization",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d12-n1",
+      "name": "@Lynch",
+      "gender": "Male",
+      "file": "node-01-lynch.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n2",
+      "name": "@Fischer",
+      "gender": "Male",
+      "file": "node-02-fischer.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n3",
+      "name": "@Paterson",
+      "gender": "Male",
+      "file": "node-03-paterson.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n4",
+      "name": "@Liskov-B",
+      "gender": "Male",
+      "file": "node-04-liskov-b.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n5",
+      "name": "@Brewer",
+      "gender": "Male",
+      "file": "node-05-brewer.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n6",
+      "name": "@Gilbert",
+      "gender": "Male",
+      "file": "node-06-gilbert.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n7",
+      "name": "@Chandy",
+      "gender": "Male",
+      "file": "node-07-chandy.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n8",
+      "name": "@Misra",
+      "gender": "Male",
+      "file": "node-08-misra.agent.json"
+    },
+    {
+      "id": "aegis-sub-d12-n9",
+      "name": "@Mattern",
+      "gender": "Male",
+      "file": "node-09-mattern.agent.json"
+    }
+  ]
+}

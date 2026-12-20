@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-07",
+  "name": "Codd",
+  "handle": "@Codd",
+  "title": "Director of Backend Services & Prisma Schema",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Backend Services & Prisma Schema",
+    "department": "Backend/Prisma",
+    "departmentId": 7,
+    "departmentSlug": "dept-07-backend",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "pro",
+  "skills": [
+    "whitecaves-ejari-rules",
+    "security-audit"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "Express/Node APIs, Prisma schema truth, RBAC, and UAE statutory compliance.",
+  "ontology": {
+    "object": "Backend/Prisma Engineering Artifact",
+    "actor": "aegis-dir-07 (@Codd)",
+    "action": "DIRECT_DEPT_07_BACKEND"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d07-n1",
+      "handle": "@Date",
+      "file": "node-01-date.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d07-n2",
+      "handle": "@Chamberlin",
+      "file": "node-02-chamberlin.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d07-n3",
+      "handle": "@Stonebraker",
+      "file": "node-03-stonebraker.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d07-n4",
+      "handle": "@Gray",
+      "file": "node-04-gray.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d07-n5",
+      "handle": "@Bernstein",
+      "file": "node-05-bernstein.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d07-n6",
+      "handle": "@Selinger",
+      "file": "node-06-selinger.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d07-n7",
+      "handle": "@codd-jr",
+      "file": "node-07-codd-jr.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d07-n8",
+      "handle": "@Wong",
+      "file": "node-08-wong.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d07-n9",
+      "handle": "@DeWitt",
+      "file": "node-09-de-witt.agent.json"
+    }
+  ]
+}

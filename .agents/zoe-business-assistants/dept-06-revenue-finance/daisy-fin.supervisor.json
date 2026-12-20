@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-06-revenue-finance/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-06-revenue-finance"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-06-revenue-finance",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Revenue, Finance & Treasury (365-Day Treasury Forecast Supervisor)",
+    "actor": "daisy_fin (Daisy)",
+    "action": "EXECUTE_ROLLING_365_DAY_RUNWAY_SIMULATOR"
+  }
 }

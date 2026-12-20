@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-02-strategic-offplan/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-02-strategic-offplan"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-02-strategic-offplan",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Strategic Off-Plan Developments (Oqood Pre-Handover Supervisor)",
+    "actor": "yasmine_offplan (Yasmine)",
+    "action": "EXECUTE_OQOOD_CERTIFICATE_VERIFICATION"
+  }
 }

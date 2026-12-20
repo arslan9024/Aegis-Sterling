@@ -1,0 +1,34 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-sub-d10-n8",
+  "name": "Atkinson",
+  "handle": "@Atkinson",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_ENGINEERING_NODE",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 3,
+    "department": "Mobile",
+    "departmentId": 10,
+    "departmentSlug": "dept-10-mobile",
+    "nodeNumber": 8,
+    "reportingTo": "@Gosling (Director of Cross-Platform Mobile Engineering)"
+  },
+  "skills": [
+    "ts-typecheck-triage",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "ontology": {
+    "object": "Mobile Slice (@Atkinson)",
+    "actor": "aegis-sub-d10-n8 (@Atkinson)",
+    "action": "EXECUTE_ATKINSON"
+  }
+}

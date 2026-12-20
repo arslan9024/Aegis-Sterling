@@ -1,0 +1,70 @@
+{
+  "departmentId": 6,
+  "slug": "dept-06-twelve-way",
+  "domain": "12-Way Refactoring",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-06",
+    "handle": "@Dijkstra",
+    "title": "Director of 12-Way Wilkes Architecture & File Limits",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d06-n1",
+      "name": "@Hoare",
+      "gender": "Male",
+      "file": "node-01-hoare.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n2",
+      "name": "@Lampson",
+      "gender": "Male",
+      "file": "node-02-lampson.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n3",
+      "name": "@Meyer",
+      "gender": "Male",
+      "file": "node-03-meyer.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n4",
+      "name": "@Yourdon",
+      "gender": "Male",
+      "file": "node-04-yourdon.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n5",
+      "name": "@Constantine",
+      "gender": "Male",
+      "file": "node-05-constantine.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n6",
+      "name": "@Jackson",
+      "gender": "Male",
+      "file": "node-06-jackson.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n7",
+      "name": "@Boehm",
+      "gender": "Male",
+      "file": "node-07-boehm.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n8",
+      "name": "@Booch",
+      "gender": "Male",
+      "file": "node-08-booch.agent.json"
+    },
+    {
+      "id": "aegis-sub-d06-n9",
+      "name": "@Jacobson",
+      "gender": "Male",
+      "file": "node-09-jacobson.agent.json"
+    }
+  ]
+}

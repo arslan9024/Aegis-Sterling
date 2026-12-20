@@ -1,0 +1,34 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-sub-d11-n5",
+  "name": "Pearl",
+  "handle": "@Pearl",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_ENGINEERING_NODE",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 3,
+    "department": "Knowledge/Learning",
+    "departmentId": 11,
+    "departmentSlug": "dept-11-knowledge",
+    "nodeNumber": 5,
+    "reportingTo": "@Shannon (Director of Knowledge Persistence & Learning Loop)"
+  },
+  "skills": [
+    "session-handover",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "ontology": {
+    "object": "Knowledge/Learning Slice (@Pearl)",
+    "actor": "aegis-sub-d11-n5 (@Pearl)",
+    "action": "EXECUTE_PEARL"
+  }
+}

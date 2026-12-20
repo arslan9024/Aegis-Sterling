@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-12-market-intelligence/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-12-market-intelligence"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-12-market-intelligence",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Market Intelligence & IoT Data Science (Geospatial Search Heatmap Supervisor)",
+    "actor": "juno (Juno)",
+    "action": "EXECUTE_SEARCH_VOLUME_HEATMAP_GENERATION"
+  }
 }

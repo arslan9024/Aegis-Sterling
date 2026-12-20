@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-07-performance-marketing/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-07-performance-marketing"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-07-performance-marketing",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Performance Marketing & Lead Acquisition (Google Dubai SEO Supervisor)",
+    "actor": "amber (Amber)",
+    "action": "EXECUTE_RICH_SCHEMA_JSON_LD_INJECTION"
+  }
 }

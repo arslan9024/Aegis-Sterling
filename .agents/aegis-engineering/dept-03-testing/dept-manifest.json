@@ -1,0 +1,70 @@
+{
+  "departmentId": 3,
+  "slug": "dept-03-testing",
+  "domain": "Testing/Vitest",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-03",
+    "handle": "@Beck",
+    "title": "Director of Automated Testing & Vitest Verification",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d03-n1",
+      "name": "@Fowler",
+      "gender": "Male",
+      "file": "node-01-fowler.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n2",
+      "name": "@Feathers",
+      "gender": "Male",
+      "file": "node-02-feathers.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n3",
+      "name": "@Meszaros",
+      "gender": "Male",
+      "file": "node-03-meszaros.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n4",
+      "name": "@North",
+      "gender": "Male",
+      "file": "node-04-north.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n5",
+      "name": "@Crispin",
+      "gender": "Male",
+      "file": "node-05-crispin.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n6",
+      "name": "@Pettichord",
+      "gender": "Male",
+      "file": "node-06-pettichord.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n7",
+      "name": "@Bach",
+      "gender": "Male",
+      "file": "node-07-bach.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n8",
+      "name": "@Kaner",
+      "gender": "Male",
+      "file": "node-08-kaner.agent.json"
+    },
+    {
+      "id": "aegis-sub-d03-n9",
+      "name": "@Whittaker",
+      "gender": "Male",
+      "file": "node-09-whittaker.agent.json"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "departmentId": 1,
+  "slug": "dept-01-architecture",
+  "domain": "Architecture",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-01",
+    "handle": "@Turing",
+    "title": "Director of Architecture & Multi-Agent Orchestration",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d01-n1",
+      "name": "@vonNeumann",
+      "gender": "Male",
+      "file": "node-01-von-neumann.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n2",
+      "name": "@McCarthy",
+      "gender": "Male",
+      "file": "node-02-mc-carthy.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n3",
+      "name": "@Minsky",
+      "gender": "Male",
+      "file": "node-03-minsky.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n4",
+      "name": "@Simon",
+      "gender": "Male",
+      "file": "node-04-simon.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n5",
+      "name": "@Newell",
+      "gender": "Male",
+      "file": "node-05-newell.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n6",
+      "name": "@Brooks",
+      "gender": "Male",
+      "file": "node-06-brooks.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n7",
+      "name": "@Parnas",
+      "gender": "Male",
+      "file": "node-07-parnas.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n8",
+      "name": "@Wirth",
+      "gender": "Male",
+      "file": "node-08-wirth.agent.json"
+    },
+    {
+      "id": "aegis-sub-d01-n9",
+      "name": "@Backus",
+      "gender": "Male",
+      "file": "node-09-backus.agent.json"
+    }
+  ]
+}

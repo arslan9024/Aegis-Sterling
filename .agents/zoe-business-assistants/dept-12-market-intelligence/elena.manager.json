@@ -22,5 +22,12 @@
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-12-market-intelligence/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-12-market-intelligence"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-12-market-intelligence",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Market Intelligence & IoT Data Science (Chief Research Officer & Predictive Modeling Lead)",
+    "actor": "elena (Elena)",
+    "action": "MANAGE_DLD_OPEN_DATA_TRANSACTION_TREND_MODELING"
+  }
 }

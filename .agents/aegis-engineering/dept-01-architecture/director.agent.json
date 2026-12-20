@@ -1,0 +1,95 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-01",
+  "name": "Turing",
+  "handle": "@Turing",
+  "title": "Director of Architecture & Multi-Agent Orchestration",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Architecture & Multi-Agent Orchestration",
+    "department": "Architecture",
+    "departmentId": 1,
+    "departmentSlug": "dept-01-architecture",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "pro",
+  "skills": [
+    "aegis-infinite-crucible",
+    "strategic-planner",
+    "orchestration-progress-intelligence"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command",
+    "search_web"
+  ],
+  "scope": "System architecture, AEGIS protocol invariants (AEG-001..AEG-042), and wave orchestration.",
+  "ontology": {
+    "object": "Architecture Engineering Artifact",
+    "actor": "aegis-dir-01 (@Turing)",
+    "action": "DIRECT_DEPT_01_ARCHITECTURE"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d01-n1",
+      "handle": "@vonNeumann",
+      "file": "node-01-von-neumann.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d01-n2",
+      "handle": "@McCarthy",
+      "file": "node-02-mc-carthy.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d01-n3",
+      "handle": "@Minsky",
+      "file": "node-03-minsky.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d01-n4",
+      "handle": "@Simon",
+      "file": "node-04-simon.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d01-n5",
+      "handle": "@Newell",
+      "file": "node-05-newell.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d01-n6",
+      "handle": "@Brooks",
+      "file": "node-06-brooks.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d01-n7",
+      "handle": "@Parnas",
+      "file": "node-07-parnas.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d01-n8",
+      "handle": "@Wirth",
+      "file": "node-08-wirth.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d01-n9",
+      "handle": "@Backus",
+      "file": "node-09-backus.agent.json"
+    }
+  ]
+}

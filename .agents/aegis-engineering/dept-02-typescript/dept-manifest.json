@@ -1,0 +1,70 @@
+{
+  "departmentId": 2,
+  "slug": "dept-02-typescript",
+  "domain": "TypeScript/Typecheck",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-02",
+    "handle": "@Hejlsberg",
+    "title": "Director of TypeScript & Static Type Safety",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d02-n1",
+      "name": "@Milner",
+      "gender": "Male",
+      "file": "node-01-milner.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n2",
+      "name": "@Cardelli",
+      "gender": "Male",
+      "file": "node-02-cardelli.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n3",
+      "name": "@Reynolds",
+      "gender": "Male",
+      "file": "node-03-reynolds.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n4",
+      "name": "@Girard",
+      "gender": "Male",
+      "file": "node-04-girard.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n5",
+      "name": "@Pierce",
+      "gender": "Male",
+      "file": "node-05-pierce.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n6",
+      "name": "@Wadler",
+      "gender": "Male",
+      "file": "node-06-wadler.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n7",
+      "name": "@Odersky",
+      "gender": "Male",
+      "file": "node-07-odersky.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n8",
+      "name": "@Stroustrup",
+      "gender": "Male",
+      "file": "node-08-stroustrup.agent.json"
+    },
+    {
+      "id": "aegis-sub-d02-n9",
+      "name": "@Lattner",
+      "gender": "Male",
+      "file": "node-09-lattner.agent.json"
+    }
+  ]
+}

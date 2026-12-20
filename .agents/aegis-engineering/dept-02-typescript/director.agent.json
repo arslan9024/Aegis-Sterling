@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-02",
+  "name": "Hejlsberg",
+  "handle": "@Hejlsberg",
+  "title": "Director of TypeScript & Static Type Safety",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of TypeScript & Static Type Safety",
+    "department": "TypeScript/Typecheck",
+    "departmentId": 2,
+    "departmentSlug": "dept-02-typescript",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "flash",
+  "skills": [
+    "ts-typecheck-triage",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "Strict TypeScript compilation, tsconfig hygiene, and zero-error typecheck triage.",
+  "ontology": {
+    "object": "TypeScript/Typecheck Engineering Artifact",
+    "actor": "aegis-dir-02 (@Hejlsberg)",
+    "action": "DIRECT_DEPT_02_TYPESCRIPT"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d02-n1",
+      "handle": "@Milner",
+      "file": "node-01-milner.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d02-n2",
+      "handle": "@Cardelli",
+      "file": "node-02-cardelli.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d02-n3",
+      "handle": "@Reynolds",
+      "file": "node-03-reynolds.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d02-n4",
+      "handle": "@Girard",
+      "file": "node-04-girard.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d02-n5",
+      "handle": "@Pierce",
+      "file": "node-05-pierce.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d02-n6",
+      "handle": "@Wadler",
+      "file": "node-06-wadler.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d02-n7",
+      "handle": "@Odersky",
+      "file": "node-07-odersky.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d02-n8",
+      "handle": "@Stroustrup",
+      "file": "node-08-stroustrup.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d02-n9",
+      "handle": "@Lattner",
+      "file": "node-09-lattner.agent.json"
+    }
+  ]
+}

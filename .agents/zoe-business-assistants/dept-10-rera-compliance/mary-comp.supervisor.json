@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-10-rera-compliance/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-10-rera-compliance"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-10-rera-compliance",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Regulatory Affairs & RERA Compliance (Master Inventory & Spreadsheet Validator)",
+    "actor": "mary_comp (Mary)",
+    "action": "EXECUTE_PROPERTY_MATRIX_DEDUPLICATION"
+  }
 }

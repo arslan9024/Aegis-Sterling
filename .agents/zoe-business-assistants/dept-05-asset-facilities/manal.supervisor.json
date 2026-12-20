@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-05-asset-facilities/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-05-asset-facilities"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-05-asset-facilities",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Asset Management & Facilities (DH2 Hub) (Security Gates & Visitor Passes Supervisor)",
+    "actor": "manal (Manal)",
+    "action": "EXECUTE_VISITOR_GATE_PASS_QR_DISPATCH"
+  }
 }

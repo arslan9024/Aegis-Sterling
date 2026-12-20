@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-08-client-experience/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-08-client-experience"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-08-client-experience",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Corporate Communications & Client Experience (Dispute Resolution & Escalation Supervisor)",
+    "actor": "althea (Althea)",
+    "action": "EXECUTE_SLA_BREACH_IMMEDIATE_REMEDY"
+  }
 }

@@ -89,9 +89,8 @@
 
 ## 3. Track 1 (`108` Engineering Nodes) & Track 2 (`120` Business Assistants)
 
-- **Track 1 (`.agents/aegis-engineering/` & `.agents/skills/aegis-dept-01..12`):** `12` Engineering Depts × `9` Nodes = `108` specialists:
-  - `01` Orchestration (`@Ada`, `AEG-001`–`005`,`040`–`042`) | `02` UI/UX (`@Una`, `AEG-008`–`010`) | `03` Mobile (`@Iris`, `AEG-006`–`007`) | `04` Backend (`@Mira`, `AEG-019`–`020`,`027`) | `05` Prisma Data (`@Barbara`, `AEG-013`–`015`,`037`–`039`) | `06` API Gateway (`@Ruchi`, `AEG-011`–`012`) | `07` SecOps (`@Sofia`, `AEG-004`,`016`–`018`) | `08` DevOps/SRE (`@Gwynne`, `AEG-021`–`022`) | `09` Design/PDF (`@Victoria`, `AEG-025`–`026`) | `10` i18n/RTL & FinTech (`@Invoice`, `AEG-005`,`028`–`031`) | `11` Vision/OCR (`@Rania`, `AEG-034`–`036`) | `12` SQA/E2E (`@Rachel_QA`, `AEG-022`–`024`).
-- **Track 2 (`.agents/zoe-business-assistants/`):** `12` Brokerage Depts × (`1` Manager + `9` Supervisors) = `120` business assistants wired to `src/config/ai-command-center/master-workforce-grid.json`.
+- **Track 1 (`.agents/aegis-engineering/` — All-Male CS Greats, `clientContactAllowed: false`):** `12` Engineering Depts × `9` Nodes = `108` specialists (`@Turing`, `@Hejlsberg`, `@Beck`, `@Diffie`, `@Knuth`, `@Dijkstra`, `@Codd`, `@Kay`, `@BernersLee`, `@Wozniak`, `@Shannon`, `@Lamport`) synced from `registry/aegisTeamRoster.ts`.
+- **Track 2 (`.agents/zoe-business-assistants/` & `.agents/skills/zoe-sanctum-dept-*` — All-Female Company AI Employees, `aegisDevSubagentPool: false`):** `12` Brokerage Depts × (`1` Manager + `9` Supervisors) = `120` business assistants wired to `zoeEngine.fp.js` + `zoeEngine.constants.js` and `sanctumRoster.names.json`.
 
 ---
 
@@ -140,3 +139,5 @@ All orchestration and task executions by **Aegis Sterling** are perpetually boun
 4. **Self-Learning & Self-Healing:** Aegis Sterling continuously updates its own knowledge base, protocols, and documentation as new patterns, edge cases, and architectural learnings emerge across development cycles.
 5. **Centralized .agents/ in Aegis-Sterling:** The canonical .agents/ directory lives exclusively inside Aegis-Sterling/.agents. Individual project repositories (White-Caves-Frontend, White-Caves-Server, White-Caves-Mobile, White-Caves-Web) MUST NOT maintain local .agents/ directories. All cross-repo protocols, skills, and agent configs resolve from Aegis-Sterling/.agents.
 6. **Cross-Repo Modular Skills:** Centralized skill library under Aegis-Sterling/.agents/skills/ serving all specialized requirements across frontend, backend, mobile, and devops repositories.
+7. **Strict Team Separation & Dynamic ESM Zero-Hardcoded Protocol (`AEG-058`):** AEGIS Engineering (100% Male CS Greats) and Zoe's AICC-Sanctum (100% Female company AI employees) are strictly separated; every team member declares `ontology: { object, actor, action }`; all URLs, ports, routes, timeouts, and lookup tables live exclusively in `*.constants.*` / `*.data.*` and are imported dynamically via ESM; enforced automatically by `npm --prefix .. run aegis:gates` (`check-roster-separation.ts` + `check-hardcoded-values.ts`).
+8. **Single Source of Truth Law (`TURING-SSOT-021`):** Every roster, schema, port, route, and constant MUST have exactly one canonical SSOT (`Aegis-Sterling/registry/aegisTeamRoster.ts` for AEGIS; `sanctumRoster.names.json` + `.agents/zoe-business-assistants/` for Zoe; `White-Caves-Server/prisma/schema.prisma` for DB); all consumers import or generate from the SSOT with zero duplicate mirrors.

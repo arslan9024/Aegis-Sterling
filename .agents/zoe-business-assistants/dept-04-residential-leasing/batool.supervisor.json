@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-04-residential-leasing/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-04-residential-leasing"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-04-residential-leasing",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Portfolio Management & Residential Leasing (Lease Renewals Automation Supervisor)",
+    "actor": "batool (Batool)",
+    "action": "EXECUTE_90_DAY_RENEWAL_NOTICE_AUTOMATED_EMAIL"
+  }
 }

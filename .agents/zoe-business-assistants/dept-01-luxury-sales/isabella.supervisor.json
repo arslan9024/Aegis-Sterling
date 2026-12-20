@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-01-luxury-sales/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-01-luxury-sales"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-01-luxury-sales",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Luxury Sales & Brokerage (Broker Mandates Supervisor)",
+    "actor": "isabella (Isabella)",
+    "action": "EXECUTE_FORM_B_BROKERAGE_AGREEMENTS"
+  }
 }

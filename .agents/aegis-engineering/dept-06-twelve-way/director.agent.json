@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-06",
+  "name": "Dijkstra",
+  "handle": "@Dijkstra",
+  "title": "Director of 12-Way Wilkes Architecture & File Limits",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of 12-Way Wilkes Architecture & File Limits",
+    "department": "12-Way Refactoring",
+    "departmentId": 6,
+    "departmentSlug": "dept-06-twelve-way",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "pro",
+  "skills": [
+    "aegis-task",
+    "pr-review-checklist"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "350-line single-purpose file law (AEG-042) and 12-Way barrel modularization.",
+  "ontology": {
+    "object": "12-Way Refactoring Engineering Artifact",
+    "actor": "aegis-dir-06 (@Dijkstra)",
+    "action": "DIRECT_DEPT_06_TWELVE_WAY"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d06-n1",
+      "handle": "@Hoare",
+      "file": "node-01-hoare.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d06-n2",
+      "handle": "@Lampson",
+      "file": "node-02-lampson.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d06-n3",
+      "handle": "@Meyer",
+      "file": "node-03-meyer.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d06-n4",
+      "handle": "@Yourdon",
+      "file": "node-04-yourdon.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d06-n5",
+      "handle": "@Constantine",
+      "file": "node-05-constantine.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d06-n6",
+      "handle": "@Jackson",
+      "file": "node-06-jackson.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d06-n7",
+      "handle": "@Boehm",
+      "file": "node-07-boehm.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d06-n8",
+      "handle": "@Booch",
+      "file": "node-08-booch.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d06-n9",
+      "handle": "@Jacobson",
+      "file": "node-09-jacobson.agent.json"
+    }
+  ]
+}

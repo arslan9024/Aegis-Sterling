@@ -22,5 +22,12 @@
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-11-conveyancing-transactions/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-11-conveyancing-transactions"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-11-conveyancing-transactions",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Conveyancing & Transaction Management (Head of Conveyancing & Trustee Transfers)",
+    "actor": "evangeline (Evangeline)",
+    "action": "MANAGE_DLD_REGISTRATION_TRUSTEE_CLOSING_COORDINATION"
+  }
 }

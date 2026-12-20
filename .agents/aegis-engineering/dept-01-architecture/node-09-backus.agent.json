@@ -1,0 +1,36 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-sub-d01-n9",
+  "name": "Backus",
+  "handle": "@Backus",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_ENGINEERING_NODE",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 3,
+    "department": "Architecture",
+    "departmentId": 1,
+    "departmentSlug": "dept-01-architecture",
+    "nodeNumber": 9,
+    "reportingTo": "@Turing (Director of Architecture & Multi-Agent Orchestration)"
+  },
+  "skills": [
+    "aegis-infinite-crucible",
+    "strategic-planner",
+    "orchestration-progress-intelligence"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command",
+    "search_web"
+  ],
+  "ontology": {
+    "object": "Architecture Slice (@Backus)",
+    "actor": "aegis-sub-d01-n9 (@Backus)",
+    "action": "EXECUTE_BACKUS"
+  }
+}

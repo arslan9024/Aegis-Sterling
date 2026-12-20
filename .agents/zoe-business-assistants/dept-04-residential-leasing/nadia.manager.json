@@ -22,5 +22,12 @@
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-04-residential-leasing/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-04-residential-leasing"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-04-residential-leasing",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Portfolio Management & Residential Leasing (Head of Autonomous Leasing & Ejari Operations)",
+    "actor": "nadia (Nadia)",
+    "action": "MANAGE_AUTONOMOUS_EJARI_TENANCY_GENERATION_FORM_12"
+  }
 }

@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-04-residential-leasing/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-04-residential-leasing"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-04-residential-leasing",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Portfolio Management & Residential Leasing (Early Termination Settlement Supervisor)",
+    "actor": "nour (Nour)",
+    "action": "EXECUTE_STATUTORY_2_MONTH_PENALTY_CALC"
+  }
 }

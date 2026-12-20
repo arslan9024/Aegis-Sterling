@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-03",
+  "name": "Beck",
+  "handle": "@Beck",
+  "title": "Director of Automated Testing & Vitest Verification",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Automated Testing & Vitest Verification",
+    "department": "Testing/Vitest",
+    "departmentId": 3,
+    "departmentSlug": "dept-03-testing",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "flash",
+  "skills": [
+    "aegis-task",
+    "pr-review-checklist"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "Unit tests, Vitest suites, deterministic mocks, and regression gates.",
+  "ontology": {
+    "object": "Testing/Vitest Engineering Artifact",
+    "actor": "aegis-dir-03 (@Beck)",
+    "action": "DIRECT_DEPT_03_TESTING"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d03-n1",
+      "handle": "@Fowler",
+      "file": "node-01-fowler.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d03-n2",
+      "handle": "@Feathers",
+      "file": "node-02-feathers.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d03-n3",
+      "handle": "@Meszaros",
+      "file": "node-03-meszaros.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d03-n4",
+      "handle": "@North",
+      "file": "node-04-north.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d03-n5",
+      "handle": "@Crispin",
+      "file": "node-05-crispin.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d03-n6",
+      "handle": "@Pettichord",
+      "file": "node-06-pettichord.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d03-n7",
+      "handle": "@Bach",
+      "file": "node-07-bach.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d03-n8",
+      "handle": "@Kaner",
+      "file": "node-08-kaner.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d03-n9",
+      "handle": "@Whittaker",
+      "file": "node-09-whittaker.agent.json"
+    }
+  ]
+}

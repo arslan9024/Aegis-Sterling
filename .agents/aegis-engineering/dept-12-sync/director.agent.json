@@ -1,0 +1,93 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-12",
+  "name": "Lamport",
+  "handle": "@Lamport",
+  "title": "Director of Cross-Repo Synchronization",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of Cross-Repo Synchronization",
+    "department": "Cross-Repo Sync",
+    "departmentId": 12,
+    "departmentSlug": "dept-12-sync",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "pro",
+  "skills": [
+    "git-manager",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "TURING-ECOSYSTEM-SYNC-016 lockstep synchronization across all monorepo packages.",
+  "ontology": {
+    "object": "Cross-Repo Sync Engineering Artifact",
+    "actor": "aegis-dir-12 (@Lamport)",
+    "action": "DIRECT_DEPT_12_SYNC"
+  },
+  "subagents": [
+    {
+      "nodeNumber": 1,
+      "id": "aegis-sub-d12-n1",
+      "handle": "@Lynch",
+      "file": "node-01-lynch.agent.json"
+    },
+    {
+      "nodeNumber": 2,
+      "id": "aegis-sub-d12-n2",
+      "handle": "@Fischer",
+      "file": "node-02-fischer.agent.json"
+    },
+    {
+      "nodeNumber": 3,
+      "id": "aegis-sub-d12-n3",
+      "handle": "@Paterson",
+      "file": "node-03-paterson.agent.json"
+    },
+    {
+      "nodeNumber": 4,
+      "id": "aegis-sub-d12-n4",
+      "handle": "@Liskov-B",
+      "file": "node-04-liskov-b.agent.json"
+    },
+    {
+      "nodeNumber": 5,
+      "id": "aegis-sub-d12-n5",
+      "handle": "@Brewer",
+      "file": "node-05-brewer.agent.json"
+    },
+    {
+      "nodeNumber": 6,
+      "id": "aegis-sub-d12-n6",
+      "handle": "@Gilbert",
+      "file": "node-06-gilbert.agent.json"
+    },
+    {
+      "nodeNumber": 7,
+      "id": "aegis-sub-d12-n7",
+      "handle": "@Chandy",
+      "file": "node-07-chandy.agent.json"
+    },
+    {
+      "nodeNumber": 8,
+      "id": "aegis-sub-d12-n8",
+      "handle": "@Misra",
+      "file": "node-08-misra.agent.json"
+    },
+    {
+      "nodeNumber": 9,
+      "id": "aegis-sub-d12-n9",
+      "handle": "@Mattern",
+      "file": "node-09-mattern.agent.json"
+    }
+  ]
+}

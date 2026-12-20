@@ -1,0 +1,34 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-sub-d08-n5",
+  "name": "Shneiderman",
+  "handle": "@Shneiderman",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_ENGINEERING_NODE",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 3,
+    "department": "Frontend/React",
+    "departmentId": 8,
+    "departmentSlug": "dept-08-frontend",
+    "nodeNumber": 5,
+    "reportingTo": "@Kay (Director of Frontend CRM & React Architecture)"
+  },
+  "skills": [
+    "whitecaves-ui-library",
+    "ts-typecheck-triage"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "ontology": {
+    "object": "Frontend/React Slice (@Shneiderman)",
+    "actor": "aegis-sub-d08-n5 (@Shneiderman)",
+    "action": "EXECUTE_SHNEIDERMAN"
+  }
+}

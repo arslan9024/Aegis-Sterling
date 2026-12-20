@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-03-commercial-investment/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-03-commercial-investment"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-03-commercial-investment",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Commercial Real Estate & Investment (DCF & Financial Modeling Supervisor)",
+    "actor": "ghada (Ghada)",
+    "action": "EXECUTE_10_YEAR_DCF_SIMULATION"
+  }
 }

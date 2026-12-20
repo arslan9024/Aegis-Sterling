@@ -1,0 +1,70 @@
+{
+  "departmentId": 11,
+  "slug": "dept-11-knowledge",
+  "domain": "Knowledge/Learning",
+  "team": "AEGIS_ENGINEERING",
+  "genderPolicy": "ALL_MALE",
+  "director": {
+    "id": "aegis-dir-11",
+    "handle": "@Shannon",
+    "title": "Director of Knowledge Persistence & Learning Loop",
+    "gender": "Male"
+  },
+  "nodesCount": 9,
+  "nodes": [
+    {
+      "id": "aegis-sub-d11-n1",
+      "name": "@Bush",
+      "gender": "Male",
+      "file": "node-01-bush.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n2",
+      "name": "@Nelson",
+      "gender": "Male",
+      "file": "node-02-nelson.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n3",
+      "name": "@Wiener",
+      "gender": "Male",
+      "file": "node-03-wiener.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n4",
+      "name": "@Ashby",
+      "gender": "Male",
+      "file": "node-04-ashby.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n5",
+      "name": "@Pearl",
+      "gender": "Male",
+      "file": "node-05-pearl.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n6",
+      "name": "@Vapnik",
+      "gender": "Male",
+      "file": "node-06-vapnik.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n7",
+      "name": "@Hinton",
+      "gender": "Male",
+      "file": "node-07-hinton.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n8",
+      "name": "@LeCun",
+      "gender": "Male",
+      "file": "node-08-le-cun.agent.json"
+    },
+    {
+      "id": "aegis-sub-d11-n9",
+      "name": "@Bengio",
+      "gender": "Male",
+      "file": "node-09-bengio.agent.json"
+    }
+  ]
+}

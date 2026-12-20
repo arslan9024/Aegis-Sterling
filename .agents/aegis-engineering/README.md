@@ -1,44 +1,29 @@
-# White Caves Engineering Matrix V2 (1-12-108 Software Core)
+# White Caves — AEGIS Engineering & Orchestration Mesh (1-12-108)
 
-> **AEGIS Autonomous Software Engineering & Architecture Mesh**  
-> **Protocol:** Bhakti Protocol (1 Sovereign AEGIS Orchestrator | 12 Departments | 108 Engineering Nodes)  
-> **Environment:** Antigravity IDE & VS Code Local Staging  
-> **Version:** V2 — Pure Software Engineering (Zero Business Overlap)
-
----
+> **Mission:** Autonomous Software Engineering, Architecture, Security, Testing & CI/CD Orchestration
+> **Team Composition:** 100% Male CS Greats (1 RootOrchestrator · 12 Domain Controllers · 108 Worker Nodes)
+> **Strict Separation:** Zero overlap with Zoe's AICC-Sanctum AI Employees (100% Female business workforce)
 
 ## Architecture Separation
 
-| Domain                         | Root Folder                        | Leader                | Scope                                           |
-| :----------------------------- | :--------------------------------- | :-------------------- | :---------------------------------------------- |
-| **AEGIS Software Engineering** | `.agents/aegis-engineering/`       | AEGIS L0 Orchestrator | Code, architecture, testing, CI/CD, performance |
-| **Zoe AI Business Assistants** | `.agents/zoe-business-assistants/` | @Zoe (COO)            | Brokerage, tenants, DLD, property operations    |
+| Domain | Root Folder | Leader | Gender Policy | Scope |
+| :--- | :--- | :--- | :--- | :--- |
+| **AEGIS Engineering & Orchestration** | `.agents/aegis-engineering/` | Aegis Sterling (RootOrchestrator) | **All Male** | Software development, architecture, testing, security, CI/CD |
+| **Zoe AICC-Sanctum (Company AI Employees)** | `.agents/zoe-business-assistants/` | @Zoe (COO) | **All Female** | Real estate brokerage, leasing, DLD, client & CRM operations |
 
----
+## 12 Engineering Departments (108 Male Nodes)
 
-## 12 Engineering Departments (108 Nodes)
-
-|   ID   | Department                                                       | Director     | Director Role                                     | Directory                                                                              |
-| :----: | :--------------------------------------------------------------- | :----------- | :------------------------------------------------ | :------------------------------------------------------------------------------------- |
-| **1**  | **Autonomous Agent Orchestration & Prompt Engineering Core**     | `@Ada`       | Principal Multi-Agent System Architect            | [dept-01-agent-orchestration](./dept-01-agent-orchestration/README.md)                 |
-| **2**  | **User Interface (UI/UX) View Primitive Architecture**           | `@Una`       | Principal UI Component Palette Architect          | [dept-02-ui-ux-view-primitives](./dept-02-ui-ux-view-primitives/README.md)             |
-| **3**  | **Cross-Platform Mobile Engine Engineering**                     | `@Iris`      | Principal Cross-Platform Mobile Architect         | [dept-03-cross-platform-mobile](./dept-03-cross-platform-mobile/README.md)             |
-| **4**  | **High-Throughput Backend & Distributed Core Systems**           | `@Mira`      | Principal Server Infrastructure Systems Architect | [dept-04-backend-distributed-systems](./dept-04-backend-distributed-systems/README.md) |
-| **5**  | **Relational Schemas & Cloud Object Key Data Stores**            | `@Barbara`   | Principal Relational Database Architect           | [dept-05-relational-schemas-data](./dept-05-relational-schemas-data/README.md)         |
-| **6**  | **Distributed Gateway Hubs & Cross-Service API Routers**         | `@Ruchi`     | Principal API Platform Gateway Architect          | [dept-06-gateway-api-routers](./dept-06-gateway-api-routers/README.md)                 |
-| **7**  | **Application Defense & Cryptographic Integrity Gates (SecOps)** | `@Sofia`     | Principal Cyber Security Shield Architect         | [dept-07-secops-cryptographic-gates](./dept-07-secops-cryptographic-gates/README.md)   |
-| **8**  | **DevOps CI/CD Pipelines & Site Reliability Automation (SRE)**   | `@Gwynne`    | Principal Code Delivery Automation Director       | [dept-08-devops-cicd-sre](./dept-08-devops-cicd-sre/README.md)                         |
-| **9**  | **Vector Typography, UI Layout Assets & Canvas Tuning**          | `@Victoria`  | Principal Visual Branding Token Architect         | [dept-09-typography-layout-assets](./dept-09-typography-layout-assets/README.md)       |
-| **10** | **Localization i18n Translation & Bidirectional Compilers**      | `@Invoice`   | Principal Universal i18n Systems Architect        | [dept-10-localization-i18n-rtl](./dept-10-localization-i18n-rtl/README.md)             |
-| **11** | **Autonomous Machine Vision & Optical Character Recognition**    | `@Rania`     | Principal Computer Vision Systems Lead            | [dept-11-machine-vision-ocr](./dept-11-machine-vision-ocr/README.md)                   |
-| **12** | **Defensive Coding, SQA & Automated End-to-End Testing**         | `@Rachel_QA` | Principal Software Quality Assurance Architect    | [dept-12-sqa-e2e-testing](./dept-12-sqa-e2e-testing/README.md)                         |
-
----
-
-## Aegis V4.1 Governance
-
-1. **Single Purpose File Law:** All files < 350 lines, single responsibility.
-2. **5-Way File Standard:** View (`.view.tsx`), Logic (`.logic.ts`), Styles (`.styles.ts`), Data (`.data.ts`), Config (`.config.ts`).
-3. **Continuous Deduplication:** Zero duplicate handlers or ghost directories.
-4. **Zero-Backlog Law:** All PRs resolved, immediate merge verification.
-5. **Token Preservation Shield:** Hard 15,000 token ceiling per task.
+| ID | Domain | Director | Director Role | Directory |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | **Architecture** | `@Turing` | Director of Architecture & Multi-Agent Orchestration | [dept-01-architecture](./dept-01-architecture/README.md) |
+| **2** | **TypeScript/Typecheck** | `@Hejlsberg` | Director of TypeScript & Static Type Safety | [dept-02-typescript](./dept-02-typescript/README.md) |
+| **3** | **Testing/Vitest** | `@Beck` | Director of Automated Testing & Vitest Verification | [dept-03-testing](./dept-03-testing/README.md) |
+| **4** | **Security/Gates** | `@Diffie` | Director of Security & Verification Gates | [dept-04-security](./dept-04-security/README.md) |
+| **5** | **Deduplication/Optimization** | `@Knuth` | Director of Deduplication & Algorithmic Optimization | [dept-05-dedup](./dept-05-dedup/README.md) |
+| **6** | **12-Way Refactoring** | `@Dijkstra` | Director of 12-Way Wilkes Architecture & File Limits | [dept-06-twelve-way](./dept-06-twelve-way/README.md) |
+| **7** | **Backend/Prisma** | `@Codd` | Director of Backend Services & Prisma Schema | [dept-07-backend](./dept-07-backend/README.md) |
+| **8** | **Frontend/React** | `@Kay` | Director of Frontend CRM & React Architecture | [dept-08-frontend](./dept-08-frontend/README.md) |
+| **9** | **Next.js/Web** | `@BernersLee` | Director of Next.js Web Portal & SEO | [dept-09-web](./dept-09-web/README.md) |
+| **10** | **Mobile** | `@Gosling` | Director of Cross-Platform Mobile Engineering | [dept-10-mobile](./dept-10-mobile/README.md) |
+| **11** | **Knowledge/Learning** | `@Shannon` | Director of Knowledge Persistence & Learning Loop | [dept-11-knowledge](./dept-11-knowledge/README.md) |
+| **12** | **Cross-Repo Sync** | `@Lamport` | Director of Cross-Repo Synchronization | [dept-12-sync](./dept-12-sync/README.md) |

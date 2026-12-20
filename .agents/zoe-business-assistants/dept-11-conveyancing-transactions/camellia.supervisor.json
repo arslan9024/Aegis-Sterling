@@ -25,5 +25,12 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-11-conveyancing-transactions/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-11-conveyancing-transactions"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-11-conveyancing-transactions",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Conveyancing & Transaction Management (Seller Mortgage Discharge Supervisor)",
+    "actor": "camellia (Camellia)",
+    "action": "EXECUTE_SELLER_BANK_LIABILITY_LETTER_REQUEST"
+  }
 }

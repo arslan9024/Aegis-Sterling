@@ -22,5 +22,12 @@
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-02-strategic-offplan/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-02-strategic-offplan"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-02-strategic-offplan",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Strategic Off-Plan Developments (Head of Developer Launch Allocations)",
+    "actor": "zara (Zara)",
+    "action": "MANAGE_MASTER_DEVELOPER_VIP_LAUNCH_QUEUE_ALLOCATION"
+  }
 }

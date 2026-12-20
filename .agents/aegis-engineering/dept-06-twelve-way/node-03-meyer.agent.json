@@ -1,0 +1,34 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-sub-d06-n3",
+  "name": "Meyer",
+  "handle": "@Meyer",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_ENGINEERING_NODE",
+  "framework": "White Caves Sovereign Mesh Topology (1-12-108 Engineering Core)",
+  "hierarchy": {
+    "level": 3,
+    "department": "12-Way Refactoring",
+    "departmentId": 6,
+    "departmentSlug": "dept-06-twelve-way",
+    "nodeNumber": 3,
+    "reportingTo": "@Dijkstra (Director of 12-Way Wilkes Architecture & File Limits)"
+  },
+  "skills": [
+    "aegis-task",
+    "pr-review-checklist"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "ontology": {
+    "object": "12-Way Refactoring Slice (@Meyer)",
+    "actor": "aegis-sub-d06-n3 (@Meyer)",
+    "action": "EXECUTE_MEYER"
+  }
+}

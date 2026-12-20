@@ -22,5 +22,12 @@
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-08-client-experience/dept.engine.js",
-  "attachedSkill": ".agents/skills/aegis-biz-dept-08-client-experience"
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-08-client-experience",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Corporate Communications & Client Experience (Head of Client Concierge & Experience)",
+    "actor": "corinne (Corinne)",
+    "action": "MANAGE_INSTANT_60_SECOND_VIP_CONCIERGE_GREETING"
+  }
 }
