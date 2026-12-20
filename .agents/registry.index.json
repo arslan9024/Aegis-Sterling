@@ -1,24 +1,24 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-20T13:40:18.544Z",
-    "totalIndexed": 21363,
+    "generatedAt": "2026-12-20T18:51:41.842Z",
+    "totalIndexed": 21380,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 6870,
-      "FE": 14062,
+      "SRV": 6893,
+      "FE": 14056,
       "WEB": 431,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 12402,
-      "ACT": 492,
+      "OBJ": 12412,
+      "ACT": 494,
       "CMP": 2315,
       "API": 717,
-      "OOP": 786,
-      "FP": 4651
+      "OOP": 787,
+      "FP": 4655
     },
     "nextSeq": {
       "FE-ACT-00": 67,
@@ -53,7 +53,7 @@
       "FE-FP-02": 34,
       "FE-FP-03": 15,
       "FE-FP-04": 7,
-      "FE-FP-05": 147,
+      "FE-FP-05": 148,
       "FE-FP-06": 398,
       "FE-FP-07": 149,
       "FE-FP-08": 14,
@@ -67,7 +67,7 @@
       "FE-OBJ-02": 92,
       "FE-OBJ-03": 70,
       "FE-OBJ-04": 43,
-      "FE-OBJ-05": 497,
+      "FE-OBJ-05": 502,
       "FE-OBJ-06": 2277,
       "FE-OBJ-07": 796,
       "FE-OBJ-08": 61,
@@ -88,7 +88,7 @@
       "SRV-ACT-01": 2,
       "SRV-ACT-02": 5,
       "SRV-ACT-04": 2,
-      "SRV-ACT-05": 103,
+      "SRV-ACT-05": 105,
       "SRV-ACT-06": 27,
       "SRV-ACT-07": 15,
       "SRV-ACT-08": 2,
@@ -114,7 +114,7 @@
       "SRV-FP-02": 18,
       "SRV-FP-03": 22,
       "SRV-FP-04": 3,
-      "SRV-FP-05": 867,
+      "SRV-FP-05": 874,
       "SRV-FP-06": 221,
       "SRV-FP-07": 137,
       "SRV-FP-08": 10,
@@ -128,7 +128,7 @@
       "SRV-OBJ-02": 21,
       "SRV-OBJ-03": 40,
       "SRV-OBJ-04": 16,
-      "SRV-OBJ-05": 1130,
+      "SRV-OBJ-05": 1144,
       "SRV-OBJ-06": 446,
       "SRV-OBJ-07": 162,
       "SRV-OBJ-08": 5,
@@ -142,7 +142,7 @@
       "SRV-OOP-02": 2,
       "SRV-OOP-03": 4,
       "SRV-OOP-04": 3,
-      "SRV-OOP-05": 361,
+      "SRV-OOP-05": 362,
       "SRV-OOP-06": 63,
       "SRV-OOP-07": 30,
       "SRV-OOP-08": 2,
@@ -8984,7 +8984,7 @@
       "f": 0,
       "n": "attachSafeProxyHandlers",
       "p": "White-Caves-Frontend/viteProxy.fp.ts",
-      "h": "90462a767a4f",
+      "h": "bdbe72eda1c6",
       "s": 1
     },
     {
@@ -8994,7 +8994,7 @@
       "f": 0,
       "n": "createViteProxyConfig",
       "p": "White-Caves-Frontend/viteProxy.fp.ts",
-      "h": "151a175b8d94",
+      "h": "f4c3e526ede7",
       "s": 1
     },
     {
@@ -15524,7 +15524,7 @@
       "f": 0,
       "n": "PairingLoadingView",
       "p": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "h": "e4460b7cf34f",
+      "h": "b6ffc2506f4c",
       "s": 1
     },
     {
@@ -15534,7 +15534,7 @@
       "f": 0,
       "n": "PairingErrorView",
       "p": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "h": "e296ab71d6f7",
+      "h": "bfb21a0e6ab0",
       "s": 1
     },
     {
@@ -15554,7 +15554,7 @@
       "f": 0,
       "n": "PairingQrView",
       "p": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "h": "062019b8dc3a",
+      "h": "b152e16dee1e",
       "s": 1
     },
     {
@@ -16104,7 +16104,7 @@
       "f": 5,
       "n": "PairingCodePanel",
       "p": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "h": "60d5c89a6359",
+      "h": "1f95eeb87e1a",
       "s": 1
     },
     {
@@ -16114,7 +16114,7 @@
       "f": 5,
       "n": "SimPairingModal",
       "p": "White-Caves-Frontend/src/components/WhatsApp/SimPairingModal.tsx",
-      "h": "922629cdb950",
+      "h": "32b8815087e9",
       "s": 1
     },
     {
@@ -16584,7 +16584,7 @@
       "f": 5,
       "n": "PairingCodeView",
       "p": "White-Caves-Frontend/src/features/whatsapp/PairingCodeView.tsx",
-      "h": "e1843d9c93a3",
+      "h": "f5825d142121",
       "s": 1
     },
     {
@@ -16794,7 +16794,7 @@
       "f": 5,
       "n": "TuiWhatsAppPairingModal",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppPairingModal.tsx",
-      "h": "b346261929cb",
+      "h": "2976a4609416",
       "s": 1
     },
     {
@@ -26564,7 +26564,7 @@
       "f": 9,
       "n": "MdDailyLeasingCockpit",
       "p": "White-Caves-Frontend/src/components/crm/MdDailyLeasingCockpit.tsx",
-      "h": "56554e058316",
+      "h": "416b50ae6332",
       "s": 1
     },
     {
@@ -30624,7 +30624,7 @@
       "f": 12,
       "n": "LindaExecutiveBrandBadge",
       "p": "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/LindaExecutiveBrandBadge.tsx",
-      "h": "6ef796b71a90",
+      "h": "0220f412b3a2",
       "s": 1
     },
     {
@@ -31204,7 +31204,7 @@
       "f": 12,
       "n": "RightSidebarSupervisorQuickLaunch",
       "p": "White-Caves-Frontend/src/components/dashboard/ExecutiveAIVSCodeSidebar/RightSidebarSupervisorQuickLaunch.tsx",
-      "h": "1469b181148e",
+      "h": "56ca1f3ae6aa",
       "s": 1
     },
     {
@@ -31664,7 +31664,7 @@
       "f": 12,
       "n": "MaryInventoryRbacBar",
       "p": "White-Caves-Frontend/src/components/dashboard/MaryInventoryRbacBar.tsx",
-      "h": "018c04cbe8f8",
+      "h": "1e2b66203bb1",
       "s": 1
     },
     {
@@ -31944,7 +31944,7 @@
       "f": 12,
       "n": "MdDailySummaryLiveStrip",
       "p": "White-Caves-Frontend/src/components/dashboard/cockpit/MdDailySummaryLiveStrip.tsx",
-      "h": "65294eb4dddb",
+      "h": "5538b50dfa1e",
       "s": 1
     },
     {
@@ -44374,7 +44374,7 @@
       "f": 5,
       "n": "pairingMachineReducer",
       "p": "White-Caves-Frontend/src/features/whatsapp/pairingMachine.fp.ts",
-      "h": "e0bf97357682",
+      "h": "8fe7e453e618",
       "s": 1
     },
     {
@@ -44504,7 +44504,7 @@
       "f": 5,
       "n": "useWhatsAppPairing",
       "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
-      "h": "3276ccae2c68",
+      "h": "df7a6b059055",
       "s": 1
     },
     {
@@ -45165,6 +45165,16 @@
       "n": "maskWhatsAppPhone",
       "p": "White-Caves-Frontend/src/utils/whatsapp/pairingState.fp.ts",
       "h": "a0107acfd412",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-147",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "useWhatsAppPairingSocket",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingSocket.ts",
+      "h": "fd7e707516fc",
       "s": 1
     },
     {
@@ -55505,7 +55515,7 @@
       "n": "calculateDynamicCommissionSplitPct",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "e8588b22b068",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-002",
@@ -55515,7 +55525,7 @@
       "n": "buildStatutoryGateXPReward",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "f0a85de2b83e",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-003",
@@ -55525,7 +55535,7 @@
       "n": "buildFloorRoleAssignmentRecord",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "5246f35605f8",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-12-004",
@@ -87134,7 +87144,7 @@
       "f": 5,
       "n": "PairingCodePanelProps",
       "p": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "h": "b18e3847f0a0",
+      "h": "3c8db1bf6b8b",
       "s": 1
     },
     {
@@ -89264,7 +89274,7 @@
       "f": 5,
       "n": "PairingMachineAction",
       "p": "White-Caves-Frontend/src/features/whatsapp/pairingMachine.fp.ts",
-      "h": "12f60b49b7ed",
+      "h": "7a0cdfa2367e",
       "s": 1
     },
     {
@@ -89445,7 +89455,7 @@
       "n": "PairingMode",
       "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
       "h": "15e7f491da3a",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-05-328",
@@ -89455,7 +89465,7 @@
       "n": "UseWhatsAppPairingResult",
       "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
       "h": "fdf867448b43",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-05-329",
@@ -91135,6 +91145,56 @@
       "n": "INITIAL_PAIRING_STATE",
       "p": "White-Caves-Frontend/src/utils/whatsapp/pairingState.fp.ts",
       "h": "b7abdd7bb517",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-497",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetPairApiResponse",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.types.ts",
+      "h": "78ec29b7acc5",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-498",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "SocketPairingPayload",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.types.ts",
+      "h": "40c23655feec",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-499",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingStagePayload",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.types.ts",
+      "h": "eefb32500c23",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-500",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingMode",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.types.ts",
+      "h": "15e7f491da3a",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-501",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "UseWhatsAppPairingResult",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.types.ts",
+      "h": "bcd4d2b51e04",
       "s": 1
     },
     {
@@ -138155,7 +138215,7 @@
       "n": "STATUTORY_GATE_XP_REWARD",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "2c46b413b5f4",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-025",
@@ -138165,7 +138225,7 @@
       "n": "BASE_COMMISSION_SPLIT_PCT",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "583ad6363037",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-026",
@@ -138175,7 +138235,7 @@
       "n": "MAX_COMMISSION_SPLIT_PCT",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "52eb0b1894eb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-027",
@@ -138185,7 +138245,7 @@
       "n": "XP_PER_PERCENT_INCREMENT",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "8d28590703b0",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-028",
@@ -138195,7 +138255,7 @@
       "n": "StaffXPState",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "e5250c8418b0",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-029",
@@ -138205,7 +138265,7 @@
       "n": "StatutoryClearanceAwardPayload",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "ba921d329c9d",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-030",
@@ -138215,7 +138275,7 @@
       "n": "StatutoryClearanceMutationResult",
       "p": "White-Caves-Frontend/src/aegis-protocols/leaderboardXpHooks.ts",
       "h": "981ef1bb0ad0",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-031",
@@ -150648,6 +150708,26 @@
       "s": 1
     },
     {
+      "i": "SRV-ACT-05-103",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "runSingleAttemptPair",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingAttemptRunner.ts",
+      "h": "f3302869101a",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-104",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "isMinifiedPairingRejectionError",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "5e3eb0cc57ce",
+      "s": 1
+    },
+    {
       "i": "SRV-ACT-06-001",
       "r": "SRV",
       "k": "ACT",
@@ -151174,7 +151254,7 @@
       "f": 11,
       "n": "notifyApproversHelper",
       "p": "White-Caves-Server/server/services/compliance/approvalWorkflowNotifications.ts",
-      "h": "f0d7542837bf",
+      "h": "c16da52e57fa",
       "s": 1
     },
     {
@@ -154764,7 +154844,7 @@
       "f": 5,
       "n": "resolveFleetSessionId",
       "p": "White-Caves-Server/server/routes/whatsappFleetControl.fp.ts",
-      "h": "756b2625607f",
+      "h": "1efb620b9091",
       "s": 1
     },
     {
@@ -154834,7 +154914,7 @@
       "f": 5,
       "n": "buildCurrentFleetEntries",
       "p": "White-Caves-Server/server/routes/whatsappFleetControl.fp.ts",
-      "h": "531fcff92de8",
+      "h": "d5fa263ee6e0",
       "s": 1
     },
     {
@@ -154854,7 +154934,7 @@
       "f": 5,
       "n": "inspectSessionDirIssues",
       "p": "White-Caves-Server/server/routes/whatsappFleetControl.fp.ts",
-      "h": "0ebc3e31fc7e",
+      "h": "4dda5868b196",
       "s": 1
     },
     {
@@ -154874,7 +154954,7 @@
       "f": 5,
       "n": "createWhatsappFleetPairRouter",
       "p": "White-Caves-Server/server/routes/whatsappFleetPair.routes.ts",
-      "h": "6f094118ed6c",
+      "h": "c67e1b9c5885",
       "s": 1
     },
     {
@@ -169594,7 +169674,7 @@
       "f": 5,
       "n": "loadPoolAccountsConfig",
       "p": "White-Caves-Server/server/services/whatsapp/lindaPoolAccountsConfig.ts",
-      "h": "419919eaa3db",
+      "h": "94e3dfc839f8",
       "s": 1
     },
     {
@@ -170154,7 +170234,7 @@
       "f": 5,
       "n": "mapPairingError",
       "p": "White-Caves-Server/server/services/whatsapp/pairingPayload.fp.ts",
-      "h": "b8b2e89ff3ce",
+      "h": "ce9329b29198",
       "s": 1
     },
     {
@@ -170394,7 +170474,7 @@
       "f": 5,
       "n": "isValidSessionId",
       "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "h": "de2c753f86df",
+      "h": "6239eec4a9cf",
       "s": 1
     },
     {
@@ -170404,7 +170484,7 @@
       "f": 5,
       "n": "normalizeSessionId",
       "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "h": "e2c8a720be2e",
+      "h": "8fedc319316a",
       "s": 1
     },
     {
@@ -170414,7 +170494,7 @@
       "f": 5,
       "n": "resolveCanonicalSimId",
       "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "h": "9f4a2df7e900",
+      "h": "7bb4268bd5ec",
       "s": 1
     },
     {
@@ -170865,7 +170945,7 @@
       "n": "isPidAlive",
       "p": "White-Caves-Server/server/services/whatsapp/session/sessionLockHygiene.fp.ts",
       "h": "7967f9b7f63f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-FP-05-820",
@@ -170974,7 +171054,7 @@
       "f": 5,
       "n": "isPolicyProtected",
       "p": "White-Caves-Server/server/services/whatsapp/sovereignMasterGate.fp.ts",
-      "h": "b741bc5a7ae9",
+      "h": "88b52e7b3447",
       "s": 1
     },
     {
@@ -170984,7 +171064,7 @@
       "f": 5,
       "n": "buildProtectedTargetSet",
       "p": "White-Caves-Server/server/services/whatsapp/sovereignMasterGate.fp.ts",
-      "h": "73a1b2ccba83",
+      "h": "8e50d0645215",
       "s": 1
     },
     {
@@ -170994,7 +171074,7 @@
       "f": 5,
       "n": "checkProtectedFleetTarget",
       "p": "White-Caves-Server/server/services/whatsapp/sovereignMasterGate.fp.ts",
-      "h": "fdd83ab202d1",
+      "h": "63f8aca3d719",
       "s": 1
     },
     {
@@ -171335,6 +171415,76 @@
       "n": "toWhatsAppJid",
       "p": "White-Caves-Server/shared/phone/phoneNormalizer.fp.ts",
       "h": "bcaa59567829",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-867",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "writeAtomicDeviceStatus",
+      "p": "White-Caves-Server/server/services/whatsapp/deviceStatusSync.fp.ts",
+      "h": "6de13ac944d3",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-868",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "buildPairingStageEvent",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "daada65be95f",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-869",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "sleepMs",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "f576bce4d72d",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-870",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "requestPairingCodeWithRetry",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "2fde458d1e29",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-871",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "isMasterAlias",
+      "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
+      "h": "a6775959ab08",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-872",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "normalizeCanonicalSimSession",
+      "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
+      "h": "8f3d73c468b6",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-873",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "tryNormalizeSessionId",
+      "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
+      "h": "2aef86bb9f1d",
       "s": 1
     },
     {
@@ -187584,7 +187734,7 @@
       "f": 5,
       "n": "PROTECTED_FLEET_SUFFIXES",
       "p": "White-Caves-Server/server/services/whatsapp/sovereignMasterGate.fp.ts",
-      "h": "2d52ffb74b5e",
+      "h": "6619ed5a071f",
       "s": 1
     },
     {
@@ -188428,6 +188578,106 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-05-1130",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "DeviceStatusRecord",
+      "p": "White-Caves-Server/server/services/whatsapp/deviceStatusSync.fp.ts",
+      "h": "66a7e972e54f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1131",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingAttemptClientLike",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingAttemptRunner.ts",
+      "h": "b2dcd75f03f6",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1132",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_BROWSER_LAUNCH_TIMEOUT_MS",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "1e15ee2efab9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1133",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_WA_WEB_LOAD_TIMEOUT_MS",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "8ae239e9b61d",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1134",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_CODE_GEN_TIMEOUT_MS",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "e7c35feab30e",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1135",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_STAGE_HISTORY_LIMIT",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "85ae5b289e73",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1136",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_HYDRATION_DELAY_MS",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "08e78edeac95",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1137",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_CODE_RETRY_DELAY_MS",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "34395d0507e1",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1138",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PAIRING_CODE_MAX_ATTEMPTS",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
+      "h": "80c48b7de6f4",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1139",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingSessionStage",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "cab13281c2e9",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-05-114",
       "r": "SRV",
       "k": "OBJ",
@@ -188435,6 +188685,46 @@
       "n": "diskFleetRegistry",
       "p": "White-Caves-Server/server/routes/whatsappFleetSims.routes.ts",
       "h": "10f731483fc3",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1140",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingStageEvent",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "ef7d529b2f19",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1141",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "BuildPairingStageOptions",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "h": "58cf35f0a127",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1142",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "pairingSingleFlightService",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingSingleFlight.service.ts",
+      "h": "a7bc0e0b8cab",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1143",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "SessionIdNormalizationResult",
+      "p": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
+      "h": "c8c1b570ed02",
       "s": 1
     },
     {
@@ -196814,7 +197104,7 @@
       "f": 5,
       "n": "PairingHandshakeResult",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "h": "727e76687cc4",
+      "h": "79f14a1f5070",
       "s": 1
     },
     {
@@ -210734,7 +211024,7 @@
       "f": 0,
       "n": "SocketServer",
       "p": "White-Caves-Server/server/services/socketServer.ts",
-      "h": "df66a75035e8",
+      "h": "3f68289394a4",
       "s": 1
     },
     {
@@ -211254,7 +211544,7 @@
       "f": 5,
       "n": "FleetAutoHealWatchdog",
       "p": "White-Caves-Server/server/services/whatsapp/FleetAutoHealWatchdog.ts",
-      "h": "5506fe7f84c3",
+      "h": "adbc980d24d7",
       "s": 1
     },
     {
@@ -214404,7 +214694,7 @@
       "f": 5,
       "n": "PairingHandshakeService",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "h": "02ef12a2ee46",
+      "h": "63e738563853",
       "s": 1
     },
     {
@@ -214545,6 +214835,16 @@
       "n": "WhatsAppLiveStream",
       "p": "White-Caves-Server/server/websocket/telemetry/whatsappLiveStream.ts",
       "h": "2203e3cefda5",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-05-361",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "PairingSingleFlightService",
+      "p": "White-Caves-Server/server/services/whatsapp/pairingSingleFlight.service.ts",
+      "h": "a88cdcc58813",
       "s": 1
     },
     {

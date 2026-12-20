@@ -1,7 +1,7 @@
 {
   "version": "6.0.0",
-  "generatedAt": "2026-12-20T13:40:18.544Z",
-  "totalActions": 492,
+  "generatedAt": "2026-12-20T18:51:41.842Z",
+  "totalActions": 494,
   "orphanActions": 0,
   "triads": [
     {
@@ -5189,6 +5189,31 @@
         "SRV-ACT-05-099",
         "SRV-ACT-05-100",
         "SRV-ACT-05-101"
+      ],
+      "s": 1
+    },
+    {
+      "a": "ACT-05-120",
+      "f": 5,
+      "u": "EMP-AI-ZOE",
+      "o": "SRV-OBJ-05-1131",
+      "m": [
+        "SRV-ACT-05-103",
+        "FE-CMP-05-001",
+        "FE-CMP-05-002"
+      ],
+      "s": 1
+    },
+    {
+      "a": "ACT-05-121",
+      "f": 5,
+      "u": "EMP-AI-ZOE",
+      "o": "SRV-OBJ-05-1139",
+      "m": [
+        "SRV-ACT-05-104",
+        "SRV-FP-05-868",
+        "SRV-FP-05-869",
+        "SRV-FP-05-870"
       ],
       "s": 1
     },

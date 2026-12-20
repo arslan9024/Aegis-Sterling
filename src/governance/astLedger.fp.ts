@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { linkRupTriadsFromRegistry } from './rupTriadLinker.fp.ts';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { createRequire } from 'node:module';
@@ -294,7 +295,7 @@ export function buildAstSymbolLedger(workspaceRoot: string, write = true): Symbo
 
   symbols.push(...extractPrismaModels(workspaceRoot));
   const collisions = detectCollisions(symbols);
-  const rupLinks = linkRupTriads(workspaceRoot, symbols);
+  const rupLinks = linkRupTriadsFromRegistry(workspaceRoot, symbols);
 
   const ledger: SymbolLedger = {
     version: '6.1.0',
