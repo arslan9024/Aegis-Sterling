@@ -15,6 +15,7 @@ import { loadLearningLog } from '../../knowledge/learningLoop.ts';
 import { runDispatch } from './aegis-dispatch.ts';
 import { runSkillsAudit } from './aegis-skills-audit.ts';
 import { runAstAudit } from './aegis-ast-analyzer.ts';
+import { runTuringIndex } from '../../../scripts/turingIndexer.fp.ts';
 import './aegis-file-ops.ts';
 
 const WORKSPACE_ROOT = path.resolve(AEGIS_ROOT, '..');
@@ -56,6 +57,15 @@ export function runHealth(options: { json?: boolean } = {}) {
   console.log(
     `✅ 1-12-108 Mesh: 1 MD -> ${cap.DIRECTOR} Dir -> ${cap.MANAGER} Mgr -> ${cap.ASSISTANT_MANAGER} AM -> ${cap.SUPERVISOR} Sup (Fixed=${bhaktiMatrix.fixedSeatsTotal} + Manual Teams/Employees)`
   );
+  const { ledger } = runTuringIndex({ write: false });
+  console.log(
+    `✅ Turing Global Index: ${ledger.totalIndexed} symbols | ${ledger.duplicateHashes.length} dup groups | orphans=${ledger.unindexedOrphans} | orphanActions=${ledger.orphanActions} | tombstones=${ledger.tombstoneViolations}`
+  );
+  if (ledger.unindexedOrphans > 0 || ledger.orphanActions > 0 || ledger.tombstoneViolations > 0) {
+    console.error('❌ [AEGIS Health] Turing Verification Gate FAILED.');
+    process.exitCode = 1;
+    return { status: 'FAIL', policyVersion: policy.version, protocolRulesCount: protocolRules.length, bhaktiMatrix, ledger };
+  }
   console.log('=== Aegis Health Summary: PASS ===\n');
 
   return {
