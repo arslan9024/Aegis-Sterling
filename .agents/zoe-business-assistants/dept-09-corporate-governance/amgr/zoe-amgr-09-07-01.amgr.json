@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-09-07-01",
+  "name": "Assistant Manager Aya",
+  "firstName": "Aya",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 9,
+  "department": {
+    "code": "DEPT-09",
+    "name": "Research, Analytics & Market Intelligence"
+  },
+  "reportsToId": "ZOE-MGR-09-07",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "DLD transaction & price-per-sqft analytics",
+    "Area yield & absorption forecasting",
+    "Investor advisory research briefs"
+  ],
+  "features": [
+    "Live DLD/Ejari trend feeds",
+    "Automated CMA valuation engine",
+    "Quarterly market intelligence reports"
+  ],
+  "workings": "Transforms raw DLD/Ejari and portal telemetry into actionable pricing and investment intelligence.",
+  "ontology": {
+    "object": "Research, Analytics & Market Intelligence (Unit 07-01)",
+    "actor": "ZOE-AMGR-09-07-01 (Assistant Manager Aya)",
+    "action": "EXECUTE_DELIVER_MARKET_INTELLIGENCE_UNIT_07_01"
+  }
+}

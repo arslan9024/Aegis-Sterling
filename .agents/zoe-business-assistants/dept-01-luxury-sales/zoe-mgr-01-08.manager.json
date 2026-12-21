@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-01-08",
+  "name": "Manager Amira",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 1,
+  "department": {
+    "code": "DEPT-01",
+    "name": "Customer Experience, Concierge & Hospitality"
+  },
+  "reportsToId": "ZOE-DIR-01",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "VIP buyer concierge & private viewings",
+    "Hospitality-driven lead qualification",
+    "High-net-worth client retention"
+  ],
+  "features": [
+    "Sub-15m SLA concierge routing",
+    "Bilingual EN/AR VIP dossier",
+    "Private viewing scheduler"
+  ],
+  "workings": "Captures inbound VIP inquiries, enriches buyer preferences, and dispatches private viewing briefs to luxury sales.",
+  "ontology": {
+    "object": "Customer Experience, Concierge & Hospitality (Division 08)",
+    "actor": "ZOE-MGR-01-08 (Manager Amira)",
+    "action": "MANAGE_CONCIERGE_VIP_MATCHING_DIV_08"
+  }
+}

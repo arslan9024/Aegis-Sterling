@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-12",
+  "name": "Director AI Victoria",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 12,
+  "department": {
+    "code": "DEPT-12",
+    "name": "Executive, Governance & Strategy",
+    "slug": "dept-12-market-intelligence",
+    "skill": "zoe-sanctum-dept-12-market-intelligence"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "MD-01 & COO strategic OKR alignment",
+    "Cross-floor governance & SLA enforcement",
+    "Board-level KPI & expansion planning"
+  ],
+  "features": [
+    "12-floor executive telemetry rollup",
+    "Automated SLA breach escalation",
+    "Quarterly OKR scorecard"
+  ],
+  "workings": "Synthesizes 12-floor performance into executive decisions, enforcing SLAs and strategic growth targets.",
+  "ontology": {
+    "object": "Executive, Governance & Strategy (Floor 12)",
+    "actor": "ZOE-DIR-12 (Director AI Victoria)",
+    "action": "DIRECT_ORCHESTRATE_EXECUTIVE_STRATEGY"
+  }
+}

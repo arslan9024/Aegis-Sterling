@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-09-03",
+  "name": "Manager Zainab",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 9,
+  "department": {
+    "code": "DEPT-09",
+    "name": "Research, Analytics & Market Intelligence"
+  },
+  "reportsToId": "ZOE-DIR-09",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "DLD transaction & price-per-sqft analytics",
+    "Area yield & absorption forecasting",
+    "Investor advisory research briefs"
+  ],
+  "features": [
+    "Live DLD/Ejari trend feeds",
+    "Automated CMA valuation engine",
+    "Quarterly market intelligence reports"
+  ],
+  "workings": "Transforms raw DLD/Ejari and portal telemetry into actionable pricing and investment intelligence.",
+  "ontology": {
+    "object": "Research, Analytics & Market Intelligence (Division 03)",
+    "actor": "ZOE-MGR-09-03 (Manager Zainab)",
+    "action": "MANAGE_DELIVER_MARKET_INTELLIGENCE_DIV_03"
+  }
+}

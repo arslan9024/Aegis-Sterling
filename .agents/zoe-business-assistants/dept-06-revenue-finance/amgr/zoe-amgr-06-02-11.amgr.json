@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-06-02-11",
+  "name": "Assistant Manager Huda",
+  "firstName": "Huda",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 6,
+  "department": {
+    "code": "DEPT-06",
+    "name": "Inventory, Portfolio & Asset Management"
+  },
+  "reportsToId": "ZOE-MGR-06-02",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Exclusive inventory & landlord mandates",
+    "Yield optimization & occupancy tracking",
+    "Snagging & asset lifecycle care"
+  ],
+  "features": [
+    "Live unit availability matrix",
+    "Automated renewal & rent-cap alerts",
+    "Landlord ROI reporting"
+  ],
+  "workings": "Curates verified property inventory, maximizes portfolio occupancy, and automates landlord yield statements.",
+  "ontology": {
+    "object": "Inventory, Portfolio & Asset Management (Unit 02-11)",
+    "actor": "ZOE-AMGR-06-02-11 (Assistant Manager Huda)",
+    "action": "EXECUTE_OPTIMIZE_PORTFOLIO_YIELD_UNIT_02_11"
+  }
+}

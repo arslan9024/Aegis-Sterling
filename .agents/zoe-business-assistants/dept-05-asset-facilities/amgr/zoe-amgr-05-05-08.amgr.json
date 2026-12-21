@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-05-05-08",
+  "name": "Assistant Manager Mona",
+  "firstName": "Mona",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 5,
+  "department": {
+    "code": "DEPT-05",
+    "name": "Sales, Services & Operations"
+  },
+  "reportsToId": "ZOE-MGR-05-05",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "End-to-end sales & leasing execution",
+    "Deal progression & Form F/MOU tracking",
+    "Commission split & closing velocity"
+  ],
+  "features": [
+    "Immutable deal-stage state machine",
+    "Automated Form F/Ejari checklist",
+    "Daily pipeline velocity alerts"
+  ],
+  "workings": "Guides deals from qualified viewing to signed MOU/Ejari and verified commission collection.",
+  "ontology": {
+    "object": "Sales, Services & Operations (Unit 05-08)",
+    "actor": "ZOE-AMGR-05-05-08 (Assistant Manager Mona)",
+    "action": "EXECUTE_CLOSE_REVENUE_TRANSACTIONS_UNIT_05_08"
+  }
+}

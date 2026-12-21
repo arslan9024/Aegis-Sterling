@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-10-07",
+  "name": "Manager Riham",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 10,
+  "department": {
+    "code": "DEPT-10",
+    "name": "Accounting, Finance & Tax"
+  },
+  "reportsToId": "ZOE-DIR-10",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Commission invoicing & escrow reconciliation",
+    "UAE 5% VAT & 9% Corporate Tax reserves",
+    "Cashflow & P&L forecasting"
+  ],
+  "features": [
+    "Automated 5% VAT + 9% CT reserve calc",
+    "Escrow & commission payout ledger",
+    "Audit-ready financial exports"
+  ],
+  "workings": "Reconciles every closed deal, enforces UAE statutory tax reserves, and automates advisor commission payouts.",
+  "ontology": {
+    "object": "Accounting, Finance & Tax (Division 07)",
+    "actor": "ZOE-MGR-10-07 (Manager Riham)",
+    "action": "MANAGE_GOVERN_REVENUE_AND_TAX_DIV_07"
+  }
+}

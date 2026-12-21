@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-05-06",
+  "name": "Manager Wafa",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 5,
+  "department": {
+    "code": "DEPT-05",
+    "name": "Sales, Services & Operations"
+  },
+  "reportsToId": "ZOE-DIR-05",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "End-to-end sales & leasing execution",
+    "Deal progression & Form F/MOU tracking",
+    "Commission split & closing velocity"
+  ],
+  "features": [
+    "Immutable deal-stage state machine",
+    "Automated Form F/Ejari checklist",
+    "Daily pipeline velocity alerts"
+  ],
+  "workings": "Guides deals from qualified viewing to signed MOU/Ejari and verified commission collection.",
+  "ontology": {
+    "object": "Sales, Services & Operations (Division 06)",
+    "actor": "ZOE-MGR-05-06 (Manager Wafa)",
+    "action": "MANAGE_CLOSE_REVENUE_TRANSACTIONS_DIV_06"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-03-06",
+  "name": "Manager Mia",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 3,
+  "department": {
+    "code": "DEPT-03",
+    "name": "Human Resources, Performance & Recruiting"
+  },
+  "reportsToId": "ZOE-DIR-03",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Broker & advisor recruitment pipeline",
+    "Commission & KPI performance tracking",
+    "Onboarding & RERA readiness"
+  ],
+  "features": [
+    "Automated candidate scoring",
+    "Quota attainment dashboard",
+    "Training milestone tracker"
+  ],
+  "workings": "Sources top-producing real estate talent, monitors daily activity KPIs, and enforces RERA licensing readiness.",
+  "ontology": {
+    "object": "Human Resources, Performance & Recruiting (Division 06)",
+    "actor": "ZOE-MGR-03-06 (Manager Mia)",
+    "action": "MANAGE_SCALE_TALENT_PERFORMANCE_DIV_06"
+  }
+}

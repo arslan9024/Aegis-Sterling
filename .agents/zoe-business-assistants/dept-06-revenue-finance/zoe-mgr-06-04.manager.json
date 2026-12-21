@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-06-04",
+  "name": "Manager Malak",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 6,
+  "department": {
+    "code": "DEPT-06",
+    "name": "Inventory, Portfolio & Asset Management"
+  },
+  "reportsToId": "ZOE-DIR-06",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Exclusive inventory & landlord mandates",
+    "Yield optimization & occupancy tracking",
+    "Snagging & asset lifecycle care"
+  ],
+  "features": [
+    "Live unit availability matrix",
+    "Automated renewal & rent-cap alerts",
+    "Landlord ROI reporting"
+  ],
+  "workings": "Curates verified property inventory, maximizes portfolio occupancy, and automates landlord yield statements.",
+  "ontology": {
+    "object": "Inventory, Portfolio & Asset Management (Division 04)",
+    "actor": "ZOE-MGR-06-04 (Manager Malak)",
+    "action": "MANAGE_OPTIMIZE_PORTFOLIO_YIELD_DIV_04"
+  }
+}

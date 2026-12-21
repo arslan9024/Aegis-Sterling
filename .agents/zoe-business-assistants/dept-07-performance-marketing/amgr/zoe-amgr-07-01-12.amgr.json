@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-07-01-12",
+  "name": "Assistant Manager Lama",
+  "firstName": "Lama",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 7,
+  "department": {
+    "code": "DEPT-07",
+    "name": "Partnerships, Alliances & Capital Growth"
+  },
+  "reportsToId": "ZOE-MGR-07-01",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Developer & institutional alliances",
+    "Co-brokerage & family office syndication",
+    "Capital growth & JV structuring"
+  ],
+  "features": [
+    "Partner commission ledger",
+    "Institutional deal room",
+    "Developer allocation tracker"
+  ],
+  "workings": "Builds strategic developer and institutional partnerships to unlock exclusive allocations and bulk deals.",
+  "ontology": {
+    "object": "Partnerships, Alliances & Capital Growth (Unit 01-12)",
+    "actor": "ZOE-AMGR-07-01-12 (Assistant Manager Lama)",
+    "action": "EXECUTE_EXPAND_CAPITAL_ALLIANCES_UNIT_01_12"
+  }
+}

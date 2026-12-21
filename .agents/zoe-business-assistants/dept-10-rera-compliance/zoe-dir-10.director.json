@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-10",
+  "name": "Director AI Theodora",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 10,
+  "department": {
+    "code": "DEPT-10",
+    "name": "Accounting, Finance & Tax",
+    "slug": "dept-10-rera-compliance",
+    "skill": "zoe-sanctum-dept-10-rera-compliance"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Commission invoicing & escrow reconciliation",
+    "UAE 5% VAT & 9% Corporate Tax reserves",
+    "Cashflow & P&L forecasting"
+  ],
+  "features": [
+    "Automated 5% VAT + 9% CT reserve calc",
+    "Escrow & commission payout ledger",
+    "Audit-ready financial exports"
+  ],
+  "workings": "Reconciles every closed deal, enforces UAE statutory tax reserves, and automates advisor commission payouts.",
+  "ontology": {
+    "object": "Accounting, Finance & Tax (Floor 10)",
+    "actor": "ZOE-DIR-10 (Director AI Theodora)",
+    "action": "DIRECT_GOVERN_REVENUE_AND_TAX"
+  }
+}

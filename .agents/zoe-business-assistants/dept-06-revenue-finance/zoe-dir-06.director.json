@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-06",
+  "name": "Director AI Sentinel",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 6,
+  "department": {
+    "code": "DEPT-06",
+    "name": "Inventory, Portfolio & Asset Management",
+    "slug": "dept-06-revenue-finance",
+    "skill": "zoe-sanctum-dept-06-revenue-finance"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Exclusive inventory & landlord mandates",
+    "Yield optimization & occupancy tracking",
+    "Snagging & asset lifecycle care"
+  ],
+  "features": [
+    "Live unit availability matrix",
+    "Automated renewal & rent-cap alerts",
+    "Landlord ROI reporting"
+  ],
+  "workings": "Curates verified property inventory, maximizes portfolio occupancy, and automates landlord yield statements.",
+  "ontology": {
+    "object": "Inventory, Portfolio & Asset Management (Floor 6)",
+    "actor": "ZOE-DIR-06 (Director AI Sentinel)",
+    "action": "DIRECT_OPTIMIZE_PORTFOLIO_YIELD"
+  }
+}

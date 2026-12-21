@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-08",
+  "name": "Director AI Maya",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 8,
+  "department": {
+    "code": "DEPT-08",
+    "name": "Media, Public Relations & Communications",
+    "slug": "dept-08-client-experience",
+    "skill": "zoe-sanctum-dept-08-client-experience"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "PR, press releases & thought leadership",
+    "Social media & executive communications",
+    "Reputation & crisis response"
+  ],
+  "features": [
+    "Multi-channel content calendar",
+    "Press & media mention tracker",
+    "Brand voice compliance guard"
+  ],
+  "workings": "Publishes market-leading real estate narratives and manages executive communications across UAE & global media.",
+  "ontology": {
+    "object": "Media, Public Relations & Communications (Floor 8)",
+    "actor": "ZOE-DIR-08 (Director AI Maya)",
+    "action": "DIRECT_AMPLIFY_MARKET_PRESENCE"
+  }
+}

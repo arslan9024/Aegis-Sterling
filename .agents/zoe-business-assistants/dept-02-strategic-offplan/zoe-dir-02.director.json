@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-02",
+  "name": "Director AI Olivia",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 2,
+  "department": {
+    "code": "DEPT-02",
+    "name": "Marketing, Branding & Digital Acquisition",
+    "slug": "dept-02-strategic-offplan",
+    "skill": "zoe-sanctum-dept-02-strategic-offplan"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Digital buyer acquisition & funnel ROI",
+    "Off-plan launch campaign orchestration",
+    "Brand positioning & SEO/SEM"
+  ],
+  "features": [
+    "Multi-channel attribution tracker",
+    "Launch waitlist automation",
+    "Creative A/B performance feed"
+  ],
+  "workings": "Drives qualified off-plan and resale buyer traffic into CRM pipelines with automated CPL/ROAS guardrails.",
+  "ontology": {
+    "object": "Marketing, Branding & Digital Acquisition (Floor 2)",
+    "actor": "ZOE-DIR-02 (Director AI Olivia)",
+    "action": "DIRECT_ACQUIRE_OFFPLAN_DEMAND"
+  }
+}

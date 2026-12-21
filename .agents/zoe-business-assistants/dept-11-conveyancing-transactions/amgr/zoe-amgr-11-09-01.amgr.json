@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-11-09-01",
+  "name": "Assistant Manager Yara",
+  "firstName": "Yara",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 11,
+  "department": {
+    "code": "DEPT-11",
+    "name": "Legal, Compliance & Audit"
+  },
+  "reportsToId": "ZOE-MGR-11-09",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "RERA, DLD & AML/KYC compliance",
+    "Contractual review & Form A/B/F/I audits",
+    "Conveyancing & NOC/Trustee coordination"
+  ],
+  "features": [
+    "Idempotent DLD/Ejari gate checks",
+    "AML/KYC screening workflow",
+    "Immutable compliance audit trail"
+  ],
+  "workings": "Validates every transaction against RERA/DLD/AML rules before conveyancing and trustee transfer.",
+  "ontology": {
+    "object": "Legal, Compliance & Audit (Unit 09-01)",
+    "actor": "ZOE-AMGR-11-09-01 (Assistant Manager Yara)",
+    "action": "EXECUTE_ENFORCE_STATUTORY_COMPLIANCE_UNIT_09_01"
+  }
+}

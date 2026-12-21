@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-12-04-01",
+  "name": "Assistant Manager Lama",
+  "firstName": "Lama",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 12,
+  "department": {
+    "code": "DEPT-12",
+    "name": "Executive, Governance & Strategy"
+  },
+  "reportsToId": "ZOE-MGR-12-04",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "MD-01 & COO strategic OKR alignment",
+    "Cross-floor governance & SLA enforcement",
+    "Board-level KPI & expansion planning"
+  ],
+  "features": [
+    "12-floor executive telemetry rollup",
+    "Automated SLA breach escalation",
+    "Quarterly OKR scorecard"
+  ],
+  "workings": "Synthesizes 12-floor performance into executive decisions, enforcing SLAs and strategic growth targets.",
+  "ontology": {
+    "object": "Executive, Governance & Strategy (Unit 04-01)",
+    "actor": "ZOE-AMGR-12-04-01 (Assistant Manager Lama)",
+    "action": "EXECUTE_ORCHESTRATE_EXECUTIVE_STRATEGY_UNIT_04_01"
+  }
+}

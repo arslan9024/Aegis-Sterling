@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-08-07",
+  "name": "Manager Noura",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 8,
+  "department": {
+    "code": "DEPT-08",
+    "name": "Media, Public Relations & Communications"
+  },
+  "reportsToId": "ZOE-DIR-08",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "PR, press releases & thought leadership",
+    "Social media & executive communications",
+    "Reputation & crisis response"
+  ],
+  "features": [
+    "Multi-channel content calendar",
+    "Press & media mention tracker",
+    "Brand voice compliance guard"
+  ],
+  "workings": "Publishes market-leading real estate narratives and manages executive communications across UAE & global media.",
+  "ontology": {
+    "object": "Media, Public Relations & Communications (Division 07)",
+    "actor": "ZOE-MGR-08-07 (Manager Noura)",
+    "action": "MANAGE_AMPLIFY_MARKET_PRESENCE_DIV_07"
+  }
+}

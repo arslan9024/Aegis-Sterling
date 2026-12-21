@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-11",
+  "name": "Director AI Sofia",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 11,
+  "department": {
+    "code": "DEPT-11",
+    "name": "Legal, Compliance & Audit",
+    "slug": "dept-11-conveyancing-transactions",
+    "skill": "zoe-sanctum-dept-11-conveyancing-transactions"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "RERA, DLD & AML/KYC compliance",
+    "Contractual review & Form A/B/F/I audits",
+    "Conveyancing & NOC/Trustee coordination"
+  ],
+  "features": [
+    "Idempotent DLD/Ejari gate checks",
+    "AML/KYC screening workflow",
+    "Immutable compliance audit trail"
+  ],
+  "workings": "Validates every transaction against RERA/DLD/AML rules before conveyancing and trustee transfer.",
+  "ontology": {
+    "object": "Legal, Compliance & Audit (Floor 11)",
+    "actor": "ZOE-DIR-11 (Director AI Sofia)",
+    "action": "DIRECT_ENFORCE_STATUTORY_COMPLIANCE"
+  }
+}

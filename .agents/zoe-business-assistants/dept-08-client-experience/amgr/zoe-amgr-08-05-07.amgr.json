@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-08-05-07",
+  "name": "Assistant Manager Hannah",
+  "firstName": "Hannah",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 8,
+  "department": {
+    "code": "DEPT-08",
+    "name": "Media, Public Relations & Communications"
+  },
+  "reportsToId": "ZOE-MGR-08-05",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "PR, press releases & thought leadership",
+    "Social media & executive communications",
+    "Reputation & crisis response"
+  ],
+  "features": [
+    "Multi-channel content calendar",
+    "Press & media mention tracker",
+    "Brand voice compliance guard"
+  ],
+  "workings": "Publishes market-leading real estate narratives and manages executive communications across UAE & global media.",
+  "ontology": {
+    "object": "Media, Public Relations & Communications (Unit 05-07)",
+    "actor": "ZOE-AMGR-08-05-07 (Assistant Manager Hannah)",
+    "action": "EXECUTE_AMPLIFY_MARKET_PRESENCE_UNIT_05_07"
+  }
+}

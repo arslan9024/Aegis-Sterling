@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-MGR-07-01",
+  "name": "Manager Thana",
+  "gender": "Female",
+  "tier": "MANAGER",
+  "floor": 7,
+  "department": {
+    "code": "DEPT-07",
+    "name": "Partnerships, Alliances & Capital Growth"
+  },
+  "reportsToId": "ZOE-DIR-07",
+  "assistantManagersManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Developer & institutional alliances",
+    "Co-brokerage & family office syndication",
+    "Capital growth & JV structuring"
+  ],
+  "features": [
+    "Partner commission ledger",
+    "Institutional deal room",
+    "Developer allocation tracker"
+  ],
+  "workings": "Builds strategic developer and institutional partnerships to unlock exclusive allocations and bulk deals.",
+  "ontology": {
+    "object": "Partnerships, Alliances & Capital Growth (Division 01)",
+    "actor": "ZOE-MGR-07-01 (Manager Thana)",
+    "action": "MANAGE_EXPAND_CAPITAL_ALLIANCES_DIV_01"
+  }
+}

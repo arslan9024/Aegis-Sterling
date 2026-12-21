@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-11-04-05",
+  "name": "Assistant Manager Dalia",
+  "firstName": "Dalia",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 11,
+  "department": {
+    "code": "DEPT-11",
+    "name": "Legal, Compliance & Audit"
+  },
+  "reportsToId": "ZOE-MGR-11-04",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "RERA, DLD & AML/KYC compliance",
+    "Contractual review & Form A/B/F/I audits",
+    "Conveyancing & NOC/Trustee coordination"
+  ],
+  "features": [
+    "Idempotent DLD/Ejari gate checks",
+    "AML/KYC screening workflow",
+    "Immutable compliance audit trail"
+  ],
+  "workings": "Validates every transaction against RERA/DLD/AML rules before conveyancing and trustee transfer.",
+  "ontology": {
+    "object": "Legal, Compliance & Audit (Unit 04-05)",
+    "actor": "ZOE-AMGR-11-04-05 (Assistant Manager Dalia)",
+    "action": "EXECUTE_ENFORCE_STATUTORY_COMPLIANCE_UNIT_04_05"
+  }
+}

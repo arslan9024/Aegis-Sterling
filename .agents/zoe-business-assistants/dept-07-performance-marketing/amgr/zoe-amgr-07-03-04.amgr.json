@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-07-03-04",
+  "name": "Assistant Manager Nawal",
+  "firstName": "Nawal",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 7,
+  "department": {
+    "code": "DEPT-07",
+    "name": "Partnerships, Alliances & Capital Growth"
+  },
+  "reportsToId": "ZOE-MGR-07-03",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Developer & institutional alliances",
+    "Co-brokerage & family office syndication",
+    "Capital growth & JV structuring"
+  ],
+  "features": [
+    "Partner commission ledger",
+    "Institutional deal room",
+    "Developer allocation tracker"
+  ],
+  "workings": "Builds strategic developer and institutional partnerships to unlock exclusive allocations and bulk deals.",
+  "ontology": {
+    "object": "Partnerships, Alliances & Capital Growth (Unit 03-04)",
+    "actor": "ZOE-AMGR-07-03-04 (Assistant Manager Nawal)",
+    "action": "EXECUTE_EXPAND_CAPITAL_ALLIANCES_UNIT_03_04"
+  }
+}

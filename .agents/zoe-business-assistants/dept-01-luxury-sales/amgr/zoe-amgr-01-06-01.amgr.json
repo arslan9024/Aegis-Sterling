@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-01-06-01",
+  "name": "Assistant Manager Eva",
+  "firstName": "Eva",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 1,
+  "department": {
+    "code": "DEPT-01",
+    "name": "Customer Experience, Concierge & Hospitality"
+  },
+  "reportsToId": "ZOE-MGR-01-06",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "VIP buyer concierge & private viewings",
+    "Hospitality-driven lead qualification",
+    "High-net-worth client retention"
+  ],
+  "features": [
+    "Sub-15m SLA concierge routing",
+    "Bilingual EN/AR VIP dossier",
+    "Private viewing scheduler"
+  ],
+  "workings": "Captures inbound VIP inquiries, enriches buyer preferences, and dispatches private viewing briefs to luxury sales.",
+  "ontology": {
+    "object": "Customer Experience, Concierge & Hospitality (Unit 06-01)",
+    "actor": "ZOE-AMGR-01-06-01 (Assistant Manager Eva)",
+    "action": "EXECUTE_CONCIERGE_VIP_MATCHING_UNIT_06_01"
+  }
+}

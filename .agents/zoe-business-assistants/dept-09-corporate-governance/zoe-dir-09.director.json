@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-09",
+  "name": "Director AI Elena",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 9,
+  "department": {
+    "code": "DEPT-09",
+    "name": "Research, Analytics & Market Intelligence",
+    "slug": "dept-09-corporate-governance",
+    "skill": "zoe-sanctum-dept-09-corporate-governance"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "DLD transaction & price-per-sqft analytics",
+    "Area yield & absorption forecasting",
+    "Investor advisory research briefs"
+  ],
+  "features": [
+    "Live DLD/Ejari trend feeds",
+    "Automated CMA valuation engine",
+    "Quarterly market intelligence reports"
+  ],
+  "workings": "Transforms raw DLD/Ejari and portal telemetry into actionable pricing and investment intelligence.",
+  "ontology": {
+    "object": "Research, Analytics & Market Intelligence (Floor 9)",
+    "actor": "ZOE-DIR-09 (Director AI Elena)",
+    "action": "DIRECT_DELIVER_MARKET_INTELLIGENCE"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-10-02-04",
+  "name": "Assistant Manager Chloe",
+  "firstName": "Chloe",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 10,
+  "department": {
+    "code": "DEPT-10",
+    "name": "Accounting, Finance & Tax"
+  },
+  "reportsToId": "ZOE-MGR-10-02",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Commission invoicing & escrow reconciliation",
+    "UAE 5% VAT & 9% Corporate Tax reserves",
+    "Cashflow & P&L forecasting"
+  ],
+  "features": [
+    "Automated 5% VAT + 9% CT reserve calc",
+    "Escrow & commission payout ledger",
+    "Audit-ready financial exports"
+  ],
+  "workings": "Reconciles every closed deal, enforces UAE statutory tax reserves, and automates advisor commission payouts.",
+  "ontology": {
+    "object": "Accounting, Finance & Tax (Unit 02-04)",
+    "actor": "ZOE-AMGR-10-02-04 (Assistant Manager Chloe)",
+    "action": "EXECUTE_GOVERN_REVENUE_AND_TAX_UNIT_02_04"
+  }
+}

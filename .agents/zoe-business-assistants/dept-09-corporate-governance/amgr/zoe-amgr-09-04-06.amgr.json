@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-09-04-06",
+  "name": "Assistant Manager Kara",
+  "firstName": "Kara",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 9,
+  "department": {
+    "code": "DEPT-09",
+    "name": "Research, Analytics & Market Intelligence"
+  },
+  "reportsToId": "ZOE-MGR-09-04",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "DLD transaction & price-per-sqft analytics",
+    "Area yield & absorption forecasting",
+    "Investor advisory research briefs"
+  ],
+  "features": [
+    "Live DLD/Ejari trend feeds",
+    "Automated CMA valuation engine",
+    "Quarterly market intelligence reports"
+  ],
+  "workings": "Transforms raw DLD/Ejari and portal telemetry into actionable pricing and investment intelligence.",
+  "ontology": {
+    "object": "Research, Analytics & Market Intelligence (Unit 04-06)",
+    "actor": "ZOE-AMGR-09-04-06 (Assistant Manager Kara)",
+    "action": "EXECUTE_DELIVER_MARKET_INTELLIGENCE_UNIT_04_06"
+  }
+}

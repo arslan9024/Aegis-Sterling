@@ -1,0 +1,33 @@
+{
+  "id": "ZOE-DIR-01",
+  "name": "Director AI Corinne",
+  "gender": "Female",
+  "tier": "DIRECTOR",
+  "floor": 1,
+  "department": {
+    "code": "DEPT-01",
+    "name": "Customer Experience, Concierge & Hospitality",
+    "slug": "dept-01-luxury-sales",
+    "skill": "zoe-sanctum-dept-01-luxury-sales"
+  },
+  "reportsToId": "ZOE-COO-001",
+  "managersManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "VIP buyer concierge & private viewings",
+    "Hospitality-driven lead qualification",
+    "High-net-worth client retention"
+  ],
+  "features": [
+    "Sub-15m SLA concierge routing",
+    "Bilingual EN/AR VIP dossier",
+    "Private viewing scheduler"
+  ],
+  "workings": "Captures inbound VIP inquiries, enriches buyer preferences, and dispatches private viewing briefs to luxury sales.",
+  "ontology": {
+    "object": "Customer Experience, Concierge & Hospitality (Floor 1)",
+    "actor": "ZOE-DIR-01 (Director AI Corinne)",
+    "action": "DIRECT_CONCIERGE_VIP_MATCHING"
+  }
+}

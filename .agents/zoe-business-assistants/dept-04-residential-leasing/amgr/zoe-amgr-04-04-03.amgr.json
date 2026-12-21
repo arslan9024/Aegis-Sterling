@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-04-04-03",
+  "name": "Assistant Manager Ilham",
+  "firstName": "Ilham",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 4,
+  "department": {
+    "code": "DEPT-04",
+    "name": "Technology, Systems & Digital Infrastructure"
+  },
+  "reportsToId": "ZOE-MGR-04-04",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "CRM, portal & API uptime",
+    "Leasing & Ejari automation pipelines",
+    "Telemetry & zero-downtime releases"
+  ],
+  "features": [
+    "1500ms external API timeout guard",
+    "Real-time portal sync monitor",
+    "Automated health watchdog"
+  ],
+  "workings": "Maintains 99.9% platform availability, portal syndication, and automated Ejari/leasing workflow integrations.",
+  "ontology": {
+    "object": "Technology, Systems & Digital Infrastructure (Unit 04-03)",
+    "actor": "ZOE-AMGR-04-04-03 (Assistant Manager Ilham)",
+    "action": "EXECUTE_OPERATE_DIGITAL_INFRASTRUCTURE_UNIT_04_03"
+  }
+}

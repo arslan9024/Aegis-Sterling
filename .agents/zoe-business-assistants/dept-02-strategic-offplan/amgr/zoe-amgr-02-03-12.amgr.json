@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-02-03-12",
+  "name": "Assistant Manager Elena",
+  "firstName": "Elena",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 2,
+  "department": {
+    "code": "DEPT-02",
+    "name": "Marketing, Branding & Digital Acquisition"
+  },
+  "reportsToId": "ZOE-MGR-02-03",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Digital buyer acquisition & funnel ROI",
+    "Off-plan launch campaign orchestration",
+    "Brand positioning & SEO/SEM"
+  ],
+  "features": [
+    "Multi-channel attribution tracker",
+    "Launch waitlist automation",
+    "Creative A/B performance feed"
+  ],
+  "workings": "Drives qualified off-plan and resale buyer traffic into CRM pipelines with automated CPL/ROAS guardrails.",
+  "ontology": {
+    "object": "Marketing, Branding & Digital Acquisition (Unit 03-12)",
+    "actor": "ZOE-AMGR-02-03-12 (Assistant Manager Elena)",
+    "action": "EXECUTE_ACQUIRE_OFFPLAN_DEMAND_UNIT_03_12"
+  }
+}

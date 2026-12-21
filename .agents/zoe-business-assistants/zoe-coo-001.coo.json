@@ -1,0 +1,31 @@
+{
+  "id": "ZOE-COO-001",
+  "name": "AI Zoe (COO)",
+  "gender": "Female",
+  "tier": "COO",
+  "floor": 13,
+  "department": {
+    "code": "HQ-COO",
+    "name": "Sanctum Executive Operations"
+  },
+  "reportsToId": "MD-01",
+  "directorsManagedCount": 12,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "12-floor revenue & SLA orchestration",
+    "MD-01 executive delegation & OKR rollup",
+    "Cross-department escalation & compliance"
+  ],
+  "features": [
+    "1,417-seat Sanctum command mesh",
+    "Sub-15m P0 SLA watchdog",
+    "Real-time 12-floor KPI telemetry"
+  ],
+  "workings": "Coordinates all 12 Floor Directors under MD-01, enforcing UAE statutory compliance and revenue velocity.",
+  "ontology": {
+    "object": "Sanctum Executive Operations (12-Floor Sanctum)",
+    "actor": "ZOE-COO-001 (AI Zoe (COO))",
+    "action": "ORCHESTRATE_12_FLOOR_SANCTUM_OPERATIONS"
+  }
+}

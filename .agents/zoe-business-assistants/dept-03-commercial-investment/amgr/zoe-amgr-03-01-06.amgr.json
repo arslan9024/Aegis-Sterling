@@ -1,0 +1,32 @@
+{
+  "id": "ZOE-AMGR-03-01-06",
+  "name": "Assistant Manager Siham",
+  "firstName": "Siham",
+  "gender": "Female",
+  "tier": "ASSISTANT_MANAGER",
+  "floor": 3,
+  "department": {
+    "code": "DEPT-03",
+    "name": "Human Resources, Performance & Recruiting"
+  },
+  "reportsToId": "ZOE-MGR-03-01",
+  "supervisorsManagedCount": 9,
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "responsibilities": [
+    "Broker & advisor recruitment pipeline",
+    "Commission & KPI performance tracking",
+    "Onboarding & RERA readiness"
+  ],
+  "features": [
+    "Automated candidate scoring",
+    "Quota attainment dashboard",
+    "Training milestone tracker"
+  ],
+  "workings": "Sources top-producing real estate talent, monitors daily activity KPIs, and enforces RERA licensing readiness.",
+  "ontology": {
+    "object": "Human Resources, Performance & Recruiting (Unit 01-06)",
+    "actor": "ZOE-AMGR-03-01-06 (Assistant Manager Siham)",
+    "action": "EXECUTE_SCALE_TALENT_PERFORMANCE_UNIT_01_06"
+  }
+}
