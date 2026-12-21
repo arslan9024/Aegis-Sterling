@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T21:59:04.737Z",
+  "generatedAt": "2026-12-20T22:19:56.255Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16525,
+  "totalSymbols": 16529,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -48898,7 +48898,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingAttemptRunner.ts",
-      "line": 27,
+      "line": 30,
       "hash": "dad92544649d",
       "signature": "runSingleAttemptPair(params: {\n  client: PairingAttemptClientLike;\n  simId: string;\n  digits: string;\n  method: PairingMethod;\n  emitSocket?: (event: string, payload: unknown) => void;\n  emitStage: (\n    simId: string,\n    stage: PairingSessionStage,\n    digits: string,\n    emitSocket?: (event: string, payload: unknown) => void,\n    opts?: BuildPairingStageOptions,\n  ) => void;\n})",
       "rupId": "ACT-05-120"
@@ -49179,7 +49179,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
-      "line": 74,
+      "line": 78,
       "hash": "70f5e49cf8fd",
       "signature": "buildPairingStageEvent(simId: string,stage: PairingSessionStage,rawPhone?: string,timestamp: string = '',opts?: BuildPairingStageOptions)"
     },
@@ -49189,7 +49189,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
-      "line": 101,
+      "line": 107,
       "hash": "b618ba50c37a",
       "signature": "isMinifiedPairingRejectionError(err: unknown)",
       "rupId": "ACT-05-121"
@@ -49200,9 +49200,39 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
-      "line": 106,
+      "line": 112,
       "hash": "0b12358571b6",
       "signature": "sleepMs(ms: number)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts#sanitizePairingPhoneDigits",
+      "name": "sanitizePairingPhoneDigits",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "line": 116,
+      "hash": "b91694c01fb1",
+      "signature": "sanitizePairingPhoneDigits(raw: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts#isPairingRateLimitOrContextError",
+      "name": "isPairingRateLimitOrContextError",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "line": 120,
+      "hash": "12c5a41a4a40",
+      "signature": "isPairingRateLimitOrContextError(err: unknown)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts#withPairingTimeout",
+      "name": "withPairingTimeout",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
+      "line": 131,
+      "hash": "1952cf1ecc6d",
+      "signature": "withPairingTimeout(promise: Promise<T>,timeoutMs: number,label: string)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts#requestPairingCodeWithRetry",
@@ -49210,7 +49240,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
-      "line": 110,
+      "line": 144,
       "hash": "b1c8f0d3a2b0",
       "signature": "requestPairingCodeWithRetry(requestFn: (digits: string) => Promise<string>,digits: string,opts: { hydrationDelayMs: number; retryDelayMs: number; maxAttempts: number })"
     },
@@ -49580,7 +49610,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/recovery/sessionVault.fp.ts",
-      "line": 109,
+      "line": 110,
       "hash": "3e0797cdef98",
       "signature": "verifyChecksum(computed: string,expected: string)"
     },
@@ -49590,7 +49620,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/recovery/sessionVault.fp.ts",
-      "line": 120,
+      "line": 121,
       "hash": "5128bc0e3ba8",
       "signature": "computeNextRecoveryTier(current: RecoveryTier,isExplicitLogout: boolean)"
     },
@@ -49965,12 +49995,22 @@
       "signature": "normalizeSessionId(raw: string,masterDigits: string = getCanonicalMasterDigits())"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts#normalizeFleetDiskSessionId",
+      "name": "normalizeFleetDiskSessionId",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
+      "line": 142,
+      "hash": "7b332f5574d3",
+      "signature": "normalizeFleetDiskSessionId(input: string,masterE164Digits: string = getCanonicalMasterDigits())"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts#resolveCanonicalSimId",
       "name": "resolveCanonicalSimId",
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 143,
+      "line": 154,
       "hash": "0d328702cc45",
       "signature": "resolveCanonicalSimId(rawId: string,fleetSimIds: readonly string[] = [],masterDigits: string = SOVEREIGN_MASTER_DIGITS)"
     },
@@ -49980,7 +50020,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 184,
+      "line": 195,
       "hash": "4f982f100367",
       "signature": "stripDuplicateSessionPrefix(raw: string)"
     },
@@ -49990,7 +50030,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 196,
+      "line": 207,
       "hash": "a20b6c27eafa",
       "signature": "canonicalizeMasterSessionId(raw: string,masterDigits: string = getCanonicalMasterDigits())"
     },
@@ -50000,7 +50040,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 219,
+      "line": 230,
       "hash": "035b4fc30cc3",
       "signature": "toCanonicalLocalAuthClientId(raw: string,masterDigits: string = getCanonicalMasterDigits())"
     },
@@ -50010,7 +50050,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 231,
+      "line": 242,
       "hash": "e58a5f14b161",
       "signature": "toClientId(sessionId: string)"
     },
@@ -50020,7 +50060,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 239,
+      "line": 250,
       "hash": "bc717176fed0",
       "signature": "toSessionDir(authRoot: string,sessionId: string)"
     },
@@ -50030,7 +50070,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionIdCodec.fp.ts",
-      "line": 251,
+      "line": 262,
       "hash": "6fb36c103b7d",
       "signature": "maskSessionIdForLog(sessionId: string)"
     },
@@ -50220,7 +50260,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 13,
+      "line": 14,
       "hash": "06d26310f2a2",
       "signature": "fp-function SESSION_ROOT_DIR"
     },
@@ -50230,7 +50270,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 14,
+      "line": 15,
       "hash": "3f7ad84d4ae3",
       "signature": "fp-function BACKUP_ROOT_DIR"
     },
@@ -50240,7 +50280,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 15,
+      "line": 16,
       "hash": "e166f8e195b4",
       "signature": "fp-function QUARANTINE_ROOT_DIR"
     },
@@ -50250,7 +50290,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 16,
+      "line": 17,
       "hash": "abbdf5d36a56",
       "signature": "fp-function RETIRED_ROOT_DIR"
     },
@@ -50260,7 +50300,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 17,
+      "line": 18,
       "hash": "ef9709469947",
       "signature": "fp-function LEGACY_WWEBJS_DIR"
     },
@@ -50270,7 +50310,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 18,
+      "line": 19,
       "hash": "8cbba0908a57",
       "signature": "fp-function LEGACY_WWEBJS_BACKUP_DIR"
     },
@@ -50280,7 +50320,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 31,
+      "line": 32,
       "hash": "f8c6764c4bf5",
       "signature": "resolveSessionRoots(baseDir: string = process.cwd())"
     },
@@ -50290,7 +50330,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 45,
+      "line": 46,
       "hash": "c5950f09a5e6",
       "signature": "resolveSessionFolder(canonicalFolderName: string,baseDir?: string)"
     },
@@ -50300,7 +50340,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 53,
+      "line": 55,
       "hash": "970793355207",
       "signature": "resolveBackupFolder(canonicalFolderName: string,baseDir?: string)"
     },
@@ -50310,7 +50350,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 61,
+      "line": 64,
       "hash": "166fa31ebffc",
       "signature": "resolveQuarantineFolder(canonicalFolderName: string,timestamp: number = Date.now(),baseDir?: string)"
     },
@@ -50320,7 +50360,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 73,
+      "line": 77,
       "hash": "3d0df9cd0f71",
       "signature": "resolveRetiredFolder(canonicalFolderName: string,timestamp: number = Date.now(),baseDir?: string)"
     },
@@ -50330,7 +50370,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/sessionPaths.fp.ts",
-      "line": 108,
+      "line": 112,
       "hash": "6987c3a186de",
       "signature": "migrateLegacyWwebjsAuthDirs(baseDir: string = process.cwd())"
     },
@@ -141630,8 +141670,8 @@
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/primaryMasterCard.fp.ts",
       "line": 36,
-      "hash": "8aa76d2adcdf",
-      "signature": "getScheduleBadgeMeta(scheduleState?: string | null)"
+      "hash": "1dda32e97888",
+      "signature": "getScheduleBadgeMeta(scheduleState?: string | null,status?: string | null)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/ReLinkMasterBanner.tsx#ReLinkMasterBanner",
@@ -142189,7 +142229,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingPolling.ts",
-      "line": 21,
+      "line": 22,
       "hash": "5a22787f233d",
       "signature": "useWhatsAppPairingPolling({\n  account,\n  phase,\n  clearHandshakeTimeout,\n  dispatch,\n  onPaired,\n}: UseWhatsAppPairingPollingParams)"
     },
