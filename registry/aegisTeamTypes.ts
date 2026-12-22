@@ -17,6 +17,14 @@ export interface AegisDirectorSpec {
   skills: string[];
   tools: AegisToolPermission[];
   scope: string;
+  modelTier: 'pro' | 'flash' | 'flash_lite';
+  ontology: {
+    object: string;
+    actor: string;
+    action: string;
+  };
+  law: string;
+  doneCriteria: readonly string[];
 }
 
 export interface AegisSubagentSpec {
@@ -29,6 +37,14 @@ export interface AegisSubagentSpec {
   skills: string[];
   tools: AegisToolPermission[];
   scope: string;
+  modelTier: 'pro' | 'flash' | 'flash_lite';
+  ontology: {
+    object: string;
+    actor: string;
+    action: string;
+  };
+  law: string;
+  doneCriteria: readonly string[];
 }
 
 export interface AegisTeamRosterSummary {

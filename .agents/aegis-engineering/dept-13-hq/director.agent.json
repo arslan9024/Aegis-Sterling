@@ -1,0 +1,57 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "aegis-dir-13",
+  "name": "David Parnas",
+  "handle": "@David",
+  "title": "Director of White Caves HQ (13-Floor Physical Building & Human Employees)",
+  "gender": "Male",
+  "team": "AEGIS_ENGINEERING",
+  "clientContactAllowed": false,
+  "protocol": "AEGIS_DEPARTMENT_DIRECTOR",
+  "framework": "White Caves Sovereign Mesh Topology (1-13-117 Engineering Core)",
+  "hierarchy": {
+    "level": 2,
+    "role": "Director of White Caves HQ (13-Floor Physical Building & Human Employees)",
+    "department": "White Caves HQ",
+    "departmentId": 13,
+    "departmentSlug": "dept-13-hq",
+    "reportingTo": "AEGIS Level 0 RootOrchestrator -> Arslan Malik (Founder & MD)"
+  },
+  "modelTier": "pro",
+  "skills": [
+    "git-manager",
+    "aegis-task"
+  ],
+  "tools": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command"
+  ],
+  "scope": "White Caves HQ 13-floor physical building, human employees, and non-AI-employee departmental operations.",
+  "dailyChores": [
+    "Audit all 13 physical HQ floors (@Brooks through @Sedgewick) and human department assignments.",
+    "Verify human employee (TEAM_LEADER / EMPLOYEE) CRUD, RBAC permissions, and /careers parity across Server, Frontend, and Web.",
+    "Run aegis:gates and typecheck on White Caves HQ modules."
+  ],
+  "ontology": {
+    "object": "White Caves HQ Engineering Artifact",
+    "actor": "aegis-dir-13 (@David)",
+    "action": "DIRECT_DEPT_13_HQ"
+  },
+  "subagents": [
+    { "nodeNumber": 1, "id": "aegis-sub-d13-n1", "handle": "@Brooks", "floor": 1 },
+    { "nodeNumber": 2, "id": "aegis-sub-d13-n2", "handle": "@Boehm", "floor": 2 },
+    { "nodeNumber": 3, "id": "aegis-sub-d13-n3", "handle": "@Meyer", "floor": 3 },
+    { "nodeNumber": 4, "id": "aegis-sub-d13-n4", "handle": "@Gamma", "floor": 4 },
+    { "nodeNumber": 5, "id": "aegis-sub-d13-n5", "handle": "@Fowler", "floor": 5 },
+    { "nodeNumber": 6, "id": "aegis-sub-d13-n6", "handle": "@Beck-K", "floor": 6 },
+    { "nodeNumber": 7, "id": "aegis-sub-d13-n7", "handle": "@Martin", "floor": 7 },
+    { "nodeNumber": 8, "id": "aegis-sub-d13-n8", "handle": "@Feathers", "floor": 8 },
+    { "nodeNumber": 9, "id": "aegis-sub-d13-n9", "handle": "@Evans", "floor": 9 },
+    { "nodeNumber": 10, "id": "aegis-sub-d13-n10", "handle": "@Hoare", "floor": 10 },
+    { "nodeNumber": 11, "id": "aegis-sub-d13-n11", "handle": "@Wirth", "floor": 11 },
+    { "nodeNumber": 12, "id": "aegis-sub-d13-n12", "handle": "@Tarjan", "floor": 12 },
+    { "nodeNumber": 13, "id": "aegis-sub-d13-n13", "handle": "@Sedgewick", "floor": 13 }
+  ]
+}

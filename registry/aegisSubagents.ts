@@ -85,7 +85,7 @@ const SUBAGENT_NAMES_BY_DEPT: Record<number, readonly [string, string][]> = {
   ],
   8: [
     ['@Sutherland', 'UI Primitive & Canvas Lead'],
-    ['@Engelbart', 'Interactive UX Architect'],
+    ['@Ritchie', 'Interactive UX Architect'],
     ['@Nielsen', 'Usability & A11y Enforcer'],
     ['@Norman', 'Design System Consistency Lead'],
     ['@Shneiderman', 'Direct Manipulation Specialist'],
@@ -96,7 +96,7 @@ const SUBAGENT_NAMES_BY_DEPT: Record<number, readonly [string, string][]> = {
   ],
   9: [
     ['@Cerf', 'HTTP & Edge Routing Architect'],
-    ['@Kahn', 'Protocol & Gateway Specialist'],
+    ['@Kleinrock', 'Protocol & Gateway Specialist'],
     ['@Postel', 'Strict-Sender Web Enforcer'],
     ['@Mockapetris', 'DNS & Canonical URL Auditor'],
     ['@Fielding', 'REST & Cache Semantics Lead'],
@@ -123,7 +123,7 @@ const SUBAGENT_NAMES_BY_DEPT: Record<number, readonly [string, string][]> = {
     ['@Ashby', 'Cybernetic Adaptation Analyst'],
     ['@Pearl', 'Causal Pattern & RCA Analyst'],
     ['@Vapnik', 'Pattern Classification Lead'],
-    ['@Hinton', 'Deep Pattern Synthesizer'],
+    ['@Schmidhuber', 'Deep Pattern Synthesizer'],
     ['@LeCun', 'Invariant Feature Extractor'],
     ['@Bengio', 'Long-Horizon Memory Lead'],
   ],
@@ -144,8 +144,10 @@ export const AEGIS_SUBAGENTS: readonly AegisSubagentSpec[] = AEGIS_DIRECTORS.fla
   const entries = SUBAGENT_NAMES_BY_DEPT[director.departmentId] ?? [];
   return entries.map(([rawName, role], index) => {
     const cleanName = rawName.trim();
+    const id = `aegis-sub-d${String(director.departmentId).padStart(2, '0')}-n${index + 1}`;
+    const actionSlug = role.toUpperCase().replace(/[^A-Z0-9]+/g, '_').replace(/^_|_$/g, '');
     return {
-      id: `aegis-sub-d${String(director.departmentId).padStart(2, '0')}-n${index + 1}`,
+      id,
       directorId: director.id,
       departmentId: director.departmentId,
       nodeNumber: index + 1,
@@ -154,6 +156,18 @@ export const AEGIS_SUBAGENTS: readonly AegisSubagentSpec[] = AEGIS_DIRECTORS.fla
       skills: [...director.skills],
       tools: [...director.tools],
       scope: `${director.domain}: ${role}`,
+      modelTier: director.modelTier,
+      ontology: {
+        object: `${director.domain} Artifact`,
+        actor: `${id} (${cleanName})`,
+        action: `EXECUTE_${actionSlug}`,
+      },
+      law: `AEG-109: Verify ${role} slice (<350 lines, 12-Way compliant) and hand off gate-clean artifact to ${director.name}.`,
+      doneCriteria: [
+        'Targeted Vitest test passes (npx vitest run <file.test.ts>).',
+        'npm run typecheck passes with zero errors.',
+        'aegis:gates and aegis:limits remain green.',
+      ],
     };
   });
 });

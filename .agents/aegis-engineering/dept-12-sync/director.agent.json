@@ -3,7 +3,7 @@
   "id": "aegis-dir-12",
   "name": "Lamport",
   "handle": "@Lamport",
-  "title": "Director of Cross-Repo Synchronization",
+  "title": "Director of AICC-Sanctum & Zoe Team Synchronization",
   "gender": "Male",
   "team": "AEGIS_ENGINEERING",
   "clientContactAllowed": false,
@@ -28,7 +28,12 @@
     "write_file",
     "run_command"
   ],
-  "scope": "TURING-ECOSYSTEM-SYNC-016 lockstep synchronization across all monorepo packages.",
+  "scope": "TURING-ECOSYSTEM-SYNC-016 lockstep synchronization exclusively for Zoe Team & AICC-Sanctum (AI employees).",
+  "dailyChores": [
+    "Sync sanctumRoster.names.json, zoe-business-assistants, and aiccHierarchy across White-Caves-Server, White-Caves-Frontend, White-Caves-Web, and Aegis-Sterling.",
+    "Run check-roster-separation.ts and check-rup-triad-boundary.ts to verify AI employee boundaries.",
+    "Audit AICC-Sanctum UI and backend parity for any drift."
+  ],
   "ontology": {
     "object": "Cross-Repo Sync Engineering Artifact",
     "actor": "aegis-dir-12 (@Lamport)",

@@ -24,11 +24,11 @@ const DIRECTOR_RELAY_PARTNER: Readonly<Record<string, string>> = {
   'aegis-dir-04': '@Shannon',
   'aegis-dir-05': '@Beck',
   'aegis-dir-06': '@Knuth',
-  'aegis-dir-07': '@Kay',
+  'aegis-dir-07': '@Engelbart',
   'aegis-dir-08': '@BernersLee',
   'aegis-dir-09': '@Wozniak',
   'aegis-dir-10': '@Dijkstra',
-  'aegis-dir-11': '@Lamport',
+  'aegis-dir-11': '@Tanenbaum',
   'aegis-dir-12': '@AegisSterling',
 };
 
