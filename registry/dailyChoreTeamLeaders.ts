@@ -9,6 +9,7 @@ export interface DailyChoreTeamLeader {
   readonly fullName: string;
   readonly anchor: 'ZOE_AI_EMPLOYEES' | 'ARSLAN_HUMAN_HQ' | 'AEGIS_DAILY_OPS';
   readonly scope: string;
+  readonly canDelegateToDirectors: boolean;
   readonly dailyChores: readonly string[];
   readonly teamMembers: readonly { readonly handle: string; readonly role: string }[];
 }
@@ -20,6 +21,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'Leslie Lamport',
     anchor: 'ZOE_AI_EMPLOYEES',
     scope: 'Zoe Team & AICC-Sanctum (AI employees) daily synchronization and parity.',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Sync sanctumRoster.names.json, zoe-business-assistants, and aiccHierarchy across Server, Frontend, Web, and Aegis-Sterling.',
       'Run check-roster-separation.ts and check-rup-triad-boundary.ts to verify AI employee boundaries.',
@@ -43,6 +45,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'David Parnas',
     anchor: 'ARSLAN_HUMAN_HQ',
     scope: 'White Caves HQ 13-floor physical building, human employees, and non-AI-employee departmental operations.',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Audit all 13 physical HQ floors (@Brooks through @Sedgewick) and human department assignments.',
       'Verify human employee (TEAM_LEADER / EMPLOYEE) CRUD, RBAC permissions, and /careers parity across Server, Frontend, and Web.',
@@ -70,6 +73,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'Alan Kay',
     anchor: 'AEGIS_DAILY_OPS',
     scope: 'Daily Frontend UI, design-system, and component hygiene chores.',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Audit React components for 12-Way separation and zero inline styles.',
       'Verify Frontend typecheck and UI parity.',
@@ -82,6 +86,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'Bob Kahn',
     anchor: 'AEGIS_DAILY_OPS',
     scope: 'Daily API, gateway, and cross-service connectivity chores.',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Verify API contract parity and endpoint health across Server and Frontend.',
       'Check external gateway timeouts and idempotency.',
@@ -94,6 +99,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'Geoffrey Hinton',
     anchor: 'AEGIS_DAILY_OPS',
     scope: 'Daily AI/ML, knowledge persistence, and pattern-learning chores.',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Persist scan findings and architectural decision records.',
       'Audit AI/ML prompt and knowledge-base consistency.',
@@ -106,6 +112,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'Orion (CI/CD & Git Ops)',
     anchor: 'AEGIS_DAILY_OPS',
     scope: 'Daily Git, CI/CD, branch hygiene, and release-gate chores.',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Audit branch status, conventional commits, and CI/CD pipelines.',
       'Run daily aegis:gates and report any regressions.',
@@ -118,6 +125,7 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     fullName: 'Kent Beck',
     anchor: 'AEGIS_DAILY_OPS',
     scope: 'Daily error handling, resilience, and fault-boundary chores (collaborating with @Beck on unit testing).',
+    canDelegateToDirectors: true,
     dailyChores: [
       'Audit silent catches, unhandled promise rejections, and error-boundary coverage across Server and Frontend.',
       'Collaborate with @Beck (Testing/Vitest) to enforce Smalltalk/xUnit-style Given / When / Then structure on every error-path and unit test.',

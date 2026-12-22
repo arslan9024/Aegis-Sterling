@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-20T22:19:56.255Z",
+  "generatedAt": "2026-12-22T10:29:19.338Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16529,
+  "totalSymbols": 16645,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -17303,6 +17303,16 @@
       "signature": "mountValuationCompatibilityRoutes(app: Express)"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/routes/whatsapp/whatsappFleetPairing.routes.ts#createWhatsAppFleetPairingRouter",
+      "name": "createWhatsAppFleetPairingRouter",
+      "kind": "api-route",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/routes/whatsapp/whatsappFleetPairing.routes.ts",
+      "line": 45,
+      "hash": "072b3d87abe9",
+      "signature": "createWhatsAppFleetPairingRouter(prisma: PrismaClient,io: SocketIOServer,registry: FleetRegistryService,orchestrator: WhatsAppSessionOrchestrator)"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/routes/whatsappCampaigns.routes.ts#handleDispatchBatch",
       "name": "handleDispatchBatch",
       "kind": "api-route",
@@ -32452,6 +32462,16 @@
       "signature": "evaluateLeadHeatTransition(currentTier: LeadHeatTier,inboundText: string,hasViewingIntent: boolean)"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/campaignFleetDispatcher.service.ts#CampaignFleetDispatcherService",
+      "name": "CampaignFleetDispatcherService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/campaignFleetDispatcher.service.ts",
+      "line": 31,
+      "hash": "00f61033e894",
+      "signature": "class CampaignFleetDispatcherService{loadFleetCandidateMap,dispatchCampaignMessage}"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/campaignGuardrails.fp.ts#CAMPAIGN_JITTER_MIN_MS",
       "name": "CAMPAIGN_JITTER_MIN_MS",
       "kind": "fp-function",
@@ -33917,7 +33937,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/pairingCodeProvider.ts",
-      "line": 32,
+      "line": 33,
       "hash": "30e7a75848f9",
       "signature": "normalizePairingPhone(raw: string)"
     },
@@ -33927,7 +33947,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/pairingCodeProvider.ts",
-      "line": 61,
+      "line": 62,
       "hash": "dfb8a194ecd2",
       "signature": "class PairingRateLimitError{retryAfterSeconds,code}"
     },
@@ -33937,7 +33957,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/pairingCodeProvider.ts",
-      "line": 95,
+      "line": 96,
       "hash": "6de414bb3f1a",
       "signature": "resetPairingRateLimitsForTest()"
     },
@@ -33947,7 +33967,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/pairingCodeProvider.ts",
-      "line": 102,
+      "line": 103,
       "hash": "a5b11f09d760",
       "signature": "requestPairingCode(engine: PairableEngine,phoneNumber: string)"
     },
@@ -34181,8 +34201,8 @@
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/whatsAppEngineCore.ts",
       "line": 54,
-      "hash": "e066909547e5",
-      "signature": "class WhatsAppEngine{status,config,reconnectAttempts,sessionActive,clientAuthenticated,messageQueue,qrCode,messagesSent,messagesReceived,client,initPromise,watchdogStop,isShuttingDown,handshakeGuard,pairingArtifact,getClientId,stopWatchdog,applyWorkerSnapshot,handleWorkerEvent,markReady,isHardwareConnected,initialize,broadcastFleet,setupEventListeners,requestPairingCode,sendMessage,broadcastMessage,handleIncomingMessage,getMessageQueue,getConversations,getConversationHistory,getQRCode,disconnect,getStatus,isConnected,getStats,setStatus,reconnectTimer,attemptReconnect}"
+      "hash": "599a19e69a52",
+      "signature": "class WhatsAppEngine{status,config,reconnectAttempts,sessionActive,clientAuthenticated,messageQueue,qrCode,messagesSent,messagesReceived,client,initPromise,watchdogStop,isShuttingDown,handshakeGuard,pairingArtifact,getClientId,stopWatchdog,applyWorkerSnapshot,handleWorkerEvent,markReady,isHardwareConnected,inFlightBoots,initialize,broadcastFleet,setupEventListeners,requestPairingCode,sendMessage,broadcastMessage,handleIncomingMessage,getMessageQueue,getConversations,getConversationHistory,getQRCode,disconnect,getStatus,isConnected,getStats,setStatus,reconnectTimer,attemptReconnect}"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/engine/whatsAppEngineEventWiring.ts#wireWhatsAppEngineEvents",
@@ -34774,7 +34794,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetDeduplicator.fp.ts",
-      "line": 30,
+      "line": 31,
       "hash": "9d6485959b78",
       "signature": "normalizePhoneToE164(raw: string)"
     },
@@ -34784,7 +34804,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetDeduplicator.fp.ts",
-      "line": 43,
+      "line": 44,
       "hash": "493fd79b24cc",
       "signature": "deduplicateFleetSims(sims: readonly T[])"
     },
@@ -35912,7 +35932,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 70,
+      "line": 73,
       "hash": "fe87a1db682e",
       "signature": "isPrimaryMasterSim(entry: {\n  simId: string;\n  role?: string;\n  tier?: string;\n})"
     },
@@ -35922,7 +35942,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 84,
+      "line": 87,
       "hash": "d2084a69c766",
       "signature": "sortFleetSimsMasterFirst(entries: readonly T[])"
     },
@@ -35932,7 +35952,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 95,
+      "line": 98,
       "hash": "e7d63a1614c2",
       "signature": "deriveSimPresentation(status: FleetSimStatus | string)"
     },
@@ -35942,7 +35962,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 116,
+      "line": 119,
       "hash": "d40becadbfb4",
       "signature": "formatBackupAgeLabel(lastSnapshotAt: string | null | undefined,nowMs: number)"
     },
@@ -35952,7 +35972,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 130,
+      "line": 133,
       "hash": "6abfb5000007",
       "signature": "formatCooldownRemainingLabel(cooldownUntil: string | null | undefined,nowMs: number)"
     },
@@ -35962,7 +35982,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 144,
+      "line": 147,
       "hash": "a3a15216632f",
       "signature": "computeRetryAfterSeconds(cooldownUntil: string | null | undefined,nowMs = Date.now())"
     },
@@ -35972,7 +35992,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "line": 154,
+      "line": 157,
       "hash": "a53d8c5a91c9",
       "signature": "buildFleetViewModel(entries: readonly (FleetSimHealthEntry & {\n    role?: string;\n    tier?: string;\n    syncProgress?: number | null;\n    pairingCode?: string | null;\n  })[],nowMs = Date.now())"
     },
@@ -37010,6 +37030,56 @@
       "signature": "export fleetReconnectService"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts#extractNormalizedMsisdn",
+      "name": "extractNormalizedMsisdn",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "line": 39,
+      "hash": "c65e9b16dc9a",
+      "signature": "extractNormalizedMsisdn(whatsappClientInfo?: WhatsAppClientInfoLike | null)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts#formatMaskedPhone",
+      "name": "formatMaskedPhone",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "line": 51,
+      "hash": "b47a5ae0c2ae",
+      "signature": "formatMaskedPhone(msisdn: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts#bindAuthenticatedSessionToSim",
+      "name": "bindAuthenticatedSessionToSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "line": 61,
+      "hash": "d99772908839",
+      "signature": "bindAuthenticatedSessionToSim(fleetMap: ReadonlyMap<string, T>,simId: string,whatsappClientInfo?: WhatsAppClientInfoLike | null)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts#allocateNextDynamicSimId",
+      "name": "allocateNextDynamicSimId",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "line": 113,
+      "hash": "904ade766c9e",
+      "signature": "allocateNextDynamicSimId(fleetMap: ReadonlyMap<string, T>,activeAuthFolders: readonly string[] = [])"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetRegistry.service.ts#FleetRegistryService",
+      "name": "FleetRegistryService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetRegistry.service.ts",
+      "line": 22,
+      "hash": "7a9afd4c0b8c",
+      "signature": "class FleetRegistryService{purgeGhostSessions,addSim,updateSim,deleteSim}"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetResilience.fp.ts#computeProbationQuota",
       "name": "computeProbationQuota",
       "kind": "fp-function",
@@ -37055,9 +37125,59 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts",
-      "line": 217,
+      "line": 255,
       "hash": "e9826c6858fc",
       "signature": "buildFleetSnapshot(input: BuildFleetSnapshotInput)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetState.fp.ts#isGhostSimEntry",
+      "name": "isGhostSimEntry",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "line": 72,
+      "hash": "72ba58825e0e",
+      "signature": "isGhostSimEntry(id: string,phoneMasked?: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetState.fp.ts#normalizeE164Suffix",
+      "name": "normalizeE164Suffix",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "line": 80,
+      "hash": "3990017d7a50",
+      "signature": "normalizeE164Suffix(phoneOrId: string | undefined)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetState.fp.ts#maskPhoneFromSuffix",
+      "name": "maskPhoneFromSuffix",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "line": 87,
+      "hash": "28de6d97c0ef",
+      "signature": "maskPhoneFromSuffix(suffix: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetState.fp.ts#computeFleetTelemetry",
+      "name": "computeFleetTelemetry",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "line": 115,
+      "hash": "6146d515ef72",
+      "signature": "computeFleetTelemetry(sims: readonly FleetSimEntity[])"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetState.fp.ts#reconcileFleetRegistry",
+      "name": "reconcileFleetRegistry",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "line": 136,
+      "hash": "d720577cee42",
+      "signature": "reconcileFleetRegistry(registryMap: ReadonlyMap<string, FleetSimEntity>,liveSessions: readonly LiveSessionInput[],persistedSims: readonly PersistedSimInput[],nowMs: number = Date.now())"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleetStateBroadcaster.service.ts#FleetStateBroadcasterService",
@@ -37075,7 +37195,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleetStateBroadcaster.service.ts",
-      "line": 329,
+      "line": 330,
       "hash": "1cae66733b3d",
       "signature": "export fleetStateBroadcaster"
     },
@@ -37118,6 +37238,86 @@
       "line": 179,
       "hash": "16deaf7c7b37",
       "signature": "export fleetWatchdogService"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts#WhatsAppCapabilityPolicyError",
+      "name": "WhatsAppCapabilityPolicyError",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "line": 57,
+      "hash": "7dc7478cd28d",
+      "signature": "class WhatsAppCapabilityPolicyError{code,capability}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts#assertCapabilityAllowed",
+      "name": "assertCapabilityAllowed",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "line": 78,
+      "hash": "f1c6c97dd61f",
+      "signature": "assertCapabilityAllowed(capability: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts#maskPhoneAeg043p",
+      "name": "maskPhoneAeg043p",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "line": 88,
+      "hash": "3db193ec2062",
+      "signature": "maskPhoneAeg043p(rawPhone: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts#isDutyHoursGst",
+      "name": "isDutyHoursGst",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "line": 94,
+      "hash": "888fb2490b32",
+      "signature": "isDutyHoursGst(hourGst: number)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts#SAFE_WHATSAPP_CAPABILITIES",
+      "name": "SAFE_WHATSAPP_CAPABILITIES",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "line": 104,
+      "hash": "42bd626c64ca",
+      "signature": "fp-function SAFE_WHATSAPP_CAPABILITIES"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts#getCapabilityLedgerSummary",
+      "name": "getCapabilityLedgerSummary",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "line": 207,
+      "hash": "c274c317b830",
+      "signature": "getCapabilityLedgerSummary()"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts#WhatsAppSafeGateway",
+      "name": "WhatsAppSafeGateway",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts",
+      "line": 26,
+      "hash": "4d8f2bd25d2d",
+      "signature": "class WhatsAppSafeGateway{registeredCache,getHealthTelemetry,safeDestroy,syncDutyPresence,validateRecipient,executeClientAction,sendGuardedPayload}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts#whatsAppSafeGateway",
+      "name": "whatsAppSafeGateway",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts",
+      "line": 107,
+      "hash": "8becc877479a",
+      "signature": "export whatsAppSafeGateway"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/gorahaContactCheckService.ts#checkPhoneSavedInGoraha",
@@ -46084,7 +46284,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/linda-core/imported/src/services/GroupManagementService.ts",
-      "line": 419,
+      "line": 426,
       "hash": "bf7abcddc2aa",
       "signature": "getGroupManagementService(botManager = null)"
     },
@@ -47813,7 +48013,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
-      "line": 45,
+      "line": 51,
       "hash": "dc77bfde3458",
       "signature": "pauseCampaignsOnShutdown()"
     },
@@ -47823,7 +48023,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
-      "line": 50,
+      "line": 56,
       "hash": "f3a2f4279e6b",
       "signature": "isCampaignShutdownPaused()"
     },
@@ -47833,9 +48033,30 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
-      "line": 54,
+      "line": 60,
       "hash": "c68e20e8fbbf",
       "signature": "getCampaignCheckpoint(checkpointId: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts#resolveCampaignManagerForCommunity",
+      "name": "resolveCampaignManagerForCommunity",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
+      "line": 64,
+      "hash": "0ffbaad49786",
+      "signature": "resolveCampaignManagerForCommunity(community?: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts#dispatchCampaignJobViaFleet",
+      "name": "dispatchCampaignJobViaFleet",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
+      "line": 68,
+      "hash": "230588a99835",
+      "signature": "dispatchCampaignJobViaFleet(dispatcher: CampaignFleetDispatcherService,job: Omit<OutboundCampaignJob, 'managerId'> & { managerId?: CampaignManagerId })",
+      "rupId": "ACT-05-123"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts#executeLindaOutreachHelper",
@@ -47843,7 +48064,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
-      "line": 58,
+      "line": 79,
       "hash": "d6578924950f",
       "signature": "executeLindaOutreachHelper(pool: any,input: {\n    recipients: Array<{ phone: string; ownerName?: string; cluster?: string; unitRef?: string; bedrooms?: string; lastInboundText?: string }>;\n    templates?: string[];\n    dryRun?: boolean;\n    respectBusinessHours?: boolean;\n    scheduleCadence?: boolean;\n    campaignId?: string;\n    checkpointId?: string;\n    overrideQuietHours?: boolean;\n    simActivatedAtMap?: Record<string, Date | string>;\n    dbOverride?: any;\n    outboxOverride?: LindaCampaignOutboxService;\n    skipSendDelay?: boolean;\n    ninaFeature?: NinaCampaignFeature;\n    enforceFleetPolicy?: boolean;\n  })",
       "rupId": "ACT-05-095"
@@ -48221,7 +48442,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lindaPoolConnectionManager.ts",
-      "line": 61,
+      "line": 66,
       "hash": "62be351fce25",
       "signature": "class LindaPoolConnectionManager{connectInFlight,pairingCooldowns,resolveAccountPaths,connectAccount,connectAllAccounts,shutdownAll,getVaultHealth,disconnectAccount,getAccountQr,requestAccountPairingCode}"
     },
@@ -48898,7 +49119,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingAttemptRunner.ts",
-      "line": 30,
+      "line": 31,
       "hash": "dad92544649d",
       "signature": "runSingleAttemptPair(params: {\n  client: PairingAttemptClientLike;\n  simId: string;\n  digits: string;\n  method: PairingMethod;\n  emitSocket?: (event: string, payload: unknown) => void;\n  emitStage: (\n    simId: string,\n    stage: PairingSessionStage,\n    digits: string,\n    emitSocket?: (event: string, payload: unknown) => void,\n    opts?: BuildPairingStageOptions,\n  ) => void;\n})",
       "rupId": "ACT-05-120"
@@ -49139,7 +49360,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 53,
+      "line": 74,
       "hash": "d07b7c2ec84c",
       "signature": "export PAIRING_SINGLE_ATTEMPT_POLICY"
     },
@@ -49149,7 +49370,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 59,
+      "line": 80,
       "hash": "1be01a055172",
       "signature": "class SimUnderReviewError{statusCode,code}"
     },
@@ -49159,9 +49380,9 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 84,
-      "hash": "3d3b2f1475f9",
-      "signature": "class PairingHandshakeService{activeClients,cachedResults,stageCache,teardownService,getCachedResult,getPairingStatus,emitStage,resolveCanonicalPairingSim,startHandshake}"
+      "line": 105,
+      "hash": "4433c091bb82",
+      "signature": "class PairingHandshakeService{activeClients,cachedResults,stageCache,machineStageCache,teardownService,getCachedResult,getPairingStatus,emitStage,resolveCanonicalPairingSim,startHandshake}"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts#pairingHandshakeService",
@@ -49169,7 +49390,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "line": 306,
+      "line": 343,
       "hash": "c810f7c395e7",
       "signature": "export pairingHandshakeService"
     },
@@ -49310,7 +49531,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingPayload.fp.ts",
-      "line": 46,
+      "line": 50,
       "hash": "8ba1475c6660",
       "signature": "maskPhoneNumber(rawPhone: string)"
     },
@@ -49320,7 +49541,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingPayload.fp.ts",
-      "line": 55,
+      "line": 59,
       "hash": "1d5fad2ba7f1",
       "signature": "validatePairingPayload(input: PairingRequestInput)"
     },
@@ -49330,7 +49551,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/pairingPayload.fp.ts",
-      "line": 94,
+      "line": 98,
       "hash": "b9a6773623cf",
       "signature": "mapPairingError(err: unknown)"
     },
@@ -49440,7 +49661,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/promoteSimReadyState.ts",
-      "line": 19,
+      "line": 20,
       "hash": "52f812a6e262",
       "signature": "promoteSimReadyState(rawId: string)"
     },
@@ -49680,7 +49901,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlow.service.ts",
-      "line": 213,
+      "line": 218,
       "hash": "bfd097bf9fed",
       "signature": "export simReconnectFlowService"
     },
@@ -49753,6 +49974,28 @@
       "line": 19,
       "hash": "5af14d246b62",
       "signature": "evaluateGstScheduleGuard(nowMs: number = Date.now(),enableDayBreak = false)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts#isWithinDubaiDispatchCurfew",
+      "name": "isWithinDubaiDispatchCurfew",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "line": 36,
+      "hash": "25c7dfa7fd45",
+      "signature": "fp-function isWithinDubaiDispatchCurfew",
+      "rupId": "ACT-05-124"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts#selectHealthyDispatchSim",
+      "name": "selectHealthyDispatchSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "line": 47,
+      "hash": "cc178d4fc360",
+      "signature": "fp-function selectHealthyDispatchSim",
+      "rupId": "ACT-05-125"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/session/masterSessionResolver.fp.ts#DEFAULT_MASTER_DIGITS",
@@ -51057,6 +51300,16 @@
       "signature": "getWhatsAppEngine(clientId: string,config?: Omit<WhatsAppEngineConfig, 'clientId'>)"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/WhatsAppFleetOrchestrator.ts#WhatsAppFleetOrchestrator",
+      "name": "WhatsAppFleetOrchestrator",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/WhatsAppFleetOrchestrator.ts",
+      "line": 28,
+      "hash": "b21642d7ec4a",
+      "signature": "class WhatsAppFleetOrchestrator{registryMap,simToSession,sessionToSim,bindPairingLock,markSessionReady,reconcile,getSnapshot,broadcastSnapshot}"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/WhatsAppFleetPersistenceService.ts#WhatsAppFleetPersistenceService",
       "name": "WhatsAppFleetPersistenceService",
       "kind": "oop-class",
@@ -51368,6 +51621,70 @@
       "hash": "3792af2dea55",
       "signature": "formatUnknownRpcActionError(action: string,body?: Record<string, unknown> | null)",
       "rupId": "ACT-05-114"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts#sanitizeAeg043pText",
+      "name": "sanitizeAeg043pText",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "line": 61,
+      "hash": "d8249c8ba87e",
+      "signature": "sanitizeAeg043pText(raw: string)",
+      "rupId": "ACT-05-126"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts#buildLindaQualificationPoll",
+      "name": "buildLindaQualificationPoll",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "line": 69,
+      "hash": "5f505eb0fc5a",
+      "signature": "buildLindaQualificationPoll(input: LindaQualificationPollInput)",
+      "rupId": "ACT-05-127"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts#buildLindaViewingPin",
+      "name": "buildLindaViewingPin",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "line": 93,
+      "hash": "b6f992f36dd1",
+      "signature": "buildLindaViewingPin(input: LindaViewingPinInput)",
+      "rupId": "ACT-06-097"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts#buildLindaBrochureMedia",
+      "name": "buildLindaBrochureMedia",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "line": 117,
+      "hash": "50f0ba478ff2",
+      "signature": "buildLindaBrochureMedia(input: LindaBrochureMediaInput)",
+      "rupId": "ACT-05-128"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts#LindaLeadWorkflowService",
+      "name": "LindaLeadWorkflowService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts",
+      "line": 36,
+      "hash": "7c42f4660429",
+      "signature": "class LindaLeadWorkflowService{sendPoll,sendLocation,sendMedia}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts#lindaLeadWorkflowService",
+      "name": "lindaLeadWorkflowService",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts",
+      "line": 105,
+      "hash": "c980e5a59a3e",
+      "signature": "export lindaLeadWorkflowService"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsAppBotHelpers.ts#isRetryableErrorHelper",
@@ -53308,6 +53625,46 @@
       "signature": "export COMPANY_CONFIG"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/countryCodes.constants.ts#DEFAULT_COUNTRY_ISO2",
+      "name": "DEFAULT_COUNTRY_ISO2",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "line": 7,
+      "hash": "a91c7668f0f0",
+      "signature": "export DEFAULT_COUNTRY_ISO2"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/countryCodes.constants.ts#DEFAULT_DIAL_CODE",
+      "name": "DEFAULT_DIAL_CODE",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "line": 8,
+      "hash": "1c18d6e86976",
+      "signature": "export DEFAULT_DIAL_CODE"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/countryCodes.constants.ts#COUNTRY_CODES",
+      "name": "COUNTRY_CODES",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "line": 10,
+      "hash": "092698cc83da",
+      "signature": "export COUNTRY_CODES"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/countryCodes.constants.ts#E164_REGEX",
+      "name": "E164_REGEX",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "line": 61,
+      "hash": "0ec7d067df8b",
+      "signature": "export E164_REGEX"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/shared/contracts/henryDocumentRegistry.ts#genericDocumentRegistry",
       "name": "genericDocumentRegistry",
       "kind": "export",
@@ -53557,6 +53914,126 @@
       "line": 31,
       "hash": "9c47fd837ac0",
       "signature": "export CANONICAL_REGISTRY_DOMAINS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts#canTransitionStage",
+      "name": "canTransitionStage",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 90,
+      "hash": "6a2a8401e130",
+      "signature": "canTransitionStage(from: PairingStage,to: PairingStage)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts#transitionPairingStage",
+      "name": "transitionPairingStage",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 96,
+      "hash": "b388a02b3304",
+      "signature": "transitionPairingStage(current: PairingStage,next: PairingStage)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts#classifyPairingError",
+      "name": "classifyPairingError",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 110,
+      "hash": "a00b272ec8e7",
+      "signature": "classifyPairingError(rawError: unknown)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts#getPairingStageMeta",
+      "name": "getPairingStageMeta",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 295,
+      "hash": "b0da53d43bc1",
+      "signature": "getPairingStageMeta(stage: PairingStage,overrideRetrySeconds?: number)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#isValidE164",
+      "name": "isValidE164",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 17,
+      "hash": "ca049bd99ad8",
+      "signature": "isValidE164(value: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#parsePhoneNumber",
+      "name": "parsePhoneNumber",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 24,
+      "hash": "23af1f283a33",
+      "signature": "parsePhoneNumber(raw: string,defaultIso2: CountryCode = DEFAULT_COUNTRY_ISO2 as CountryCode)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#toE164",
+      "name": "toE164",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 55,
+      "hash": "62fdd3ebdd52",
+      "signature": "toE164(raw: string,defaultIso2: CountryCode = DEFAULT_COUNTRY_ISO2 as CountryCode)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#toDigitsOnly",
+      "name": "toDigitsOnly",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 63,
+      "hash": "8945a699fcb9",
+      "signature": "toDigitsOnly(e164: E164Phone)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#toWhatsAppJid",
+      "name": "toWhatsAppJid",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 67,
+      "hash": "ce80a0359d5c",
+      "signature": "toWhatsAppJid(e164: E164Phone,domain: 's.whatsapp.net' | 'c.us' = 's.whatsapp.net')"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#toMaskedPhone",
+      "name": "toMaskedPhone",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 74,
+      "hash": "09bf61559ce9",
+      "signature": "toMaskedPhone(e164: E164Phone,visibleTail: number = 4)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#toLocalDisplay",
+      "name": "toLocalDisplay",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 80,
+      "hash": "1612a55486a9",
+      "signature": "toLocalDisplay(phone: PhoneNumber)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/shared/contracts/phoneNumber.fp.ts#normalizePhoneCollection",
+      "name": "normalizePhoneCollection",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "line": 86,
+      "hash": "82033c96aef1",
+      "signature": "normalizePhoneCollection(rawNumbers: readonly string[],defaultIso2: CountryCode = DEFAULT_COUNTRY_ISO2 as CountryCode)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/shared/contracts/ports.config.ts#PORTS",
@@ -55627,6 +56104,46 @@
       "signature": "export COMPANY_CONFIG"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/countryCodes.constants.ts#DEFAULT_COUNTRY_ISO2",
+      "name": "DEFAULT_COUNTRY_ISO2",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "line": 7,
+      "hash": "a91c7668f0f0",
+      "signature": "export DEFAULT_COUNTRY_ISO2"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/countryCodes.constants.ts#DEFAULT_DIAL_CODE",
+      "name": "DEFAULT_DIAL_CODE",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "line": 8,
+      "hash": "1c18d6e86976",
+      "signature": "export DEFAULT_DIAL_CODE"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/countryCodes.constants.ts#COUNTRY_CODES",
+      "name": "COUNTRY_CODES",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "line": 10,
+      "hash": "092698cc83da",
+      "signature": "export COUNTRY_CODES"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/countryCodes.constants.ts#E164_REGEX",
+      "name": "E164_REGEX",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "line": 61,
+      "hash": "0ec7d067df8b",
+      "signature": "export E164_REGEX"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/henryDocumentRegistry.ts#genericDocumentRegistry",
       "name": "genericDocumentRegistry",
       "kind": "export",
@@ -55958,6 +56475,126 @@
       "line": 21,
       "hash": "9c47fd837ac0",
       "signature": "export CANONICAL_REGISTRY_DOMAINS"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts#canTransitionStage",
+      "name": "canTransitionStage",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 90,
+      "hash": "6a2a8401e130",
+      "signature": "canTransitionStage(from: PairingStage,to: PairingStage)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts#transitionPairingStage",
+      "name": "transitionPairingStage",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 96,
+      "hash": "b388a02b3304",
+      "signature": "transitionPairingStage(current: PairingStage,next: PairingStage)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts#classifyPairingError",
+      "name": "classifyPairingError",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 110,
+      "hash": "a00b272ec8e7",
+      "signature": "classifyPairingError(rawError: unknown)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts#getPairingStageMeta",
+      "name": "getPairingStageMeta",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "line": 295,
+      "hash": "b0da53d43bc1",
+      "signature": "getPairingStageMeta(stage: PairingStage,overrideRetrySeconds?: number)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#isValidE164",
+      "name": "isValidE164",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 16,
+      "hash": "ca049bd99ad8",
+      "signature": "isValidE164(value: string)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#parsePhoneNumber",
+      "name": "parsePhoneNumber",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 23,
+      "hash": "23af1f283a33",
+      "signature": "parsePhoneNumber(raw: string,defaultIso2: CountryCode = DEFAULT_COUNTRY_ISO2 as CountryCode)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#toE164",
+      "name": "toE164",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 54,
+      "hash": "62fdd3ebdd52",
+      "signature": "toE164(raw: string,defaultIso2: CountryCode = DEFAULT_COUNTRY_ISO2 as CountryCode)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#toDigitsOnly",
+      "name": "toDigitsOnly",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 62,
+      "hash": "8945a699fcb9",
+      "signature": "toDigitsOnly(e164: E164Phone)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#toWhatsAppJid",
+      "name": "toWhatsAppJid",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 66,
+      "hash": "ce80a0359d5c",
+      "signature": "toWhatsAppJid(e164: E164Phone,domain: 's.whatsapp.net' | 'c.us' = 's.whatsapp.net')"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#toMaskedPhone",
+      "name": "toMaskedPhone",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 73,
+      "hash": "09bf61559ce9",
+      "signature": "toMaskedPhone(e164: E164Phone,visibleTail: number = 4)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#toLocalDisplay",
+      "name": "toLocalDisplay",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 79,
+      "hash": "1612a55486a9",
+      "signature": "toLocalDisplay(phone: PhoneNumber)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts#normalizePhoneCollection",
+      "name": "normalizePhoneCollection",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "line": 85,
+      "hash": "82033c96aef1",
+      "signature": "normalizePhoneCollection(rawNumbers: readonly string[],defaultIso2: CountryCode = DEFAULT_COUNTRY_ISO2 as CountryCode)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/shared/contracts/ports.config.ts#PORTS",
@@ -61465,7 +62102,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "line": 46,
+      "line": 47,
       "hash": "19e00449aa9f",
       "signature": "AppView()"
     },
@@ -120344,7 +120981,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "line": 16,
+      "line": 24,
       "hash": "c9b76cce1dfd",
       "signature": "react-component PairingCodePanel"
     },
@@ -132263,6 +132900,36 @@
       "signature": "maskInventoryOptionLabel(cluster: string,bedrooms: number,priceAed: number)"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetCommandHeader.tsx#FleetCommandHeader",
+      "name": "FleetCommandHeader",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetCommandHeader.tsx",
+      "line": 18,
+      "hash": "13eb206fa358",
+      "signature": "react-component FleetCommandHeader"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetControlToolbar.tsx#FleetControlToolbar",
+      "name": "FleetControlToolbar",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetControlToolbar.tsx",
+      "line": 25,
+      "hash": "393164a964c3",
+      "signature": "react-component FleetControlToolbar"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetHealthSummaryBadge.tsx#FleetHealthSummaryBadge",
+      "name": "FleetHealthSummaryBadge",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetHealthSummaryBadge.tsx",
+      "line": 11,
+      "hash": "beab481d1312",
+      "signature": "react-component FleetHealthSummaryBadge"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetRecoveryErrorBanner.tsx#FleetRecoveryErrorBanner",
       "name": "FleetRecoveryErrorBanner",
       "kind": "react-component",
@@ -132273,6 +132940,36 @@
       "signature": "react-component FleetRecoveryErrorBanner"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetSimCrudTab.tsx#FleetSimCrudTab",
+      "name": "FleetSimCrudTab",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimCrudTab.tsx",
+      "line": 17,
+      "hash": "862240fd2d5a",
+      "signature": "react-component FleetSimCrudTab"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetSimRow.tsx#FleetSimRow",
+      "name": "FleetSimRow",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimRow.tsx",
+      "line": 28,
+      "hash": "937dd9eff2e4",
+      "signature": "react-component FleetSimRow"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetUnifiedTable.tsx#FleetUnifiedTable",
+      "name": "FleetUnifiedTable",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetUnifiedTable.tsx",
+      "line": 19,
+      "hash": "a6e92519fd1b",
+      "signature": "react-component FleetUnifiedTable"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/PairingCooldownBadge.tsx#PairingCooldownBadge",
       "name": "PairingCooldownBadge",
       "kind": "react-component",
@@ -132281,6 +132978,56 @@
       "line": 12,
       "hash": "57d24f799906",
       "signature": "react-component PairingCooldownBadge"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/PairingMethodsPanel.tsx#PairingMethodsPanel",
+      "name": "PairingMethodsPanel",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/PairingMethodsPanel.tsx",
+      "line": 23,
+      "hash": "c3b9fd81bf4d",
+      "signature": "react-component PairingMethodsPanel"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx#PairingDiagnosticsTab",
+      "name": "PairingDiagnosticsTab",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx",
+      "line": 35,
+      "hash": "ebd3179948df",
+      "signature": "react-component PairingDiagnosticsTab"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx#PairingGuideTab",
+      "name": "PairingGuideTab",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx",
+      "line": 171,
+      "hash": "0501cdf82f90",
+      "signature": "react-component PairingGuideTab"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/PairingStageStepper.tsx#PairingStageStepper",
+      "name": "PairingStageStepper",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/PairingStageStepper.tsx",
+      "line": 30,
+      "hash": "6061755262a2",
+      "signature": "react-component PairingStageStepper"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/UnifiedFleetPairingModal.tsx#UnifiedFleetPairingModal",
+      "name": "UnifiedFleetPairingModal",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/UnifiedFleetPairingModal.tsx",
+      "line": 25,
+      "hash": "904e92253ba5",
+      "signature": "react-component UnifiedFleetPairingModal"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts#FLEET_MASTER_SESSION_ID",
@@ -132311,6 +133058,36 @@
       "line": 7,
       "hash": "34563add334f",
       "signature": "export FLEET_READY_STATUSES"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts#selectSortedFleetRows",
+      "name": "selectSortedFleetRows",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "line": 63,
+      "hash": "e8ace3ea38bf",
+      "signature": "selectSortedFleetRows(rows: readonly T[])"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts#computeFleetTelemetry",
+      "name": "computeFleetTelemetry",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "line": 137,
+      "hash": "77650a29b47d",
+      "signature": "computeFleetTelemetry(rows: readonly T[])"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts#reconcileSimOnClose",
+      "name": "reconcileSimOnClose",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "line": 154,
+      "hash": "16b9cd9eb210",
+      "signature": "reconcileSimOnClose(simId: string | null | undefined,fetcher: (url: string, init?: RequestInit) => Promise<unknown>,onPaired?: () => void)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetTelemetry.fp.ts#formatProbationRemaining",
@@ -132363,6 +133140,16 @@
       "signature": "usePairingCooldownTimer(options: UsePairingCooldownTimerOptions = {})"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/hooks/useUnifiedFleetPairing.ts#useUnifiedFleetPairing",
+      "name": "useUnifiedFleetPairing",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/hooks/useUnifiedFleetPairing.ts",
+      "line": 20,
+      "hash": "52b49e53f0b2",
+      "signature": "useUnifiedFleetPairing(sim: FleetSim | null,socket: Socket | null,onStageEvent: (event: PairingStageEvent) => void)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/hotDealUi.fp.ts#formatOfferSummaryBadge",
       "name": "formatOfferSummaryBadge",
       "kind": "fp-function",
@@ -132401,6 +133188,76 @@
       "line": 21,
       "hash": "020aa2c9c2b1",
       "signature": "filterThreadsBySimAndHeat(threads: readonly InboxThread[],simFilter: string,heatFilter: string)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#isValidFleetSim",
+      "name": "isValidFleetSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 22,
+      "hash": "92b5cecad46b",
+      "signature": "fp-function isValidFleetSim"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#hydrateFleetMap",
+      "name": "hydrateFleetMap",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 35,
+      "hash": "23af68757113",
+      "signature": "fp-function hydrateFleetMap"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#applyStageEventToMap",
+      "name": "applyStageEventToMap",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 65,
+      "hash": "31eb90414234",
+      "signature": "fp-function applyStageEventToMap"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#upsertFleetSim",
+      "name": "upsertFleetSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 88,
+      "hash": "fe6c7869f9cc",
+      "signature": "fp-function upsertFleetSim"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#removeFleetSim",
+      "name": "removeFleetSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 96,
+      "hash": "f2a44755de8c",
+      "signature": "fp-function removeFleetSim"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#computeFleetStatusCounts",
+      "name": "computeFleetStatusCounts",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 104,
+      "hash": "11c039501938",
+      "signature": "fp-function computeFleetStatusCounts"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#selectFilteredSortedSims",
+      "name": "selectFilteredSortedSims",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 124,
+      "hash": "b9a543f29a73",
+      "signature": "fp-function selectFilteredSortedSims"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/ninaStageUi.fp.ts#formatOutreachStepBadge",
@@ -132448,7 +133305,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/PairingCodeView.tsx",
-      "line": 17,
+      "line": 22,
       "hash": "91c7bf13b49f",
       "signature": "react-component PairingCodeView"
     },
@@ -132524,6 +133381,56 @@
       "signature": "maskFleetPhone(phone: string)"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts#isValidFleetSim",
+      "name": "isValidFleetSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "line": 41,
+      "hash": "3b6153fad0b8",
+      "signature": "isValidFleetSim(sim: Partial<FleetSimEntity> | null | undefined)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts#hydrateFleetMap",
+      "name": "hydrateFleetMap",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "line": 53,
+      "hash": "f846f3b915e8",
+      "signature": "hydrateFleetMap(sims: readonly FleetSimEntity[])"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts#patchFleetMap",
+      "name": "patchFleetMap",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "line": 62,
+      "hash": "0875bc377d06",
+      "signature": "patchFleetMap(currentMap: ReadonlyMap<string, FleetSimEntity>,incomingSims: readonly Partial<FleetSimEntity>[])"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts#selectSortedFleetRows",
+      "name": "selectSortedFleetRows",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "line": 97,
+      "hash": "e56b3e9b4e1e",
+      "signature": "selectSortedFleetRows(fleetMap: ReadonlyMap<string, FleetSimEntity>)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts#selectFleetTelemetry",
+      "name": "selectFleetTelemetry",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "line": 116,
+      "hash": "7a2277b8da34",
+      "signature": "selectFleetTelemetry(fleetMap: ReadonlyMap<string, FleetSimEntity>)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/useSimPairing.ts#useSimPairing",
       "name": "useSimPairing",
       "kind": "export",
@@ -132532,6 +133439,16 @@
       "line": 13,
       "hash": "914871088e79",
       "signature": "useSimPairing(simId: string,phone: string)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/WhatsAppFleetPage.tsx#WhatsAppFleetPage",
+      "name": "WhatsAppFleetPage",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/WhatsAppFleetPage.tsx",
+      "line": 25,
+      "hash": "8ca09b1c01e1",
+      "signature": "react-component WhatsAppFleetPage"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/fleetReconnect.fp.ts#mapSimReconnectBadge",
@@ -132552,6 +133469,56 @@
       "line": 75,
       "hash": "8dc7acc5e4cb",
       "signature": "formatReconnectError(err: unknown)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#isMasterSim",
+      "name": "isMasterSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "line": 39,
+      "hash": "03583a62cab8",
+      "signature": "isMasterSim(sim: FleetSimFilterable)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#matchesFleetStatus",
+      "name": "matchesFleetStatus",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "line": 49,
+      "hash": "b6c0bb4ab515",
+      "signature": "matchesFleetStatus(simStatus: string,filterStatus: FleetStatusFilter)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#matchesFleetRoleTier",
+      "name": "matchesFleetRoleTier",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "line": 66,
+      "hash": "6b79b65cedce",
+      "signature": "matchesFleetRoleTier(sim: FleetSimFilterable,filterRoleTier: FleetRoleTierFilter)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#matchesFleetSearchQuery",
+      "name": "matchesFleetSearchQuery",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "line": 89,
+      "hash": "8edb7dceae2b",
+      "signature": "matchesFleetSearchQuery(sim: FleetSimFilterable,searchQuery: string)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#filterFleetSims",
+      "name": "filterFleetSims",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "line": 113,
+      "hash": "c1a08442e474",
+      "signature": "filterFleetSims(sims: readonly T[],criteria: FleetSimFilterCriteria)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/zoe/ZoeExecutiveDashboard.types.ts#DEFAULT_BUSINESS_METRICS",
@@ -135083,7 +136050,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/layouts/UnifiedWorkspaceLayout.tsx",
-      "line": 26,
+      "line": 27,
       "hash": "5e8724fadfac",
       "signature": "react-component UnifiedWorkspaceLayout"
     },
@@ -141514,6 +142481,16 @@
       "signature": "computeCountdownPct(remainingSec: number,totalSec: number)"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/pairingModalHelpers.fp.ts#extractQrFromPairResponse",
+      "name": "extractQrFromPairResponse",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/pairingModalHelpers.fp.ts",
+      "line": 65,
+      "hash": "83ca1f8d1f8d",
+      "signature": "extractQrFromPairResponse(json: Record<string, unknown> | null)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/pairingStateMachine.fp.ts#INITIAL_PAIRING_STATE",
       "name": "INITIAL_PAIRING_STATE",
       "kind": "fp-function",
@@ -141614,14 +142591,65 @@
       "signature": "react-component PairingQrView"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/PrimaryMasterAccountCard.tsx#PrimaryMasterAccountCard",
-      "name": "PrimaryMasterAccountCard",
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts#normalizeLifecycleStatus",
+      "name": "normalizeLifecycleStatus",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "line": 9,
+      "hash": "b9af906fadbf",
+      "signature": "normalizeLifecycleStatus(rawStatus?: string | null,rawStage?: string | null)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts#isAuthenticatedOrReady",
+      "name": "isAuthenticatedOrReady",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "line": 33,
+      "hash": "1afecf40110d",
+      "signature": "isAuthenticatedOrReady(state: {\n  readonly status?: string | null;\n  readonly deviceLinked?: boolean;\n})"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts#reconcilePostPairingState",
+      "name": "reconcilePostPairingState",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "line": 48,
+      "hash": "b38df80b7956",
+      "signature": "reconcilePostPairingState(current: PostPairingLifecycleState,incoming: PostPairingFleetEvent)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts#applyRateLimit429Guard",
+      "name": "applyRateLimit429Guard",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "line": 79,
+      "hash": "ce0a3c9294d9",
+      "signature": "applyRateLimit429Guard(current: PostPairingLifecycleState,retryAfterSeconds: number | null,message: string)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/postPairing/usePostPairingLiveSync.ts#usePostPairingLiveSync",
+      "name": "usePostPairingLiveSync",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/postPairing/usePostPairingLiveSync.ts",
+      "line": 19,
+      "hash": "6092a4fb9c41",
+      "signature": "usePostPairingLiveSync(targetSimId: string,onRefreshHealth?: () => Promise<void> | void)",
+      "rupId": "ACT-00-133"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/postPairing/WhatsAppCapabilityTelemetryPanel.tsx#WhatsAppCapabilityTelemetryPanel",
+      "name": "WhatsAppCapabilityTelemetryPanel",
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/serverStatus/PrimaryMasterAccountCard.tsx",
-      "line": 24,
-      "hash": "a362955a917c",
-      "signature": "react-component PrimaryMasterAccountCard"
+      "file": "White-Caves-Frontend/src/pages/serverStatus/postPairing/WhatsAppCapabilityTelemetryPanel.tsx",
+      "line": 5,
+      "hash": "02a60e4a7909",
+      "signature": "react-component WhatsAppCapabilityTelemetryPanel"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/primaryMasterCard.fp.ts#formatDuration",
@@ -142114,26 +143142,6 @@
       "signature": "react-component TuiTerminalInterface"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppAccountItem.tsx#TuiWhatsAppAccountItem",
-      "name": "TuiWhatsAppAccountItem",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppAccountItem.tsx",
-      "line": 18,
-      "hash": "3854798ce73a",
-      "signature": "react-component TuiWhatsAppAccountItem"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppFleetCard.tsx#TuiWhatsAppFleetCard",
-      "name": "TuiWhatsAppFleetCard",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppFleetCard.tsx",
-      "line": 24,
-      "hash": "e5beeeef34e2",
-      "signature": "react-component TuiWhatsAppFleetCard"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppPairingModal.tsx#TuiWhatsAppPairingModal",
       "name": "TuiWhatsAppPairingModal",
       "kind": "react-component",
@@ -142142,16 +143150,6 @@
       "line": 20,
       "hash": "3679ccecd887",
       "signature": "react-component TuiWhatsAppPairingModal"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppSimModal.tsx#TuiWhatsAppSimModal",
-      "name": "TuiWhatsAppSimModal",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppSimModal.tsx",
-      "line": 34,
-      "hash": "83015cd9e152",
-      "signature": "react-component TuiWhatsAppSimModal"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/TuiWorkbenchView.tsx#TuiWorkbenchView",
@@ -142219,7 +143217,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
-      "line": 26,
+      "line": 27,
       "hash": "d53e9b1a9d06",
       "signature": "useWhatsAppPairing(account: WhatsAppFleetAccount | null,onClose: () => void,onPaired?: () => void)"
     },
@@ -142249,7 +143247,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/FleetCommandHeader.tsx",
-      "line": 15,
+      "line": 25,
       "hash": "13eb206fa358",
       "signature": "react-component FleetCommandHeader"
     },
@@ -142293,6 +143291,117 @@
       "line": 17,
       "hash": "4d5114fe9e33",
       "signature": "react-component FleetDispatchStatusBadge"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#shouldAcceptFleetUpdate",
+      "name": "shouldAcceptFleetUpdate",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 26,
+      "hash": "a86e0f2265b2",
+      "signature": "shouldAcceptFleetUpdate(currentSeq: number,incomingSeq: number | null | undefined)",
+      "rupId": "ACT-05-122"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#formatCooldownMmSs",
+      "name": "formatCooldownMmSs",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 39,
+      "hash": "0996d729d1cc",
+      "signature": "formatCooldownMmSs(seconds: number)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#computeCooldownRemainingSeconds",
+      "name": "computeCooldownRemainingSeconds",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 49,
+      "hash": "09921c8a0fdf",
+      "signature": "computeCooldownRemainingSeconds(sim: Pick<FleetSimSnapshotDTO, 'retryAfterSeconds' | 'cooldownUntil'>,nowMs = Date.now())"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#isSimReady",
+      "name": "isSimReady",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 65,
+      "hash": "613040915a18",
+      "signature": "isSimReady(sim: Pick<FleetSimSnapshotDTO, 'status'>)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#isSimPairing",
+      "name": "isSimPairing",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 69,
+      "hash": "f08bc4de2578",
+      "signature": "isSimPairing(sim: Pick<FleetSimSnapshotDTO, 'status'>)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#isSimNeedsPairing",
+      "name": "isSimNeedsPairing",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 73,
+      "hash": "62e8616781de",
+      "signature": "isSimNeedsPairing(sim: Pick<FleetSimSnapshotDTO, 'status'>)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#isSimInCooldown",
+      "name": "isSimInCooldown",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 77,
+      "hash": "79ea34cf82fd",
+      "signature": "isSimInCooldown(sim: Pick<FleetSimSnapshotDTO, 'retryAfterSeconds' | 'cooldownUntil'>,nowMs = Date.now())"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#computeFleetSummaryStats",
+      "name": "computeFleetSummaryStats",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 87,
+      "hash": "ca9e16aa032f",
+      "signature": "computeFleetSummaryStats(sims: readonly FleetSimSnapshotDTO[],nowMs = Date.now())"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#filterFleetSims",
+      "name": "filterFleetSims",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 128,
+      "hash": "7744eb9421dc",
+      "signature": "filterFleetSims(sims: readonly FleetSimSnapshotDTO[],filter: FleetFilterPill,nowMs = Date.now())"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#resolveSimPairButtonLabel",
+      "name": "resolveSimPairButtonLabel",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 140,
+      "hash": "063279e19370",
+      "signature": "resolveSimPairButtonLabel(sim: Pick<FleetSimSnapshotDTO, 'status'>)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts#resolveSimRecoverButtonLabel",
+      "name": "resolveSimRecoverButtonLabel",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "line": 146,
+      "hash": "46a3d63cf47b",
+      "signature": "resolveSimRecoverButtonLabel(sim: Pick<FleetSimSnapshotDTO, 'status'>)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/FleetRecoveryVaultDrawer.tsx#FleetRecoveryVaultDrawer",
@@ -142645,26 +143754,6 @@
       "signature": "react-component FleetSimRoleMatrixRow"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/PrimaryMasterHeroCard.tsx#PrimaryMasterHeroCard",
-      "name": "PrimaryMasterHeroCard",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/PrimaryMasterHeroCard.tsx",
-      "line": 18,
-      "hash": "8eec74d83e28",
-      "signature": "react-component PrimaryMasterHeroCard"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/SecondaryFleetMatrix.tsx#SecondaryFleetMatrix",
-      "name": "SecondaryFleetMatrix",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/SecondaryFleetMatrix.tsx",
-      "line": 18,
-      "hash": "ced40a318556",
-      "signature": "react-component SecondaryFleetMatrix"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/useFleetRoles.ts#useFleetRoles",
       "name": "useFleetRoles",
       "kind": "export",
@@ -142680,7 +143769,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/useWhatsAppFleetSync.ts",
-      "line": 29,
+      "line": 30,
       "hash": "a8644a6878bd",
       "signature": "useWhatsAppFleetSync()",
       "rupId": "ACT-05-008"
@@ -142691,7 +143780,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/WhatsAppFleetView.tsx",
-      "line": 16,
+      "line": 10,
       "hash": "e692334590ec",
       "signature": "react-component WhatsAppFleetView"
     },
@@ -143181,7 +144270,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/portals/md/aicc/DirectorResponsibilitiesPanel.tsx",
-      "line": 10,
+      "line": 16,
       "hash": "995d73195ac0",
       "signature": "react-component DirectorResponsibilitiesPanel"
     },
@@ -143886,6 +144975,38 @@
       "line": 27,
       "hash": "69561361d9e4",
       "signature": "react-component AiccSanctumView"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.constants.ts#ZOE_FLOOR_WORKFLOWS",
+      "name": "ZOE_FLOOR_WORKFLOWS",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.constants.ts",
+      "line": 10,
+      "hash": "b66b375c0139",
+      "signature": "export ZOE_FLOOR_WORKFLOWS"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts#getFloorWorkflow",
+      "name": "getFloorWorkflow",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts",
+      "line": 10,
+      "hash": "b3c25d99e7d7",
+      "signature": "getFloorWorkflow(departmentCode: string)",
+      "rupId": "ACT-13-008"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts#dispatchFloorRevenueWorkflow",
+      "name": "dispatchFloorRevenueWorkflow",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts",
+      "line": 20,
+      "hash": "0976eace0a52",
+      "signature": "dispatchFloorRevenueWorkflow(departmentCode: string,actorId: string)",
+      "rupId": "ACT-13-009"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/portals/md/aicc/zoeAgenticWorkflow.ts#ZoeBaseActor",
@@ -156060,6 +157181,56 @@
       "signature": "export selectUserLoading"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/styles/aegisTokens.styles.ts#AEGIS_SHELL",
+      "name": "AEGIS_SHELL",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "line": 6,
+      "hash": "70ebb2c8b601",
+      "signature": "export AEGIS_SHELL"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/styles/aegisTokens.styles.ts#AEGIS_CARD",
+      "name": "AEGIS_CARD",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "line": 15,
+      "hash": "a2f83362afc6",
+      "signature": "export AEGIS_CARD"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/styles/aegisTokens.styles.ts#AEGIS_TABLE",
+      "name": "AEGIS_TABLE",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "line": 22,
+      "hash": "9c7b77a5fd7a",
+      "signature": "export AEGIS_TABLE"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/styles/aegisTokens.styles.ts#AEGIS_BADGE",
+      "name": "AEGIS_BADGE",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "line": 32,
+      "hash": "6de71dcd88e2",
+      "signature": "export AEGIS_BADGE"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/styles/aegisTokens.styles.ts#AEGIS_MODAL",
+      "name": "AEGIS_MODAL",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "line": 40,
+      "hash": "5267216facb6",
+      "signature": "export AEGIS_MODAL"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/styles/design-tokens/animations.effects.ts#EFFECT_PRESETS",
       "name": "EFFECT_PRESETS",
       "kind": "export",
@@ -167857,6 +169028,7 @@
     "ACT-00-064": "78d7ebeb1de4",
     "ACT-00-065": "8301af410447",
     "ACT-00-066": "66f68640833d",
+    "ACT-00-133": "6092a4fb9c41",
     "ACT-02-001": "09a137560d85",
     "ACT-03-001": "d4e1cb1b71fb",
     "ACT-03-002": "e0aee53aed6f",
@@ -167877,6 +169049,7 @@
     "ACT-05-015": "ddfbb7dc5498",
     "ACT-05-016": "8bc2886df488",
     "ACT-05-017": "d8bca49b9754",
+    "ACT-05-122": "a86e0f2265b2",
     "ACT-06-001": "6dc65e12bc82",
     "ACT-06-002": "2ea91706eeca",
     "ACT-06-003": "6f4d98994f13",
@@ -168019,6 +169192,8 @@
     "ACT-13-003": "8035987e15cd",
     "ACT-13-004": "fbd9d37319ca",
     "ACT-13-005": "a87a589d04f7",
+    "ACT-13-008": "b3c25d99e7d7",
+    "ACT-13-009": "0976eace0a52",
     "ACT-00-067": "aa47c7bb20e2",
     "ACT-00-068": "933d17f16d26",
     "ACT-00-069": "b6b75366fc6e",
@@ -168190,6 +169365,12 @@
     "ACT-05-119": "52a478df9ec1",
     "ACT-05-120": "dad92544649d",
     "ACT-05-121": "b618ba50c37a",
+    "ACT-05-123": "230588a99835",
+    "ACT-05-124": "25c7dfa7fd45",
+    "ACT-05-125": "cc178d4fc360",
+    "ACT-05-126": "d8249c8ba87e",
+    "ACT-05-127": "5f505eb0fc5a",
+    "ACT-05-128": "50f0ba478ff2",
     "ACT-06-071": "ac4ad0eb68fa",
     "ACT-06-072": "129e7a2c4150",
     "ACT-06-073": "c20ad93887b8",
@@ -168216,6 +169397,7 @@
     "ACT-06-094": "45110fd43278",
     "ACT-06-095": "4058f38347e7",
     "ACT-06-096": "2ea91706eeca",
+    "ACT-06-097": "b6f992f36dd1",
     "ACT-07-016": "c2ba89034466",
     "ACT-07-017": "df94560345d6",
     "ACT-07-018": "03dd5842587a",

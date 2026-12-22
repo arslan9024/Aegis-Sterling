@@ -1,37 +1,37 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-20T22:19:36.525Z",
-    "totalIndexed": 21336,
+    "generatedAt": "2026-12-22T10:28:47.851Z",
+    "totalIndexed": 21536,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 6895,
-      "FE": 14028,
+      "SRV": 6987,
+      "FE": 14136,
       "WEB": 413,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 12401,
-      "ACT": 488,
-      "CMP": 2315,
-      "API": 710,
-      "OOP": 787,
-      "FP": 4635
+      "OBJ": 12502,
+      "ACT": 499,
+      "CMP": 2322,
+      "API": 711,
+      "OOP": 793,
+      "FP": 4709
     },
     "nextSeq": {
-      "FE-ACT-00": 67,
+      "FE-ACT-00": 68,
       "FE-ACT-02": 2,
       "FE-ACT-03": 3,
-      "FE-ACT-05": 18,
+      "FE-ACT-05": 19,
       "FE-ACT-06": 71,
       "FE-ACT-07": 16,
       "FE-ACT-09": 3,
       "FE-ACT-10": 19,
       "FE-ACT-11": 25,
       "FE-ACT-12": 15,
-      "FE-ACT-13": 6,
+      "FE-ACT-13": 8,
       "FE-API-00": 23,
       "FE-API-02": 3,
       "FE-API-11": 4,
@@ -39,7 +39,7 @@
       "FE-CMP-02": 14,
       "FE-CMP-03": 10,
       "FE-CMP-04": 4,
-      "FE-CMP-05": 89,
+      "FE-CMP-05": 102,
       "FE-CMP-06": 747,
       "FE-CMP-07": 156,
       "FE-CMP-08": 20,
@@ -48,26 +48,26 @@
       "FE-CMP-11": 191,
       "FE-CMP-12": 294,
       "FE-CMP-13": 21,
-      "FE-FP-00": 981,
+      "FE-FP-00": 995,
       "FE-FP-01": 5,
       "FE-FP-02": 34,
       "FE-FP-03": 15,
       "FE-FP-04": 7,
-      "FE-FP-05": 149,
+      "FE-FP-05": 181,
       "FE-FP-06": 398,
       "FE-FP-07": 149,
       "FE-FP-08": 14,
       "FE-FP-09": 71,
       "FE-FP-10": 160,
-      "FE-FP-11": 247,
+      "FE-FP-11": 249,
       "FE-FP-12": 153,
       "FE-FP-13": 36,
-      "FE-OBJ-00": 2608,
+      "FE-OBJ-00": 2624,
       "FE-OBJ-01": 73,
       "FE-OBJ-02": 92,
       "FE-OBJ-03": 70,
       "FE-OBJ-04": 43,
-      "FE-OBJ-05": 507,
+      "FE-OBJ-05": 537,
       "FE-OBJ-06": 2277,
       "FE-OBJ-07": 796,
       "FE-OBJ-08": 61,
@@ -75,7 +75,7 @@
       "FE-OBJ-10": 535,
       "FE-OBJ-11": 670,
       "FE-OBJ-12": 925,
-      "FE-OBJ-13": 126,
+      "FE-OBJ-13": 129,
       "FE-OOP-00": 34,
       "FE-OOP-01": 2,
       "FE-OOP-05": 5,
@@ -88,8 +88,8 @@
       "SRV-ACT-01": 2,
       "SRV-ACT-02": 5,
       "SRV-ACT-04": 2,
-      "SRV-ACT-05": 105,
-      "SRV-ACT-06": 27,
+      "SRV-ACT-05": 111,
+      "SRV-ACT-06": 28,
       "SRV-ACT-07": 15,
       "SRV-ACT-08": 2,
       "SRV-ACT-09": 7,
@@ -101,7 +101,7 @@
       "SRV-API-01": 10,
       "SRV-API-03": 5,
       "SRV-API-04": 9,
-      "SRV-API-05": 202,
+      "SRV-API-05": 203,
       "SRV-API-06": 92,
       "SRV-API-07": 27,
       "SRV-API-08": 2,
@@ -109,31 +109,31 @@
       "SRV-API-10": 22,
       "SRV-API-11": 120,
       "SRV-API-12": 12,
-      "SRV-FP-00": 387,
+      "SRV-FP-00": 398,
       "SRV-FP-01": 7,
       "SRV-FP-02": 18,
       "SRV-FP-03": 22,
       "SRV-FP-04": 3,
-      "SRV-FP-05": 885,
+      "SRV-FP-05": 897,
       "SRV-FP-06": 221,
-      "SRV-FP-07": 137,
+      "SRV-FP-07": 138,
       "SRV-FP-08": 10,
       "SRV-FP-09": 73,
-      "SRV-FP-10": 75,
-      "SRV-FP-11": 280,
+      "SRV-FP-10": 76,
+      "SRV-FP-11": 281,
       "SRV-FP-12": 39,
       "SRV-FP-13": 18,
-      "SRV-OBJ-00": 534,
+      "SRV-OBJ-00": 547,
       "SRV-OBJ-01": 17,
       "SRV-OBJ-02": 21,
       "SRV-OBJ-03": 40,
       "SRV-OBJ-04": 16,
-      "SRV-OBJ-05": 1158,
-      "SRV-OBJ-06": 446,
+      "SRV-OBJ-05": 1193,
+      "SRV-OBJ-06": 449,
       "SRV-OBJ-07": 162,
       "SRV-OBJ-08": 5,
       "SRV-OBJ-09": 101,
-      "SRV-OBJ-10": 135,
+      "SRV-OBJ-10": 136,
       "SRV-OBJ-11": 382,
       "SRV-OBJ-12": 37,
       "SRV-OBJ-13": 47,
@@ -142,8 +142,8 @@
       "SRV-OOP-02": 2,
       "SRV-OOP-03": 4,
       "SRV-OOP-04": 3,
-      "SRV-OOP-05": 362,
-      "SRV-OOP-06": 63,
+      "SRV-OOP-05": 367,
+      "SRV-OOP-06": 64,
       "SRV-OOP-07": 30,
       "SRV-OOP-08": 2,
       "SRV-OOP-09": 101,
@@ -3352,6 +3352,18 @@
         ]
       },
       {
+        "hash": "049cfb45a5f0",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-05-521",
+          "SRV-OBJ-05-1176"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+          "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts"
+        ]
+      },
+      {
         "hash": "04d98661015d",
         "kind": "OBJ",
         "ids": [
@@ -3568,6 +3580,18 @@
         ]
       },
       {
+        "hash": "13c9f63ae5dd",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-985",
+          "SRV-FP-00-391"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
+        ]
+      },
+      {
         "hash": "13d916cf0ed9",
         "kind": "OBJ",
         "ids": [
@@ -3709,6 +3733,18 @@
         "files": [
           "White-Caves-Frontend/src/components/admin/adminDashboardStyles/tokens.ts",
           "White-Caves-Frontend/src/components/layout/DepartmentContentPanel/panelStyles/tokens.ts"
+        ]
+      },
+      {
+        "hash": "17dfd8064ef7",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-05-518",
+          "SRV-OBJ-05-1171"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+          "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts"
         ]
       },
       {
@@ -3940,6 +3976,18 @@
         ]
       },
       {
+        "hash": "2547d6b8e11e",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-05-507",
+          "SRV-OBJ-05-1192"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.types.ts"
+        ]
+      },
+      {
         "hash": "257523dcab6e",
         "kind": "OBJ",
         "ids": [
@@ -4033,6 +4081,18 @@
         "files": [
           "White-Caves-Frontend/src/components/portal/landlord/payments/types.ts",
           "White-Caves-Frontend/src/components/portal/landlord/tenants/types.ts"
+        ]
+      },
+      {
+        "hash": "2ce086d1534d",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2617",
+          "SRV-OBJ-00-543"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.types.ts"
         ]
       },
       {
@@ -4180,6 +4240,18 @@
         ]
       },
       {
+        "hash": "35f6acaa5c9b",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2615",
+          "SRV-OBJ-00-541"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
+        ]
+      },
+      {
         "hash": "3661d7c493fe",
         "kind": "OBJ",
         "ids": [
@@ -4189,6 +4261,30 @@
         "files": [
           "White-Caves-Frontend/src/components/compliance/MortgageRegistrationWidget/MortgageRegistrationWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/NOCDeveloperWidget/NOCDeveloperWidget.style.ts"
+        ]
+      },
+      {
+        "hash": "3966fb5114ee",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2609",
+          "SRV-OBJ-00-535"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+          "White-Caves-Server/shared/contracts/countryCodes.constants.ts"
+        ]
+      },
+      {
+        "hash": "3a8a18260adf",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2616",
+          "SRV-OBJ-00-542"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.types.ts"
         ]
       },
       {
@@ -4276,6 +4372,18 @@
         ]
       },
       {
+        "hash": "3e3b70cd9ecb",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-981",
+          "SRV-FP-00-387"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
+        ]
+      },
+      {
         "hash": "3e7da6bd880a",
         "kind": "OBJ",
         "ids": [
@@ -4345,18 +4453,6 @@
         "files": [
           "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts"
-        ]
-      },
-      {
-        "hash": "43b236907c09",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-05-374",
-          "SRV-OBJ-05-597"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/whatsappFleet.types.ts",
-          "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts"
         ]
       },
       {
@@ -4480,6 +4576,18 @@
         ]
       },
       {
+        "hash": "48bc4199e02f",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2614",
+          "SRV-OBJ-00-540"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
+        ]
+      },
+      {
         "hash": "4a1da1b64c1d",
         "kind": "FP",
         "ids": [
@@ -4501,6 +4609,18 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/leadLifecycle.fp.ts",
           "White-Caves-Server/shared/contracts/leadLifecycle.fp.ts"
+        ]
+      },
+      {
+        "hash": "4c12c8d6761d",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-05-520",
+          "SRV-OBJ-05-1173"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+          "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts"
         ]
       },
       {
@@ -4768,6 +4888,18 @@
         ]
       },
       {
+        "hash": "570477d4d52f",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2610",
+          "SRV-OBJ-00-536"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+          "White-Caves-Server/shared/contracts/countryCodes.constants.ts"
+        ]
+      },
+      {
         "hash": "5707d223cdd0",
         "kind": "OBJ",
         "ids": [
@@ -4900,6 +5032,18 @@
         ]
       },
       {
+        "hash": "5e9dc2a29be5",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-984",
+          "SRV-FP-00-390"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
+        ]
+      },
+      {
         "hash": "5eb35d6a2621",
         "kind": "OBJ",
         "ids": [
@@ -4981,6 +5125,18 @@
         "files": [
           "White-Caves-Server/server/services/compliance/reraRenewalMath.fp.ts",
           "White-Caves-Server/shared/domain/reraDecree43.fp.ts"
+        ]
+      },
+      {
+        "hash": "609417106172",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2612",
+          "SRV-OBJ-00-538"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
         ]
       },
       {
@@ -5212,6 +5368,18 @@
         ]
       },
       {
+        "hash": "6c42bcc89ff9",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2611",
+          "SRV-OBJ-00-537"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+          "White-Caves-Server/shared/contracts/countryCodes.constants.ts"
+        ]
+      },
+      {
         "hash": "6cd40cabeb6c",
         "kind": "OBJ",
         "ids": [
@@ -5296,6 +5464,18 @@
         ]
       },
       {
+        "hash": "70f5e658c22a",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-987",
+          "SRV-FP-00-393"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
+        ]
+      },
+      {
         "hash": "710da637c5de",
         "kind": "OBJ",
         "ids": [
@@ -5365,6 +5545,18 @@
         "files": [
           "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts"
+        ]
+      },
+      {
+        "hash": "759deed6c24d",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-05-149",
+          "SRV-FP-05-896"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
         ]
       },
       {
@@ -5608,6 +5800,18 @@
         ]
       },
       {
+        "hash": "84d5b082f342",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2613",
+          "SRV-OBJ-00-539"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
+        ]
+      },
+      {
         "hash": "8500926dd232",
         "kind": "OBJ",
         "ids": [
@@ -5665,6 +5869,18 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/RelationshipManager/RelationshipErd.data.ts",
           "White-Caves-Server/server/components/crm/RelationshipManager/RelationshipErd.data.ts"
+        ]
+      },
+      {
+        "hash": "88265b03a649",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-989",
+          "SRV-FP-00-395"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
         ]
       },
       {
@@ -5857,18 +6073,6 @@
         "files": [
           "White-Caves-Server/server/services/whatsapp/linda-core/imported/src/outreach/OwnerPhoneNormalizer.ts",
           "White-Caves-Server/server/services/whatsapp/outreach/OwnerPhoneNormalizer.ts"
-        ]
-      },
-      {
-        "hash": "939a29f6366e",
-        "kind": "FP",
-        "ids": [
-          "SRV-FP-05-733",
-          "SRV-FP-05-745"
-        ],
-        "files": [
-          "White-Caves-Server/server/services/whatsapp/pairingCodec.fp.ts",
-          "White-Caves-Server/server/services/whatsapp/pairingPayload.fp.ts"
         ]
       },
       {
@@ -6097,6 +6301,18 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/secondarySales.types.ts",
           "White-Caves-Server/shared/contracts/secondarySales.types.ts"
+        ]
+      },
+      {
+        "hash": "9e277aa1ab93",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-983",
+          "SRV-FP-00-389"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
         ]
       },
       {
@@ -6664,6 +6880,30 @@
         ]
       },
       {
+        "hash": "b9d657bb7602",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2619",
+          "SRV-OBJ-00-545"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.types.ts"
+        ]
+      },
+      {
+        "hash": "baf3895654f4",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-988",
+          "SRV-FP-00-394"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
+        ]
+      },
+      {
         "hash": "bb580689fcfe",
         "kind": "OBJ",
         "ids": [
@@ -6676,6 +6916,18 @@
         ]
       },
       {
+        "hash": "bbbc3a0baeb7",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-991",
+          "SRV-FP-00-397"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
+        ]
+      },
+      {
         "hash": "bc672f36db7b",
         "kind": "OBJ",
         "ids": [
@@ -6685,6 +6937,18 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/ports.constants.ts",
           "White-Caves-Server/shared/contracts/ports.constants.ts"
+        ]
+      },
+      {
+        "hash": "bc82458c015c",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-986",
+          "SRV-FP-00-392"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
         ]
       },
       {
@@ -6928,6 +7192,18 @@
         ]
       },
       {
+        "hash": "c9632ab45771",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-982",
+          "SRV-FP-00-388"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+          "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts"
+        ]
+      },
+      {
         "hash": "c9c557c4bf6d",
         "kind": "OBJ",
         "ids": [
@@ -6988,15 +7264,15 @@
         ]
       },
       {
-        "hash": "cdbc28972c3e",
+        "hash": "cc5db4efea2c",
         "kind": "OBJ",
         "ids": [
-          "FE-OBJ-05-369",
-          "SRV-OBJ-05-592"
+          "FE-OBJ-00-2618",
+          "SRV-OBJ-00-544"
         ],
         "files": [
-          "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/whatsappFleet.types.ts",
-          "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts"
+          "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.types.ts"
         ]
       },
       {
@@ -7648,6 +7924,18 @@
         ]
       },
       {
+        "hash": "ecd716f72fb5",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2620",
+          "SRV-OBJ-00-546"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.types.ts"
+        ]
+      },
+      {
         "hash": "ed70e8b1267b",
         "kind": "OBJ",
         "ids": [
@@ -7801,6 +8089,30 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
           "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts"
+        ]
+      },
+      {
+        "hash": "f2805c48a575",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2608",
+          "SRV-OBJ-00-534"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+          "White-Caves-Server/shared/contracts/countryCodes.constants.ts"
+        ]
+      },
+      {
+        "hash": "f28286c1e4c4",
+        "kind": "FP",
+        "ids": [
+          "FE-FP-00-990",
+          "SRV-FP-00-396"
+        ],
+        "files": [
+          "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+          "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
         ]
       },
       {
@@ -8720,6 +9032,16 @@
       "s": 1
     },
     {
+      "i": "FE-ACT-00-067",
+      "r": "FE",
+      "k": "ACT",
+      "f": 0,
+      "n": "usePostPairingLiveSync",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/usePostPairingLiveSync.ts",
+      "h": "a6bf6d95ab9e",
+      "s": 1
+    },
+    {
       "i": "FE-ACT-02-001",
       "r": "FE",
       "k": "ACT",
@@ -8826,7 +9148,7 @@
       "f": 5,
       "n": "useWhatsAppFleetSync",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/useWhatsAppFleetSync.ts",
-      "h": "69f2021efec4",
+      "h": "e6919e7b28b3",
       "s": 1
     },
     {
@@ -8917,6 +9239,16 @@
       "n": "dispatchLindaTakeover",
       "p": "White-Caves-Frontend/src/utils/titaniumBridge.ts",
       "h": "84bb48ee124e",
+      "s": 1
+    },
+    {
+      "i": "FE-ACT-05-018",
+      "r": "FE",
+      "k": "ACT",
+      "f": 5,
+      "n": "shouldAcceptFleetUpdate",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "d86d601c4cef",
       "s": 1
     },
     {
@@ -10400,6 +10732,26 @@
       "s": 1
     },
     {
+      "i": "FE-ACT-13-006",
+      "r": "FE",
+      "k": "ACT",
+      "f": 13,
+      "n": "getFloorWorkflow",
+      "p": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts",
+      "h": "b95e8ccc37a0",
+      "s": 1
+    },
+    {
+      "i": "FE-ACT-13-007",
+      "r": "FE",
+      "k": "ACT",
+      "f": 13,
+      "n": "dispatchFloorRevenueWorkflow",
+      "p": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts",
+      "h": "5528fe3538c4",
+      "s": 1
+    },
+    {
       "i": "FE-API-00-001",
       "r": "FE",
       "k": "API",
@@ -10696,7 +11048,7 @@
       "f": 0,
       "n": "AppView",
       "p": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "h": "af68684d2e6a",
+      "h": "de10d4f1b3e8",
       "s": 1
     },
     {
@@ -15076,7 +15428,7 @@
       "f": 0,
       "n": "UnifiedWorkspaceLayout",
       "p": "White-Caves-Frontend/src/layouts/UnifiedWorkspaceLayout.tsx",
-      "h": "43c14caac74c",
+      "h": "05bfba98bbab",
       "s": 1
     },
     {
@@ -15287,7 +15639,7 @@
       "n": "PrimaryMasterAccountCard",
       "p": "White-Caves-Frontend/src/pages/serverStatus/PrimaryMasterAccountCard.tsx",
       "h": "db86c390f7b8",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-00-463",
@@ -15596,7 +15948,7 @@
       "f": 2,
       "n": "TuiCampaignsView",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiCampaignsView.tsx",
-      "h": "d54a36c27eed",
+      "h": "fd4eebce981d",
       "s": 1
     },
     {
@@ -15826,7 +16178,7 @@
       "f": 5,
       "n": "PairingCodePanel",
       "p": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "h": "1f95eeb87e1a",
+      "h": "4cc98a111af7",
       "s": 1
     },
     {
@@ -15836,7 +16188,7 @@
       "f": 5,
       "n": "SimPairingModal",
       "p": "White-Caves-Frontend/src/components/WhatsApp/SimPairingModal.tsx",
-      "h": "32b8815087e9",
+      "h": "0a3bb4d1f474",
       "s": 1
     },
     {
@@ -16306,7 +16658,7 @@
       "f": 5,
       "n": "PairingCodeView",
       "p": "White-Caves-Frontend/src/features/whatsapp/PairingCodeView.tsx",
-      "h": "f5825d142121",
+      "h": "763c7460520b",
       "s": 1
     },
     {
@@ -16497,7 +16849,7 @@
       "n": "TuiWhatsAppAccountItem",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppAccountItem.tsx",
       "h": "d86df50f5903",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-05-078",
@@ -16507,7 +16859,7 @@
       "n": "TuiWhatsAppFleetCard",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppFleetCard.tsx",
       "h": "03847850d2f7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-05-079",
@@ -16516,7 +16868,7 @@
       "f": 5,
       "n": "TuiWhatsAppPairingModal",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppPairingModal.tsx",
-      "h": "2976a4609416",
+      "h": "db72053ae7c5",
       "s": 1
     },
     {
@@ -16527,7 +16879,7 @@
       "n": "TuiWhatsAppSimModal",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppSimModal.tsx",
       "h": "05281d776ec1",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-05-081",
@@ -16546,7 +16898,7 @@
       "f": 5,
       "n": "FleetCommandHeader",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/FleetCommandHeader.tsx",
-      "h": "ead4025b8ccb",
+      "h": "a70486f72f6c",
       "s": 1
     },
     {
@@ -16597,7 +16949,7 @@
       "n": "PrimaryMasterHeroCard",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/PrimaryMasterHeroCard.tsx",
       "h": "2ae9e8aedb0e",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-05-088",
@@ -16606,7 +16958,137 @@
       "f": 5,
       "n": "WhatsAppFleetView",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/WhatsAppFleetView.tsx",
-      "h": "339fcb56d3ac",
+      "h": "a8107a66043b",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-089",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "WhatsAppFleetPage",
+      "p": "White-Caves-Frontend/src/features/whatsapp/WhatsAppFleetPage.tsx",
+      "h": "e3459a0940d5",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-090",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "FleetCommandHeader",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetCommandHeader.tsx",
+      "h": "d08b48bd8064",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-091",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "FleetControlToolbar",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetControlToolbar.tsx",
+      "h": "151fbd10c1d9",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-092",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "FleetHealthSummaryBadge",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetHealthSummaryBadge.tsx",
+      "h": "2c08fd4f6733",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-093",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "FleetSimCrudTab",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimCrudTab.tsx",
+      "h": "de1bae4e9831",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-094",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "FleetSimRow",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimRow.tsx",
+      "h": "006293bed17c",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-095",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "FleetUnifiedTable",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetUnifiedTable.tsx",
+      "h": "9a625fc575ec",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-096",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "PairingMethodsPanel",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/PairingMethodsPanel.tsx",
+      "h": "696871c63c18",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-097",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "PairingDiagnosticsTab",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx",
+      "h": "80642c64db9f",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-098",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "PairingGuideTab",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx",
+      "h": "edb1b08f979b",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-099",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "PairingStageStepper",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/PairingStageStepper.tsx",
+      "h": "feeeda7cdd1e",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-100",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "UnifiedFleetPairingModal",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/UnifiedFleetPairingModal.tsx",
+      "h": "4076655741ed",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-05-101",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "WhatsAppCapabilityTelemetryPanel",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/WhatsAppCapabilityTelemetryPanel.tsx",
+      "h": "2414cd949c1f",
       "s": 1
     },
     {
@@ -24007,7 +24489,7 @@
       "n": "SecondaryFleetMatrix",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/SecondaryFleetMatrix.tsx",
       "h": "6fcba890086a",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-06-741",
@@ -32936,7 +33418,7 @@
       "f": 13,
       "n": "DirectorResponsibilitiesPanel",
       "p": "White-Caves-Frontend/src/portals/md/aicc/DirectorResponsibilitiesPanel.tsx",
-      "h": "9f8a44100f5a",
+      "h": "2bfdc0add49b",
       "s": 1
     },
     {
@@ -42860,6 +43342,146 @@
       "s": 1
     },
     {
+      "i": "FE-FP-00-981",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "canTransitionStage",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "3e3b70cd9ecb",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-982",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "transitionPairingStage",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "c9632ab45771",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-983",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "classifyPairingError",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "9e277aa1ab93",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-984",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "getPairingStageMeta",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "5e9dc2a29be5",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-985",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "isValidE164",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "13c9f63ae5dd",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-986",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "parsePhoneNumber",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "bc82458c015c",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-987",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "toE164",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "70f5e658c22a",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-988",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "toDigitsOnly",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "baf3895654f4",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-989",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "toMaskedPhone",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "88265b03a649",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-990",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "toLocalDisplay",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "f28286c1e4c4",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-991",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "normalizePhoneCollection",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "bbbc3a0baeb7",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-992",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "normalizeLifecycleStatus",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "h": "b1abc38cae9b",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-993",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "reconcilePostPairingState",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "h": "745f7ba09f52",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-994",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "extractQrFromPairResponse",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/pairingModalHelpers.fp.ts",
+      "h": "728cf68b2ba5",
+      "s": 1
+    },
+    {
       "i": "FE-FP-01-001",
       "r": "FE",
       "k": "FP",
@@ -44016,7 +44638,7 @@
       "f": 5,
       "n": "useFleetRecoveryDiagnostics",
       "p": "White-Caves-Frontend/src/features/whatsapp/hooks/useFleetRecoveryDiagnostics.ts",
-      "h": "505207486e0e",
+      "h": "8efa9563e6c8",
       "s": 1
     },
     {
@@ -44226,7 +44848,7 @@
       "f": 5,
       "n": "useWhatsAppPairing",
       "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
-      "h": "85841fd667fd",
+      "h": "059bc236774f",
       "s": 1
     },
     {
@@ -44896,7 +45518,7 @@
       "f": 5,
       "n": "useWhatsAppPairingSocket",
       "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingSocket.ts",
-      "h": "54c8ed9c2f8e",
+      "h": "607f8fb46661",
       "s": 1
     },
     {
@@ -44906,7 +45528,327 @@
       "f": 5,
       "n": "useWhatsAppPairingPolling",
       "p": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingPolling.ts",
-      "h": "fe9600e870b3",
+      "h": "a6a4ec3d808b",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-149",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "toWhatsAppJid",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
+      "h": "759deed6c24d",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-150",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isMasterSim",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "7530452ff79d",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-151",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "matchesFleetStatus",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "36c03aa3f638",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-152",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "matchesFleetRoleTier",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "9d8df75bd653",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-153",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "matchesFleetSearchQuery",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "aa390414515d",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-154",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "filterFleetSims",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "1ff376432a38",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-155",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "selectSortedFleetRows",
+      "p": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "h": "5fa499704f6d",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-156",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "computeFleetTelemetry",
+      "p": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "h": "748d745c4dde",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-157",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "reconcileSimOnClose",
+      "p": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "h": "459a267e001d",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-158",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "useUnifiedFleetPairing",
+      "p": "White-Caves-Frontend/src/features/whatsapp/hooks/useUnifiedFleetPairing.ts",
+      "h": "4b7852cb853f",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-159",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isValidFleetSim",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "7c911a846444",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-160",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "hydrateFleetMap",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "13ecc5629db7",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-161",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "applyStageEventToMap",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "b6b35a1e550b",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-162",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "upsertFleetSim",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "748b72520d3f",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-163",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "removeFleetSim",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "22a45a664037",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-164",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "computeFleetStatusCounts",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "6eaab541a0e1",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-165",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "selectFilteredSortedSims",
+      "p": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "h": "14468d202c54",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-166",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isValidFleetSim",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "4645b64caa95",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-167",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "hydrateFleetMap",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "3531a0b7686b",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-168",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "patchFleetMap",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "e4d80c9dd2a9",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-169",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "selectSortedFleetRows",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "3eef6b86c63c",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-170",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "selectFleetTelemetry",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "26c17cf886ea",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-171",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "formatCooldownMmSs",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "6196b82b20b4",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-172",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "computeCooldownRemainingSeconds",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "f5e4a44e31ff",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-173",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isSimReady",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "28dd6c57ab42",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-174",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isSimPairing",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "81fe464643b9",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-175",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isSimNeedsPairing",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "033a1868b801",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-176",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "isSimInCooldown",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "bbea7f0b1243",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-177",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "computeFleetSummaryStats",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "e94e6b12c41e",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-178",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "filterFleetSims",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "e10c3a6c7036",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-179",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "resolveSimPairButtonLabel",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "071b17f2c533",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-180",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "resolveSimRecoverButtonLabel",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "71302d2a7b7a",
       "s": 1
     },
     {
@@ -55237,6 +56179,26 @@
       "n": "isWebAuthnSupported",
       "p": "White-Caves-Frontend/src/utils/webauthnSupport.ts",
       "h": "048fd35709d9",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-11-247",
+      "r": "FE",
+      "k": "FP",
+      "f": 11,
+      "n": "isAuthenticatedOrReady",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "h": "c71db3f62ba1",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-11-248",
+      "r": "FE",
+      "k": "FP",
+      "f": 11,
+      "n": "applyRateLimit429Guard",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.fp.ts",
+      "h": "51138862f2cf",
       "s": 1
     },
     {
@@ -75790,6 +76752,26 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-00-2608",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DEFAULT_COUNTRY_ISO2",
+      "p": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "h": "f2805c48a575",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2609",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DEFAULT_DIAL_CODE",
+      "p": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "h": "3966fb5114ee",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-00-261",
       "r": "FE",
       "k": "OBJ",
@@ -75800,6 +76782,106 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-00-2610",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "COUNTRY_CODES",
+      "p": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "h": "570477d4d52f",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2611",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "E164_REGEX",
+      "p": "White-Caves-Frontend/shared/contracts/countryCodes.constants.ts",
+      "h": "6c42bcc89ff9",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2612",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PairingStage",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "609417106172",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2613",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PairingErrorCode",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "84d5b082f342",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2614",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PairingStageMeta",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "48bc4199e02f",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2615",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ClassifiedPairingError",
+      "p": "White-Caves-Frontend/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "35f6acaa5c9b",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2616",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "E164Phone",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+      "h": "3a8a18260adf",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2617",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "CountryCodeSpec",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+      "h": "2ce086d1534d",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2618",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PhoneNumber",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+      "h": "cc5db4efea2c",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2619",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PhoneNumberCollection",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+      "h": "b9d657bb7602",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-00-262",
       "r": "FE",
       "k": "OBJ",
@@ -75807,6 +76889,46 @@
       "n": "DubaiOutlineSVG",
       "p": "White-Caves-Frontend/src/components/InteractiveMap.styles.ts",
       "h": "c54a5f48e227",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2620",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PhoneParseResult",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+      "h": "ecd716f72fb5",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2621",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PostPairingLifecycleStatus",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.types.ts",
+      "h": "7eabd81bf12e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2622",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PostPairingFleetEvent",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.types.ts",
+      "h": "541730fdbf6c",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2623",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PostPairingLifecycleState",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/postPairingLifecycle.types.ts",
+      "h": "77694b48dea3",
       "s": 1
     },
     {
@@ -86876,7 +87998,7 @@
       "f": 5,
       "n": "PairingCodePanelProps",
       "p": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "h": "3c8db1bf6b8b",
+      "h": "b4146efaa971",
       "s": 1
     },
     {
@@ -86936,7 +88058,7 @@
       "f": 5,
       "n": "TOPIC_GLOSSARY",
       "p": "White-Caves-Frontend/src/components/ZoeFeatures/WhiteCavesBook/bookGlossary.data.ts",
-      "h": "73813e73b439",
+      "h": "80f86feb92a5",
       "s": 1
     },
     {
@@ -89636,7 +90758,7 @@
       "f": 5,
       "n": "FleetSimSnapshotDTO",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/whatsappFleet.types.ts",
-      "h": "7aa107806763",
+      "h": "45da573583d0",
       "s": 1
     },
     {
@@ -89656,7 +90778,7 @@
       "f": 5,
       "n": "FleetSnapshotDTO",
       "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/whatsappFleet.types.ts",
-      "h": "43b236907c09",
+      "h": "f3f2261133d8",
       "s": 1
     },
     {
@@ -90977,6 +92099,306 @@
       "n": "FleetRecoverySocketPayload",
       "p": "White-Caves-Frontend/src/features/whatsapp/fleet.types.ts",
       "h": "47599a8066da",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-507",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "WhatsAppJid",
+      "p": "White-Caves-Frontend/shared/contracts/phoneNumber.types.ts",
+      "h": "2547d6b8e11e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-508",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetStatusFilter",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "d7b951a829e9",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-509",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetRoleTierFilter",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "10ddba205bf9",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-510",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimFilterCriteria",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "4a961842c670",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-511",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimFilterable",
+      "p": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
+      "h": "54ba79cccb98",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-512",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetCommandHeaderProps",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetCommandHeader.tsx",
+      "h": "a56f8071db9b",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-513",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetControlToolbarProps",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetControlToolbar.tsx",
+      "h": "3ae654b2ba73",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-514",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimRowProps",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimRow.tsx",
+      "h": "ed651b4729de",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-515",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetUnifiedTableProps",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/FleetUnifiedTable.tsx",
+      "h": "ec5788be656e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-516",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingLogEntry",
+      "p": "White-Caves-Frontend/src/features/whatsapp/components/PairingModalTabs.tsx",
+      "h": "a4ec7fd1a54c",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-517",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimRow",
+      "p": "White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts",
+      "h": "49ab31eea03a",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-518",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimRole",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "17dfd8064ef7",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-519",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimStatus",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "cc5079f8ab3e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-520",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimEntity",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "4c12c8d6761d",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-521",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetTelemetrySummary",
+      "p": "White-Caves-Frontend/src/features/whatsapp/store/fleetStore.fp.ts",
+      "h": "049cfb45a5f0",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-522",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimStatus",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "5c56e97f0736",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-523",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimRole",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "31cac38cd248",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-524",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetFilterTab",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "994abab8d636",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-525",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSim",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "add5881aa7d3",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-526",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingStageEvent",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "2cfb49eed7a5",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-527",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "CreateFleetSimInput",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "c5b710751468",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-528",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimMap",
+      "p": "White-Caves-Frontend/src/features/whatsapp/types/fleet.types.ts",
+      "h": "be6577024708",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-529",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "WhatsAppCapabilityTelemetryProps",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/postPairing/capabilityTelemetry.types.ts",
+      "h": "ee3e306abde0",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-530",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetFilterPill",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "5f124ef1f6f1",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-531",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSummaryStats",
+      "p": "White-Caves-Frontend/src/pages/serverStatus/whatsappFleet/fleetLifecycle.fp.ts",
+      "h": "e92353f1b2d3",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-532",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AEGIS_SHELL",
+      "p": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "h": "a8181794c73e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-533",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AEGIS_CARD",
+      "p": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "h": "1a25f59c310e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-534",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AEGIS_TABLE",
+      "p": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "h": "e65022502c7e",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-535",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AEGIS_BADGE",
+      "p": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "h": "261d207c5421",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-536",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AEGIS_MODAL",
+      "p": "White-Caves-Frontend/src/styles/aegisTokens.styles.ts",
+      "h": "51dfeb0708be",
       "s": 1
     },
     {
@@ -126076,7 +127498,7 @@
       "f": 10,
       "n": "BOOK_CHAPTERS",
       "p": "White-Caves-Frontend/src/components/ZoeFeatures/WhiteCavesBook/bookKnowledgeRegistry.ts",
-      "h": "eac0bc12e241",
+      "h": "e46a8d53d642",
       "s": 1
     },
     {
@@ -147926,7 +149348,7 @@
       "f": 13,
       "n": "DIRECTOR_JOB_RESPONSIBILITIES",
       "p": "White-Caves-Frontend/src/portals/md/aicc/sanctum-data/jobResponsibilities.data.ts",
-      "h": "d38b8ec35edc",
+      "h": "9b0c0388f1bb",
       "s": 1
     },
     {
@@ -148247,6 +149669,36 @@
       "n": "ARSLAN_MALIK_SAMPLE_PASSPORT",
       "p": "White-Caves-Frontend/src/services/henryPassport/henryPassport.samples.ts",
       "h": "8b814d951061",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-13-126",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 13,
+      "n": "ZoeFloorWorkflowDef",
+      "p": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.constants.ts",
+      "h": "8ba95d96f8e3",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-13-127",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 13,
+      "n": "ZOE_FLOOR_WORKFLOWS",
+      "p": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.constants.ts",
+      "h": "b8441db09b82",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-13-128",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 13,
+      "n": "WorkflowActionResult",
+      "p": "White-Caves-Frontend/src/portals/md/aicc/workflows/zoeFloorWorkflows.fp.ts",
+      "h": "a1c8babeb1c7",
       "s": 1
     },
     {
@@ -150496,7 +151948,7 @@
       "f": 5,
       "n": "runSingleAttemptPair",
       "p": "White-Caves-Server/server/services/whatsapp/pairingAttemptRunner.ts",
-      "h": "69401365b1a0",
+      "h": "c39f90199ba5",
       "s": 1
     },
     {
@@ -150507,6 +151959,66 @@
       "n": "isMinifiedPairingRejectionError",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
       "h": "5e3eb0cc57ce",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-105",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "dispatchCampaignJobViaFleet",
+      "p": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
+      "h": "b76da3c74889",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-106",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "isWithinDubaiDispatchCurfew",
+      "p": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "h": "2290fad53a87",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-107",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "selectHealthyDispatchSim",
+      "p": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "h": "9d631fe63b3e",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-108",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "sanitizeAeg043pText",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "6ed776872b6d",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-109",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "buildLindaQualificationPoll",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "13485d0f910f",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-05-110",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 5,
+      "n": "buildLindaBrochureMedia",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "9dc890368c50",
       "s": 1
     },
     {
@@ -150767,6 +152279,16 @@
       "n": "createInitialLifecycleState",
       "p": "White-Caves-Server/shared/contracts/leadLifecycle.fp.ts",
       "h": "68058551ccd4",
+      "s": 1
+    },
+    {
+      "i": "SRV-ACT-06-027",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 6,
+      "n": "buildLindaViewingPin",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "9385d115d661",
       "s": 1
     },
     {
@@ -154746,7 +156268,7 @@
       "f": 5,
       "n": "createWhatsappFleetPairRouter",
       "p": "White-Caves-Server/server/routes/whatsappFleetPair.routes.ts",
-      "h": "95a3cb440dd2",
+      "h": "1ab5636b2837",
       "s": 1
     },
     {
@@ -154887,6 +156409,16 @@
       "n": "getPowerAgent",
       "p": "White-Caves-Server/server/services/whatsapp/linda-core/imported/src/integrations/google/api/main.ts",
       "h": "ee62709d713c",
+      "s": 1
+    },
+    {
+      "i": "SRV-API-05-202",
+      "r": "SRV",
+      "k": "API",
+      "f": 5,
+      "n": "createWhatsAppFleetPairingRouter",
+      "p": "White-Caves-Server/server/routes/whatsapp/whatsappFleetPairing.routes.ts",
+      "h": "a2864c47e324",
       "s": 1
     },
     {
@@ -162090,6 +163622,116 @@
       "s": 1
     },
     {
+      "i": "SRV-FP-00-387",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "canTransitionStage",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "3e3b70cd9ecb",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-388",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "transitionPairingStage",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "c9632ab45771",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-389",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "classifyPairingError",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "9e277aa1ab93",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-390",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "getPairingStageMeta",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "5e9dc2a29be5",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-391",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "isValidE164",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "13c9f63ae5dd",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-392",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "parsePhoneNumber",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "bc82458c015c",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-393",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "toE164",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "70f5e658c22a",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-394",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "toDigitsOnly",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "baf3895654f4",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-395",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "toMaskedPhone",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "88265b03a649",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-396",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "toLocalDisplay",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "f28286c1e4c4",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-397",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "normalizePhoneCollection",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "bbbc3a0baeb7",
+      "s": 1
+    },
+    {
       "i": "SRV-FP-01-001",
       "r": "SRV",
       "k": "FP",
@@ -165216,7 +166858,7 @@
       "f": 5,
       "n": "normalizePairingPhone",
       "p": "White-Caves-Server/server/services/whatsapp/engine/pairingCodeProvider.ts",
-      "h": "28b333c29c53",
+      "h": "89a24267a289",
       "s": 1
     },
     {
@@ -165846,7 +167488,7 @@
       "f": 5,
       "n": "buildFleetSnapshot",
       "p": "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts",
-      "h": "0607076203ca",
+      "h": "99321467cc25",
       "s": 1
     },
     {
@@ -166106,7 +167748,7 @@
       "f": 5,
       "n": "deduplicateFleetSims",
       "p": "White-Caves-Server/server/services/whatsapp/fleet/fleetDeduplicator.fp.ts",
-      "h": "8bda2e5ea7df",
+      "h": "aae152d71530",
       "s": 1
     },
     {
@@ -166526,7 +168168,7 @@
       "f": 5,
       "n": "buildFleetViewModel",
       "p": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "h": "f6fa4b20a998",
+      "h": "ad7f8ab48ea4",
       "s": 1
     },
     {
@@ -169996,7 +171638,7 @@
       "f": 5,
       "n": "normalizeE164Digits",
       "p": "White-Caves-Server/server/services/whatsapp/pairingPayload.fp.ts",
-      "h": "939a29f6366e",
+      "h": "0dc876738d4a",
       "s": 1
     },
     {
@@ -171306,7 +172948,7 @@
       "f": 5,
       "n": "promoteSimReadyState",
       "p": "White-Caves-Server/server/services/whatsapp/promoteSimReadyState.ts",
-      "h": "d73f552ad472",
+      "h": "d266f52cce07",
       "s": 1
     },
     {
@@ -171387,6 +173029,126 @@
       "n": "withPairingTimeout",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshakeCodec.fp.ts",
       "h": "19b87e109e2d",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-885",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "extractNormalizedMsisdn",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "7ef47c6dc8f7",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-886",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "formatMaskedPhone",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "bc22dcf2de62",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-887",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "allocateNextDynamicSimId",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "9e4c81f75b08",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-888",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "isGhostSimEntry",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "d5d5914dcd29",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-889",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "normalizeE164Suffix",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "dd59f67778bb",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-890",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "maskPhoneFromSuffix",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "9ada8bc814f7",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-891",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "computeFleetTelemetry",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "2fbe91c12593",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-892",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "reconcileFleetRegistry",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "09489994ad83",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-893",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "assertCapabilityAllowed",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "aa68ddec1630",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-894",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "maskPhoneAeg043p",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "4426318af123",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-895",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "isDutyHoursGst",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "6ccbc2c72893",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-896",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "toWhatsAppJid",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.fp.ts",
+      "h": "759deed6c24d",
       "s": 1
     },
     {
@@ -174950,6 +176712,16 @@
       "s": 1
     },
     {
+      "i": "SRV-FP-07-137",
+      "r": "SRV",
+      "k": "FP",
+      "f": 7,
+      "n": "resolveCampaignManagerForCommunity",
+      "p": "White-Caves-Server/server/services/whatsapp/lindaCampaignExecutor.ts",
+      "h": "12dad6c80910",
+      "s": 1
+    },
+    {
       "i": "SRV-FP-08-001",
       "r": "SRV",
       "k": "FP",
@@ -176497,6 +178269,16 @@
       "n": "buildZohoBooksExport",
       "p": "White-Caves-Server/shared/domain/ftaVat.fp.ts",
       "h": "8696e749464d",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-10-075",
+      "r": "SRV",
+      "k": "FP",
+      "f": 10,
+      "n": "getCapabilityLedgerSummary",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "9b971771032d",
       "s": 1
     },
     {
@@ -179290,6 +181072,16 @@
       "s": 1
     },
     {
+      "i": "SRV-FP-11-280",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "bindAuthenticatedSessionToSim",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "0f0b4786a1b5",
+      "s": 1
+    },
+    {
       "i": "SRV-FP-12-001",
       "r": "SRV",
       "k": "FP",
@@ -181946,7 +183738,7 @@
       "f": 0,
       "n": "apiLimiter",
       "p": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "h": "801c9529c305",
+      "h": "299c45aa019b",
       "s": 1
     },
     {
@@ -185167,6 +186959,136 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/shared/routeParams.fp.ts",
       "h": "fb64a78b8562",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-534",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DEFAULT_COUNTRY_ISO2",
+      "p": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "h": "f2805c48a575",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-535",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DEFAULT_DIAL_CODE",
+      "p": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "h": "3966fb5114ee",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-536",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "COUNTRY_CODES",
+      "p": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "h": "570477d4d52f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-537",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "E164_REGEX",
+      "p": "White-Caves-Server/shared/contracts/countryCodes.constants.ts",
+      "h": "6c42bcc89ff9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-538",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PairingStage",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "609417106172",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-539",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PairingErrorCode",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "84d5b082f342",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-540",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PairingStageMeta",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "48bc4199e02f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-541",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ClassifiedPairingError",
+      "p": "White-Caves-Server/shared/contracts/pairingStageMachine.fp.ts",
+      "h": "35f6acaa5c9b",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-542",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "E164Phone",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.types.ts",
+      "h": "3a8a18260adf",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-543",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "CountryCodeSpec",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.types.ts",
+      "h": "2ce086d1534d",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-544",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PhoneNumber",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.types.ts",
+      "h": "cc5db4efea2c",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-545",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PhoneNumberCollection",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.types.ts",
+      "h": "b9d657bb7602",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-546",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "PhoneParseResult",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.types.ts",
+      "h": "ecd716f72fb5",
       "s": 1
     },
     {
@@ -188516,7 +190438,7 @@
       "f": 5,
       "n": "PairingAttemptClientLike",
       "p": "White-Caves-Server/server/services/whatsapp/pairingAttemptRunner.ts",
-      "h": "b2dcd75f03f6",
+      "h": "2aa7945f4af2",
       "s": 1
     },
     {
@@ -188526,7 +190448,7 @@
       "f": 5,
       "n": "PAIRING_BROWSER_LAUNCH_TIMEOUT_MS",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
-      "h": "1e15ee2efab9",
+      "h": "68533cca97a0",
       "s": 1
     },
     {
@@ -188536,7 +190458,7 @@
       "f": 5,
       "n": "PAIRING_WA_WEB_LOAD_TIMEOUT_MS",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
-      "h": "8ae239e9b61d",
+      "h": "da27e62a1e37",
       "s": 1
     },
     {
@@ -188546,7 +190468,7 @@
       "f": 5,
       "n": "PAIRING_CODE_GEN_TIMEOUT_MS",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.constants.ts",
-      "h": "e7c35feab30e",
+      "h": "6fd143e2de9a",
       "s": 1
     },
     {
@@ -188800,6 +190722,26 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-05-1158",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PairingStage",
+      "p": "White-Caves-Server/server/routes/whatsapp/whatsappFleetPairing.routes.ts",
+      "h": "9084622a738a",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1159",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "WhatsAppSessionOrchestrator",
+      "p": "White-Caves-Server/server/routes/whatsapp/whatsappFleetPairing.routes.ts",
+      "h": "dc1806108623",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-05-116",
       "r": "SRV",
       "k": "OBJ",
@@ -188807,6 +190749,106 @@
       "n": "NinaMessagePayload",
       "p": "White-Caves-Server/server/services/NinaService.ts",
       "h": "8c0e488b82a6",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1160",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSnapshotPayload",
+      "p": "White-Caves-Server/server/services/whatsapp/WhatsAppFleetOrchestrator.ts",
+      "h": "59f52ec98701",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1161",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSocketBroadcaster",
+      "p": "White-Caves-Server/server/services/whatsapp/WhatsAppFleetOrchestrator.ts",
+      "h": "1c3bb4dbbad9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1162",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AtomicPairingLockResult",
+      "p": "White-Caves-Server/server/services/whatsapp/WhatsAppFleetOrchestrator.ts",
+      "h": "5a5c6ad3af18",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1163",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "CampaignManagerId",
+      "p": "White-Caves-Server/server/services/whatsapp/campaignFleetDispatcher.service.ts",
+      "h": "2fb1b1c51dc1",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1164",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "OutboundCampaignJob",
+      "p": "White-Caves-Server/server/services/whatsapp/campaignFleetDispatcher.service.ts",
+      "h": "74e5ed579069",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1165",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "CampaignDispatchOutcome",
+      "p": "White-Caves-Server/server/services/whatsapp/campaignFleetDispatcher.service.ts",
+      "h": "a68b00ba945f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1166",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimStatus",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "ef55e5c39f59",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1167",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetRegistryEntry",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "e3e467c8b21a",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1168",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "WhatsAppClientInfoLike",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.fp.ts",
+      "h": "f6b16d616f53",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1169",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetRole",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.service.ts",
+      "h": "258eb82e4411",
       "s": 1
     },
     {
@@ -188820,6 +190862,106 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-05-1170",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "UpsertSimDto",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.service.ts",
+      "h": "0590b4bc16ed",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1171",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimRole",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "17dfd8064ef7",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1172",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimStatus",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "7566cfcec8b9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1173",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetSimEntity",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "4c12c8d6761d",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1174",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "LiveSessionInput",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "2386eb425f77",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1175",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "PersistedSimInput",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "537ca54d5389",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1176",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "FleetTelemetrySummary",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "049cfb45a5f0",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1177",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "ReconcileFleetResult",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetState.fp.ts",
+      "h": "529a11b68089",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1178",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "SafeWhatsAppClient",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts",
+      "h": "b77c88a7f66e",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1179",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "whatsAppSafeGateway",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts",
+      "h": "cad42450f0d9",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-05-118",
       "r": "SRV",
       "k": "OBJ",
@@ -188830,6 +190972,106 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-05-1180",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "BlockedCapability",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "635c43e8c27a",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1181",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AllowedCapability",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "8bc7f66694db",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1182",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "SafeCapabilityEntry",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "b6a3996c2761",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1183",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "SAFE_WHATSAPP_CAPABILITIES",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "25cb79d6b539",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1184",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "DispatchRole",
+      "p": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "h": "653cb6eba962",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1185",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "DispatchCandidateSim",
+      "p": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "h": "b35dfac7d027",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1186",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "DispatchSelectionResult",
+      "p": "White-Caves-Server/server/services/whatsapp/selectHealthyDispatchSim.fp.ts",
+      "h": "2151eda69386",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1187",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "LindaQualificationPollInput",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "8ff3346f8a98",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1188",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "LindaPollPayload",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "7e3ee250eedc",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1189",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "LindaLocationPayload",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "02e4ccf04f0e",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-05-119",
       "r": "SRV",
       "k": "OBJ",
@@ -188837,6 +191079,36 @@
       "n": "SupervisorChain",
       "p": "White-Caves-Server/server/services/ai/BaseAIAgent.ts",
       "h": "d1af7ff6cdf2",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1190",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "LindaBrochureMediaInput",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "1d77f05a489c",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1191",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "LindaMessageMediaPayload",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "4cbd00ab6770",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1192",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "WhatsAppJid",
+      "p": "White-Caves-Server/shared/contracts/phoneNumber.types.ts",
+      "h": "2547d6b8e11e",
       "s": 1
     },
     {
@@ -193566,7 +195838,7 @@
       "f": 5,
       "n": "FleetSimStage",
       "p": "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts",
-      "h": "cdbc28972c3e",
+      "h": "151d8ecbd000",
       "s": 1
     },
     {
@@ -193596,7 +195868,7 @@
       "f": 5,
       "n": "FleetSimSnapshotDTO",
       "p": "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts",
-      "h": "af47cfe17abc",
+      "h": "be3f4b49bfce",
       "s": 1
     },
     {
@@ -193626,7 +195898,7 @@
       "f": 5,
       "n": "RawFleetSimSource",
       "p": "White-Caves-Server/server/services/whatsapp/fleetSnapshotBuilder.fp.ts",
-      "h": "490f4eb24f52",
+      "h": "6357a4d08848",
       "s": 1
     },
     {
@@ -193836,7 +196108,7 @@
       "f": 5,
       "n": "DeduplicatableFleetSim",
       "p": "White-Caves-Server/server/services/whatsapp/fleet/fleetDeduplicator.fp.ts",
-      "h": "917ed1d9fb21",
+      "h": "861314787034",
       "s": 1
     },
     {
@@ -195006,7 +197278,7 @@
       "f": 5,
       "n": "FleetViewModel",
       "p": "White-Caves-Server/server/services/whatsapp/fleet/fleetViewModel.fp.ts",
-      "h": "9212b1d51054",
+      "h": "d3b5f98d3a49",
       "s": 1
     },
     {
@@ -202090,6 +204362,36 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-06-446",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 6,
+      "n": "LindaViewingPinInput",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaInteractivePayloads.fp.ts",
+      "h": "343e610ec400",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-06-447",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 6,
+      "n": "LindaWorkflowDispatchResult",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts",
+      "h": "9b79a656c1ba",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-06-448",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 6,
+      "n": "lindaLeadWorkflowService",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts",
+      "h": "90dd2337bf5f",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-07-001",
       "r": "SRV",
       "k": "OBJ",
@@ -206077,6 +208379,16 @@
       "n": "ZohoBooksExportRow",
       "p": "White-Caves-Server/shared/domain/ftaVat.fp.ts",
       "h": "0c15f5d9321d",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-10-135",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 10,
+      "n": "CapabilityLedgerSummary",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "93af05034e6c",
       "s": 1
     },
     {
@@ -211886,7 +214198,7 @@
       "f": 5,
       "n": "WhatsAppEngine",
       "p": "White-Caves-Server/server/services/whatsapp/engine/whatsAppEngineCore.ts",
-      "h": "72723baea6db",
+      "h": "7ce7082d6ba2",
       "s": 1
     },
     {
@@ -211926,7 +214238,7 @@
       "f": 5,
       "n": "FleetStateBroadcasterService",
       "p": "White-Caves-Server/server/services/whatsapp/fleetStateBroadcaster.service.ts",
-      "h": "e11b1deed9fe",
+      "h": "2d329574df9c",
       "s": 1
     },
     {
@@ -214676,7 +216988,7 @@
       "f": 5,
       "n": "LindaPoolConnectionManager",
       "p": "White-Caves-Server/server/services/whatsapp/lindaPoolConnectionManager.ts",
-      "h": "34e2ed0b9a5e",
+      "h": "b936f419de6a",
       "s": 1
     },
     {
@@ -214766,7 +217078,7 @@
       "f": 5,
       "n": "PairingHandshakeService",
       "p": "White-Caves-Server/server/services/whatsapp/pairingHandshake.service.ts",
-      "h": "996927823f01",
+      "h": "b9317d73c902",
       "s": 1
     },
     {
@@ -214826,7 +217138,7 @@
       "f": 5,
       "n": "SimReconnectFlowService",
       "p": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlow.service.ts",
-      "h": "d5d79e0de50f",
+      "h": "ab7b8ce59921",
       "s": 1
     },
     {
@@ -214917,6 +217229,56 @@
       "n": "PairingSingleFlightService",
       "p": "White-Caves-Server/server/services/whatsapp/pairingSingleFlight.service.ts",
       "h": "a88cdcc58813",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-05-362",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "WhatsAppFleetOrchestrator",
+      "p": "White-Caves-Server/server/services/whatsapp/WhatsAppFleetOrchestrator.ts",
+      "h": "a8cf4722780f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-05-363",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "CampaignFleetDispatcherService",
+      "p": "White-Caves-Server/server/services/whatsapp/campaignFleetDispatcher.service.ts",
+      "h": "c3e02b20377b",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-05-364",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "FleetRegistryService",
+      "p": "White-Caves-Server/server/services/whatsapp/fleetRegistry.service.ts",
+      "h": "166391f350bd",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-05-365",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "WhatsAppSafeGateway",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/WhatsAppSafeGateway.ts",
+      "h": "2ef2805f1395",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-05-366",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "WhatsAppCapabilityPolicyError",
+      "p": "White-Caves-Server/server/services/whatsapp/gateway/capabilityPolicy.fp.ts",
+      "h": "5900dc94d04f",
       "s": 1
     },
     {
@@ -215537,6 +217899,16 @@
       "n": "LeadScoringIntegration",
       "p": "White-Caves-Server/server/utils/LeadScoringIntegration.ts",
       "h": "71ce7ecc3036",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-06-063",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 6,
+      "n": "LindaLeadWorkflowService",
+      "p": "White-Caves-Server/server/services/whatsapp/workflows/lindaLeadWorkflow.service.ts",
+      "h": "89cd008f4c65",
       "s": 1
     },
     {

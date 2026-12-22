@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-20T21:55:31.546Z",
+  "updatedAt": "2026-12-21T15:19:58.247Z",
   "entries": [
     {
       "id": "scan-rule-PHOENIX-TS-STRICT",
@@ -8,7 +8,7 @@
       "pattern": "PHOENIX-TS-STRICT",
       "resolution": "Active across 4 finding(s); enforce PHOENIX-TS-STRICT in pre-commit & CI.",
       "enforcedRuleId": "PHOENIX-TS-STRICT",
-      "recordedAt": "2026-12-20T21:55:31.544Z"
+      "recordedAt": "2026-12-21T15:19:58.243Z"
     },
     {
       "id": "scan-rule-WC-UI-ALERT",
@@ -16,15 +16,15 @@
       "pattern": "WC-UI-ALERT",
       "resolution": "Active across 1 finding(s); enforce WC-UI-ALERT in pre-commit & CI.",
       "enforcedRuleId": "WC-UI-ALERT",
-      "recordedAt": "2026-12-20T21:55:31.542Z"
+      "recordedAt": "2026-12-21T15:19:58.242Z"
     },
     {
       "id": "scan-rule-AEG-042",
       "category": "scan-finding",
       "pattern": "AEG-042",
-      "resolution": "Active across 105 finding(s); enforce AEG-042 in pre-commit & CI.",
+      "resolution": "Active across 106 finding(s); enforce AEG-042 in pre-commit & CI.",
       "enforcedRuleId": "AEG-042",
-      "recordedAt": "2026-12-20T21:55:31.540Z"
+      "recordedAt": "2026-12-21T15:19:58.240Z"
     },
     {
       "id": "scan-rule-AEGIS-TS-MIGRATION",
@@ -32,7 +32,7 @@
       "pattern": "AEGIS-TS-MIGRATION",
       "resolution": "Active across 27 finding(s); enforce AEGIS-TS-MIGRATION in pre-commit & CI.",
       "enforcedRuleId": "AEGIS-TS-MIGRATION",
-      "recordedAt": "2026-12-20T21:55:31.545Z"
+      "recordedAt": "2026-12-21T15:19:58.246Z"
     },
     {
       "id": "scan-rule-TURING-ROOT-007",
@@ -40,7 +40,7 @@
       "pattern": "TURING-ROOT-007",
       "resolution": "RESOLVED (0 findings in latest scan). Enforced permanently.",
       "enforcedRuleId": "TURING-ROOT-007",
-      "recordedAt": "2026-12-20T21:55:31.546Z"
+      "recordedAt": "2026-12-21T15:19:58.247Z"
     }
   ]
 }
