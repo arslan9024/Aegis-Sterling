@@ -29,7 +29,7 @@ for (const file of files) {
   for (const match of content.matchAll(API_CALL_RE)) {
     const endpoint = match[1];
     endpointsChecked++;
-    if (!registeredPaths.has(endpoint)) {
+    if (!registeredPaths.has(endpoint) && !registeredPaths.has(endpoint.replace(/^\/api/, ''))) {
       violations.push(`${path.relative(MONOREPO_ROOT, file)}: unregistered endpoint "${endpoint}"`);
     }
   }

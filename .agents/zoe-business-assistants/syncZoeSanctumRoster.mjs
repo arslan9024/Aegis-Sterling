@@ -24,7 +24,13 @@ const FEMALE_AMGR_NAMES = [
   'Adila', 'Bayan', 'Bushra', 'Duha', 'Fajr', 'Ghalia', 'Haneen', 'Ilham', 'Jinan', 'Kawthar',
 ];
 
-const roster = JSON.parse(fs.readFileSync(SSOT_PATH, 'utf8'));
+let roster;
+try {
+  roster = JSON.parse(fs.readFileSync(SSOT_PATH, 'utf8'));
+} catch (err) {
+  console.error('[syncZoeSanctumRoster] Failed to parse SSOT JSON:', err);
+  throw err;
+}
 const coo = roster.find(r => r.tier === 'COO');
 let totalCoo = 0;
 let totalDirs = 0;

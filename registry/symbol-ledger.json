@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-22T14:50:55.938Z",
+  "generatedAt": "2026-12-22T16:12:32.677Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16651,
+  "totalSymbols": 16654,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -48380,7 +48380,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/LindaMultiSimPoolService.ts",
-      "line": 216,
+      "line": 217,
       "hash": "bce5e2c18e41",
       "signature": "export lindaMultiSimPool"
     },
@@ -133300,12 +133300,22 @@
       "signature": "fp-function hydrateFleetMap"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#applyLiveStatusEventToMap",
+      "name": "applyLiveStatusEventToMap",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
+      "line": 95,
+      "hash": "6e72f03b8251",
+      "signature": "fp-function applyLiveStatusEventToMap"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts#applyStageEventToMap",
       "name": "applyStageEventToMap",
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
-      "line": 65,
+      "line": 128,
       "hash": "31eb90414234",
       "signature": "fp-function applyStageEventToMap"
     },
@@ -133315,7 +133325,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
-      "line": 88,
+      "line": 154,
       "hash": "fe6c7869f9cc",
       "signature": "fp-function upsertFleetSim"
     },
@@ -133325,7 +133335,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
-      "line": 96,
+      "line": 162,
       "hash": "f2a44755de8c",
       "signature": "fp-function removeFleetSim"
     },
@@ -133335,7 +133345,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
-      "line": 104,
+      "line": 170,
       "hash": "11c039501938",
       "signature": "fp-function computeFleetStatusCounts"
     },
@@ -133345,7 +133355,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/logic/fleetMapStore.fp.ts",
-      "line": 124,
+      "line": 190,
       "hash": "b9a543f29a73",
       "signature": "fp-function selectFilteredSortedSims"
     },
@@ -133526,7 +133536,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/useSimPairing.ts",
-      "line": 13,
+      "line": 14,
       "hash": "914871088e79",
       "signature": "useSimPairing(simId: string,phone: string)"
     },
@@ -133536,7 +133546,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/WhatsAppFleetPage.tsx",
-      "line": 25,
+      "line": 27,
       "hash": "8ca09b1c01e1",
       "signature": "react-component WhatsAppFleetPage"
     },
@@ -142361,6 +142371,26 @@
       "signature": "deduplicateFleetSims(sims: readonly T[])"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/fleetStatusReducer.fp.ts#INITIAL_FLEET_STATUS_STATE",
+      "name": "INITIAL_FLEET_STATUS_STATE",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/fleetStatusReducer.fp.ts",
+      "line": 17,
+      "hash": "d725a6e05170",
+      "signature": "fp-function INITIAL_FLEET_STATUS_STATE"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/fleetStatusReducer.fp.ts#fleetStatusReducer",
+      "name": "fleetStatusReducer",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/fleetStatusReducer.fp.ts",
+      "line": 22,
+      "hash": "8d2634c901ec",
+      "signature": "fleetStatusReducer(state: FleetStatusState,action: FleetStatusAction)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/fleetTelemetry.fp.ts#MAX_RECOVERY_TIMELINE_ENTRIES",
       "name": "MAX_RECOVERY_TIMELINE_ENTRIES",
       "kind": "fp-function",
@@ -149379,8 +149409,8 @@
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/services/managers/WhatsAppSessionManager.ts",
       "line": 15,
-      "hash": "1553d210e5ca",
-      "signature": "class WhatsAppSessionManager{instance,sessions,takeoverTimers,takeoverDurationMs,getInstance,registerSession,getSession,listSessions,activateHumanTakeover,releaseHumanTakeover,updateActivity,removeSession}"
+      "hash": "e3b538af2974",
+      "signature": "class WhatsAppSessionManager{instance,sessions,takeoverTimers,takeoverDurationMs,storageKey,hydrateFromStorage,persistToStorage,getInstance,registerSession,getSession,listSessions,activateHumanTakeover,releaseHumanTakeover,updateActivity,removeSession}"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/services/marketing/leadScoringAlgorithm.ts#evaluateLeadScore",

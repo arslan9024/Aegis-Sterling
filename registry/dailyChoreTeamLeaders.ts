@@ -109,15 +109,28 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   {
     id: 'chore-lead-orion',
     name: '@Orion',
-    fullName: 'Orion (CI/CD & Git Ops)',
+    fullName: 'Orion (DevOps Team Leader)',
     anchor: 'AEGIS_DAILY_OPS',
-    scope: 'Daily Git, CI/CD, branch hygiene, and release-gate chores.',
+    scope: 'Daily DevOps, server/tunnel orchestration, CI/CD pipelines, and release-gate chores (collaborating with @Gwynne on Git Ops).',
     canDelegateToDirectors: true,
     dailyChores: [
-      'Audit branch status, conventional commits, and CI/CD pipelines.',
+      'Manage dev servers, Cloudflare tunnels, and CI/CD pipelines.',
       'Run daily aegis:gates and report any regressions.',
     ],
-    teamMembers: [],
+    teamMembers: ['@Gwynne'],
+  },
+  {
+    id: 'chore-lead-gwynne',
+    name: '@Gwynne',
+    fullName: 'Gwynne (Git Ops Team Leader)',
+    anchor: 'AEGIS_DAILY_OPS',
+    scope: 'Daily Git Ops, conventional commits, branch hygiene, PRs, and main-branch synchronization (collaborating with @Orion on DevOps).',
+    canDelegateToDirectors: true,
+    dailyChores: [
+      'Audit branch status, conventional commits, and clean main-branch merges.',
+      'Coordinate with @Orion on release tags and deployment readiness.',
+    ],
+    teamMembers: ['@Orion'],
   },
   {
     id: 'chore-lead-kent',
