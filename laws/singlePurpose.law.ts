@@ -4,6 +4,7 @@
 export const SINGLE_PURPOSE_MAX_LINES = 350;
 export const MATRIX_LEAF_TARGET_LINES = 150;
 export const ATOMIC_MAX_RESPONSIBILITIES = 1;
+export const PARADIGM_SEPARATION_LAYERS = ['fp', 'oop', 'io'] as const;
 export const ATOMIC_TIER_REQUIRED_FILES = ['index.ts', 'config.ts', 'data.ts'] as const;
 export const TWELVE_WAY_LAYERS = [
   'view',
