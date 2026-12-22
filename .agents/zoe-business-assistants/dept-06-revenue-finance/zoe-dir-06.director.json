@@ -29,5 +29,19 @@
     "object": "Inventory, Portfolio & Asset Management (Floor 6)",
     "actor": "ZOE-DIR-06 (Director AI Sentinel)",
     "action": "DIRECT_OPTIMIZE_PORTFOLIO_YIELD"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-06",
+  "domainMandate": "Enforce UAE RERA/DLD legal compliance, AML/KYC screening, and contract governance.",
+  "coreDeliverables": [
+    "Audit 100% of SPAs, MOUs, and Ejari contracts before execution",
+    "Run AML/KYC & PEP screening on all HNW transactions",
+    "Maintain zero-breach DLD Trakheesi permit validity"
+  ],
+  "dmsOwnership": "DEPT-06 Legal, RERA & Compliance Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Contract Audit, AML/KYC Verification, and Trakheesi Permit collections",
+  "slaTargets": [
+    "10 min compliance gate review",
+    "100% AML/KYC coverage"
+  ]
 }

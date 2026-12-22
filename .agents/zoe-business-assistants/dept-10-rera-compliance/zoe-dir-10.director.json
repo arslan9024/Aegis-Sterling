@@ -29,5 +29,19 @@
     "object": "Accounting, Finance & Tax (Floor 10)",
     "actor": "ZOE-DIR-10 (Director AI Theodora)",
     "action": "DIRECT_GOVERN_REVENUE_AND_TAX"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-10",
+  "domainMandate": "Own platform reliability, AI agent orchestration, cybersecurity, and cloud-agnostic infra.",
+  "coreDeliverables": [
+    "Maintain 99.9% uptime across Server (:5000), CRM (:5173), Web (:3001)",
+    "Enforce AEG-051 3-Tier Need-to-Know & fail-closed DTOs",
+    "Monitor API latency, database health, and zero-secret leakage"
+  ],
+  "dmsOwnership": "DEPT-10 Technology, AI & Security Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Infra Health, Security Audit, and AI Telemetry collections",
+  "slaTargets": [
+    "5 min P1 incident response",
+    "99.9% platform uptime"
+  ]
 }

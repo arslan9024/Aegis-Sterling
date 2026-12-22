@@ -29,5 +29,19 @@
     "object": "Legal, Compliance & Audit (Floor 11)",
     "actor": "ZOE-DIR-11 (Director AI Sofia)",
     "action": "DIRECT_ENFORCE_STATUTORY_COMPLIANCE"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-11",
+  "domainMandate": "Govern enterprise document vault (AI Henry), data integrity, and Dubai market intelligence.",
+  "coreDeliverables": [
+    "Supervise AI Henry (SUP-11-1-01-1, Record Keeper) & Vault",
+    "Index title deeds, passport/EID KYC, and DLD transaction datasets",
+    "Publish weekly Dubai real estate price-per-sqft & yield briefs"
+  ],
+  "dmsOwnership": "DEPT-11 Document Vault & Market Intelligence Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Vault Archival, KYC Indexing, and Market Intelligence collections",
+  "slaTargets": [
+    "10 min document retrieval",
+    "100% vault checksum integrity"
+  ]
 }

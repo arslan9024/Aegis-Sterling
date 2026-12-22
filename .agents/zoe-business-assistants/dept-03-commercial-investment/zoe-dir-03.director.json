@@ -29,5 +29,19 @@
     "object": "Human Resources, Performance & Recruiting (Floor 3)",
     "actor": "ZOE-DIR-03 (Director AI Selena)",
     "action": "DIRECT_SCALE_TALENT_PERFORMANCE"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-03",
+  "domainMandate": "Govern residential & commercial leasing, Ejari registrations, and tenant/landlord lifecycle.",
+  "coreDeliverables": [
+    "Oversee AI Daisy (SUP-03-1-01-1) & 108-seat Leasing chain",
+    "Enforce 1500ms Ejari/DLD idempotent registration gates",
+    "Manage renewal notices, cheque schedules, and handover inspections"
+  ],
+  "dmsOwnership": "DEPT-03 Leasing & Ejari Operations Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Ejari Registration, Renewal Pipeline, and Property Handover collections",
+  "slaTargets": [
+    "10 min tenant/landlord response",
+    "100% Ejari compliance"
+  ]
 }

@@ -29,5 +29,19 @@
     "object": "Media, Public Relations & Communications (Floor 8)",
     "actor": "ZOE-DIR-08 (Director AI Maya)",
     "action": "DIRECT_AMPLIFY_MARKET_PRESENCE"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-08",
+  "domainMandate": "Command omnichannel communications, WhatsApp Fleet (AI Linda), and CRM engagement.",
+  "coreDeliverables": [
+    "Supervise AI Linda (SUP-08-1-01-1) & 10-number WhatsApp Fleet",
+    "Enforce WABA 24h window policy and zero-loop pairing hygiene",
+    "Route inbound inquiries to Sales/Leasing within 5 minutes"
+  ],
+  "dmsOwnership": "DEPT-08 Omnichannel & WhatsApp Fleet Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "WhatsApp Fleet Routing, WABA Template Sync, and CRM Follow-up collections",
+  "slaTargets": [
+    "5 min WhatsApp/CRM triage",
+    "99.2% message delivery"
+  ]
 }

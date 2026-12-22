@@ -29,5 +29,19 @@
     "object": "Partnerships, Alliances & Capital Growth (Floor 7)",
     "actor": "ZOE-DIR-07 (Director AI Amira)",
     "action": "DIRECT_EXPAND_CAPITAL_ALLIANCES"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-07",
+  "domainMandate": "Govern corporate finance, escrow reconciliation, 5% UAE VAT, and 9% Corporate Tax reserves.",
+  "coreDeliverables": [
+    "Reconcile commission splits, developer payouts, and escrow",
+    "Enforce automated 5% VAT & 9% Corporate Tax reserve ledgers",
+    "Deliver monthly P&L and cashflow forecasts to COO & MD"
+  ],
+  "dmsOwnership": "DEPT-07 Finance, Escrow & Tax Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Commission Settlement, VAT/Tax Reserve, and Escrow Audit collections",
+  "slaTargets": [
+    "15 min payout/invoice approval",
+    "100% ledger reconciliation"
+  ]
 }

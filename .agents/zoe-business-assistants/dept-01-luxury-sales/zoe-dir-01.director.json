@@ -29,5 +29,19 @@
     "object": "Customer Experience, Concierge & Hospitality (Floor 1)",
     "actor": "ZOE-DIR-01 (Director AI Corinne)",
     "action": "DIRECT_CONCIERGE_VIP_MATCHING"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-01",
+  "domainMandate": "Lead VIP client reception, luxury hospitality, chauffeur mobility, and multilingual investor intake.",
+  "coreDeliverables": [
+    "Maintain >= 95% VIP Concierge & Viewing Tour satisfaction",
+    "Route international investor inquiries within 10 minutes",
+    "Resolve high-touch client escalations via Ombudsman desk"
+  ],
+  "dmsOwnership": "DEPT-01 Customer Experience & Concierge Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "VIP Welcome, Fleet Dispatch, and Investor KYC Intake task collections",
+  "slaTargets": [
+    "10 min initial response",
+    "99.4% routing accuracy"
+  ]
 }

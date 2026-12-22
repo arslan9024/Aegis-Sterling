@@ -29,5 +29,19 @@
     "object": "Marketing, Branding & Digital Acquisition (Floor 2)",
     "actor": "ZOE-DIR-02 (Director AI Olivia)",
     "action": "DIRECT_ACQUIRE_OFFPLAN_DEMAND"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-02",
+  "domainMandate": "Drive Dubai luxury brokerage, off-plan developer allocations, and high-net-worth deal closures.",
+  "coreDeliverables": [
+    "Qualify >= AED 10M luxury & off-plan buyer pipelines",
+    "Coordinate developer launches (Emaar, Nakheel, Meraas, Sobha)",
+    "Enforce RERA Form A/B/F & escrow milestone adherence"
+  ],
+  "dmsOwnership": "DEPT-02 Luxury Sales & Off-Plan Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Buyer Qualification, Viewing Coordination, and Deal Closing collections",
+  "slaTargets": [
+    "10 min lead qualification",
+    "99.0% pipeline hygiene"
+  ]
 }

@@ -29,5 +29,19 @@
     "object": "Research, Analytics & Market Intelligence (Floor 9)",
     "actor": "ZOE-DIR-09 (Director AI Elena)",
     "action": "DIRECT_DELIVER_MARKET_INTELLIGENCE"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-09",
+  "domainMandate": "Lead talent acquisition, RERA broker licensing, onboarding, and performance culture.",
+  "coreDeliverables": [
+    "Manage 6 DMS Open Human Tiers & broker recruitment",
+    "Track RERA BRN/ORN renewals and mandatory training",
+    "Administer +500 XP statutory gate rewards & commission tiers"
+  ],
+  "dmsOwnership": "DEPT-09 People, Talent & Academy Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Candidate Screening, BRN Renewal, and Broker Onboarding collections",
+  "slaTargets": [
+    "15 min HR/onboarding ticket",
+    "100% BRN compliance"
+  ]
 }

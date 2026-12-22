@@ -29,5 +29,19 @@
     "object": "Executive, Governance & Strategy (Floor 12)",
     "actor": "ZOE-DIR-12 (Director AI Victoria)",
     "action": "DIRECT_ORCHESTRATE_EXECUTIVE_STRATEGY"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-12",
+  "domainMandate": "Coordinate executive secretariat, board reporting, strategic partnerships, and MD-01 office.",
+  "coreDeliverables": [
+    "Prepare daily MD-01 executive briefings & board decks",
+    "Manage VIP developer/bank/government institutional relations",
+    "Track cross-floor strategic initiatives with AI Zoe (COO)"
+  ],
+  "dmsOwnership": "DEPT-12 Executive Secretariat & Strategy Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Board Briefing, Partner Liaison, and Strategic Initiative collections",
+  "slaTargets": [
+    "10 min executive brief turnaround",
+    "100% action-item tracking"
+  ]
 }

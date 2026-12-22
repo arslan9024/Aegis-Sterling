@@ -29,5 +29,19 @@
     "object": "Sales, Services & Operations (Floor 5)",
     "actor": "ZOE-DIR-05 (Director AI Clara)",
     "action": "DIRECT_CLOSE_REVENUE_TRANSACTIONS"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-05",
+  "domainMandate": "Direct brand positioning, performance marketing, luxury listing media, and lead generation.",
+  "coreDeliverables": [
+    "Operate multi-channel campaigns (Meta, Google, Portals, PR)",
+    "Deliver 4K/drone/3D tour media kits for flagship listings",
+    "Feed scored leads into DEPT-02 & DEPT-03 pipelines"
+  ],
+  "dmsOwnership": "DEPT-05 Marketing & Brand Studio Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Campaign Launch, Listing Media Production, and Lead Scoring collections",
+  "slaTargets": [
+    "15 min campaign alert response",
+    ">= 95% lead attribution"
+  ]
 }

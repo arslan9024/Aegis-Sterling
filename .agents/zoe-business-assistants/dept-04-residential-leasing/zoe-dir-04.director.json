@@ -29,5 +29,19 @@
     "object": "Technology, Systems & Digital Infrastructure (Floor 4)",
     "actor": "ZOE-DIR-04 (Director AI Aurora)",
     "action": "DIRECT_OPERATE_DIGITAL_INFRASTRUCTURE"
-  }
+  },
+  "role": "Department Director",
+  "departmentCode": "DEPT-04",
+  "domainMandate": "Manage property portfolio operations, preventative maintenance, and landlord asset yield.",
+  "coreDeliverables": [
+    "Track snagging, MEP maintenance, and vendor SLAs",
+    "Publish monthly landlord yield & occupancy statements",
+    "Maintain zero-gap service charge & community NOC compliance"
+  ],
+  "dmsOwnership": "DEPT-04 Property & Asset Management Floor (9 Managers, 108 AMs)",
+  "tmsOwnership": "Maintenance Dispatch, Snagging Audit, and Yield Reporting collections",
+  "slaTargets": [
+    "15 min urgent maintenance triage",
+    "98.5% vendor SLA"
+  ]
 }
