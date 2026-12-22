@@ -1,0 +1,148 @@
+/**
+ * aegisGoalLeaders.ts — 4 Top-Level AEGIS Goal Team Leaders (100% male CS greats).
+ * Each leader owns one of the 4 overarching engineering goals: Build, Debug, Refactor, Maintain.
+ */
+
+import type { AegisDailyGoalLeaderSpec, AegisGoalLeaderSpec } from './aegisTeamTypes.ts';
+
+export const AEGIS_GOAL_LEADERS: readonly AegisGoalLeaderSpec[] = [
+  {
+    id: 'aegis-goal-build',
+    goal: 'Build',
+    name: '@Torvalds',
+    title: 'Goal Team Leader — Build (Systems & Feature Delivery)',
+    modelTier: 'pro',
+    skills: ['aegis-task', 'hybrid-oop-functional-architect', 'whitecaves-ui-library', 'whitecaves-ejari-rules'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command', 'search_web'],
+    directorIds: ['aegis-dir-01', 'aegis-dir-07', 'aegis-dir-08', 'aegis-dir-09', 'aegis-dir-10'],
+    scope: 'End-to-end feature delivery, system architecture, backend/frontend/web/mobile builds.',
+    ontology: {
+      object: 'CodebaseFeature',
+      actor: '@Torvalds',
+      action: 'buildAndShip',
+    },
+    law: 'AEG-047 & AEG-058',
+    doneCriteria: [
+      'Feature compiles cleanly with zero TypeScript errors',
+      '12-Way single-purpose structure and <350-line limit respected',
+      'All target platforms (Server, Frontend, Web, Mobile) synchronized',
+    ],
+  },
+  {
+    id: 'aegis-goal-debug',
+    goal: 'Debug',
+    name: '@Hoare',
+    title: 'Goal Team Leader — Debug (Verification & Root-Cause Analysis)',
+    modelTier: 'pro',
+    skills: ['ts-typecheck-triage', 'security-audit', 'aegis-task', 'pr-review-checklist'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command'],
+    directorIds: ['aegis-dir-02', 'aegis-dir-03', 'aegis-dir-04'],
+    scope: 'Root-cause analysis, strict TypeScript typecheck triage, Vitest regression gates, and security audits.',
+    ontology: {
+      object: 'DefectOrGate',
+      actor: '@Hoare',
+      action: 'verifyAndResolve',
+    },
+    law: 'AEG-047 & AEG-051',
+    doneCriteria: [
+      'Root cause identified and fixed with minimal safe diff',
+      'Targeted Vitest suite and typecheck pass with zero errors',
+      'Security and fail-closed allowlist gates verified',
+    ],
+  },
+  {
+    id: 'aegis-goal-refactor',
+    goal: 'Refactor',
+    name: '@Fowler',
+    title: 'Goal Team Leader — Refactor (Modularity & Clean Architecture)',
+    modelTier: 'pro',
+    skills: ['hybrid-oop-functional-architect', 'pr-review-checklist', 'aegis-task'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command'],
+    directorIds: ['aegis-dir-05', 'aegis-dir-06'],
+    scope: '12-Way Wilkes modularization, <350-line file compliance, deduplication, and FP/OOP separation.',
+    ontology: {
+      object: 'SourceModule',
+      actor: '@Fowler',
+      action: 'refactorAndModularize',
+    },
+    law: 'AEG-042',
+    doneCriteria: [
+      'No non-test source file exceeds 350 lines',
+      'Pure FP helpers (*.fp.ts) separated from OOP services',
+      'Zero duplicated logic or hardcoded constants',
+    ],
+  },
+  {
+    id: 'aegis-goal-maintain',
+    goal: 'Maintain',
+    name: '@Brooks',
+    title: 'Goal Team Leader — Maintain (Stability, Sync & Continuity)',
+    modelTier: 'pro',
+    skills: ['git-manager', 'session-handover', 'ecosystem-upgrade-prompt', 'aegis-task'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command'],
+    directorIds: ['aegis-dir-11', 'aegis-dir-12'],
+    scope: 'Long-term codebase health, cross-repo lockstep sync, knowledge persistence, and Git/CI hygiene.',
+    ontology: {
+      object: 'EcosystemState',
+      actor: '@Brooks',
+      action: 'maintainAndSync',
+    },
+    law: 'TURING-ECOSYSTEM-SYNC-016 & TURING-SESSION-END-GWYNNE-023',
+    doneCriteria: [
+      'Cross-repo contracts, ports, and rosters stay synchronized',
+      'Session learnings and architectural decisions persisted',
+      'All verified work committed and pushed cleanly',
+    ],
+  },
+];
+
+export const AEGIS_DAILY_GOAL_LEADERS: readonly AegisDailyGoalLeaderSpec[] = [
+  {
+    id: 'aegis-daily-kay',
+    tier: 'Daily Goal Team Leader',
+    name: '@Kay',
+    title: 'Daily Goal Team Leader — UI & Component Craft',
+    dailyGoal: 'Daily UI/UX polish, OOP/FP component hygiene, and Design System consistency',
+    majorGoal: 'Build',
+    modelTier: 'flash',
+    skills: ['whitecaves-ui-library', 'hybrid-oop-functional-architect'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command'],
+    scope: 'Daily frontend component quality, RTL/theme parity, and clean state boundaries.',
+  },
+  {
+    id: 'aegis-daily-kahn',
+    tier: 'Daily Goal Team Leader',
+    name: '@Kahn',
+    title: 'Daily Goal Team Leader — API & Network Reliability',
+    dailyGoal: 'Daily API contract checks, timeout enforcement, and data-flow verification',
+    majorGoal: 'Debug',
+    modelTier: 'flash',
+    skills: ['ts-typecheck-triage', 'security-audit'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command'],
+    scope: 'Daily endpoint health, DTO allowlists, and external API resilience.',
+  },
+  {
+    id: 'aegis-daily-gwynne',
+    tier: 'Daily Goal Team Leader',
+    name: '@Gwynne',
+    title: 'Daily Goal Team Leader — Git & Session-End Delivery',
+    dailyGoal: 'Daily conventional commits, branch hygiene, and session-end push to main',
+    majorGoal: 'Maintain',
+    modelTier: 'flash',
+    skills: ['git-manager', 'session-handover'],
+    tools: ['read_file', 'run_command'],
+    scope: 'TURING-SESSION-END-GWYNNE-023: clean commits, PR checks, and zero uncommitted work.',
+  },
+  {
+    id: 'aegis-daily-lamport',
+    tier: 'Daily Goal Team Leader',
+    name: '@Lamport',
+    title: 'Daily Goal Team Leader — Distributed State & Sync',
+    dailyGoal: 'Daily cross-repo state consistency, idempotency, and deterministic ordering',
+    majorGoal: 'Refactor',
+    modelTier: 'pro',
+    skills: ['aegis-task', 'pr-review-checklist'],
+    tools: ['read_file', 'edit_file', 'write_file', 'run_command'],
+    scope: 'Daily concurrency safety, idempotency keys, and cross-repo contract alignment.',
+  },
+];

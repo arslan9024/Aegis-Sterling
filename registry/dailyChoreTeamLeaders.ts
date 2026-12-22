@@ -5,6 +5,9 @@
 
 export interface DailyChoreTeamLeader {
   readonly id: string;
+  readonly tier: 'Daily Goal Team Leader';
+  readonly majorGoal: 'Build' | 'Debug' | 'Refactor' | 'Maintain';
+  readonly dailyGoal: string;
   readonly name: string;
   readonly fullName: string;
   readonly anchor: 'ZOE_AI_EMPLOYEES' | 'ARSLAN_HUMAN_HQ' | 'AEGIS_DAILY_OPS';
@@ -17,6 +20,9 @@ export interface DailyChoreTeamLeader {
 export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   {
     id: 'chore-lead-lamport',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Refactor',
+    dailyGoal: 'Keep Zoe Team, AICC-Sanctum, and cross-repo state synchronized with zero drift.',
     name: '@Lamport',
     fullName: 'Leslie Lamport',
     anchor: 'ZOE_AI_EMPLOYEES',
@@ -41,6 +47,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-david',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Build',
+    dailyGoal: 'Maintain 13-floor White Caves HQ, human RBAC, and /careers parity across all apps.',
     name: '@David',
     fullName: 'David Parnas',
     anchor: 'ARSLAN_HUMAN_HQ',
@@ -69,6 +78,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-kay',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Build',
+    dailyGoal: 'Enforce 12-Way UI separation, zero inline styles, and Frontend typecheck.',
     name: '@Kay',
     fullName: 'Alan Kay',
     anchor: 'AEGIS_DAILY_OPS',
@@ -82,6 +94,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-kahn',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Debug',
+    dailyGoal: 'Verify API contract parity, endpoint health, and gateway timeouts.',
     name: '@Kahn',
     fullName: 'Bob Kahn',
     anchor: 'AEGIS_DAILY_OPS',
@@ -95,6 +110,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-hinton',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Maintain',
+    dailyGoal: 'Persist daily scan findings, ADRs, and AI/ML knowledge-base consistency.',
     name: '@Hinton',
     fullName: 'Geoffrey Hinton',
     anchor: 'AEGIS_DAILY_OPS',
@@ -108,6 +126,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-orion',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Maintain',
+    dailyGoal: 'Keep dev servers, Cloudflare tunnels, CI/CD pipelines, and aegis:gates green.',
     name: '@Orion',
     fullName: 'Orion (DevOps Team Leader)',
     anchor: 'AEGIS_DAILY_OPS',
@@ -121,6 +142,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-gwynne',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Maintain',
+    dailyGoal: 'Enforce clean conventional commits, branch hygiene, and session-end push to main.',
     name: '@Gwynne',
     fullName: 'Gwynne (Git Ops Team Leader)',
     anchor: 'AEGIS_DAILY_OPS',
@@ -134,6 +158,9 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
   },
   {
     id: 'chore-lead-kent',
+    tier: 'Daily Goal Team Leader',
+    majorGoal: 'Debug',
+    dailyGoal: 'Eliminate silent catches, harden error boundaries, and enforce Given/When/Then tests.',
     name: '@Kent',
     fullName: 'Kent Beck',
     anchor: 'AEGIS_DAILY_OPS',

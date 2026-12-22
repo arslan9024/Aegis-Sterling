@@ -3,17 +3,27 @@
  */
 
 import { AEGIS_DIRECTORS } from './aegisDirectors.ts';
+import { AEGIS_DAILY_GOAL_LEADERS, AEGIS_GOAL_LEADERS } from './aegisGoalLeaders.ts';
 import { AEGIS_SUBAGENTS } from './aegisSubagents.ts';
 import type {
   AegisDirectorSpec,
+  AegisGoal,
+  AegisGoalLeaderSpec,
   AegisSubagentSpec,
   AegisTeamRosterSummary,
   AegisToolPermission,
 } from './aegisTeamTypes.ts';
 
-export { AEGIS_DIRECTORS, AEGIS_SUBAGENTS };
+export { AEGIS_DAILY_GOAL_LEADERS, AEGIS_DIRECTORS, AEGIS_GOAL_LEADERS, AEGIS_SUBAGENTS };
 
 /** Pre-computed O(1) lookup indexes (Point 216). */
+export const GOAL_LEADER_BY_GOAL: ReadonlyMap<AegisGoal, AegisGoalLeaderSpec> = new Map(
+  AEGIS_GOAL_LEADERS.map(g => [g.goal, g])
+);
+
+export function getGoalLeaderForDirector(directorId: string): AegisGoalLeaderSpec | undefined {
+  return AEGIS_GOAL_LEADERS.find(g => g.directorIds.includes(directorId));
+}
 export const DIRECTOR_BY_ID: ReadonlyMap<string, AegisDirectorSpec> = new Map(
   AEGIS_DIRECTORS.map(d => [d.id, d])
 );
