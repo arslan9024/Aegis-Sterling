@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-12-market-intelligence',
   deptCode: 'DEPT-12',
-  deptName: 'Market Intelligence & IoT Data Science',
-  managerName: 'Elena',
+  deptName: 'Executive, Governance & Strategy',
+  managerName: 'Manager Budoor',
   skillSlug: 'zoe-sanctum-dept-12-market-intelligence',
 });
 

@@ -24,8 +24,8 @@
   ],
   "workings": "Maintains 99.9% platform availability, portal syndication, and automated Ejari/leasing workflow integrations.",
   "ontology": {
-    "object": "Technology, Systems & Digital Infrastructure (Division 09)",
+    "object": "Technology, Systems & Digital Infrastructure (Business Operation)",
     "actor": "ZOE-MGR-04-09 (Manager Mona)",
-    "action": "MANAGE_OPERATE_DIGITAL_INFRASTRUCTURE_DIV_09"
+    "action": "MANAGE_CRM_PORTAL_API_UPTIME"
   }
 }

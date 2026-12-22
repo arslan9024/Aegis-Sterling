@@ -24,8 +24,8 @@
   ],
   "workings": "Publishes market-leading real estate narratives and manages executive communications across UAE & global media.",
   "ontology": {
-    "object": "Media, Public Relations & Communications (Division 04)",
+    "object": "Media, Public Relations & Communications (Business Operation)",
     "actor": "ZOE-MGR-08-04 (Manager Kholoud)",
-    "action": "MANAGE_AMPLIFY_MARKET_PRESENCE_DIV_04"
+    "action": "MANAGE_PR_PRESS_RELEASES_THOUGHT_LEADERSHIP"
   }
 }

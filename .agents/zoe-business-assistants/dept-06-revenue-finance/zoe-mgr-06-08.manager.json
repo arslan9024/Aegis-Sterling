@@ -24,8 +24,8 @@
   ],
   "workings": "Curates verified property inventory, maximizes portfolio occupancy, and automates landlord yield statements.",
   "ontology": {
-    "object": "Inventory, Portfolio & Asset Management (Division 08)",
+    "object": "Inventory, Portfolio & Asset Management (Business Operation)",
     "actor": "ZOE-MGR-06-08 (Manager Rasha)",
-    "action": "MANAGE_OPTIMIZE_PORTFOLIO_YIELD_DIV_08"
+    "action": "MANAGE_EXCLUSIVE_INVENTORY_LANDLORD_MANDATES"
   }
 }

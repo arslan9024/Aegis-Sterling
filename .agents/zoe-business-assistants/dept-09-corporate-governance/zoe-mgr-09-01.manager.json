@@ -24,8 +24,8 @@
   ],
   "workings": "Transforms raw DLD/Ejari and portal telemetry into actionable pricing and investment intelligence.",
   "ontology": {
-    "object": "Research, Analytics & Market Intelligence (Division 01)",
+    "object": "Research, Analytics & Market Intelligence (Business Operation)",
     "actor": "ZOE-MGR-09-01 (Manager Tasnim)",
-    "action": "MANAGE_DELIVER_MARKET_INTELLIGENCE_DIV_01"
+    "action": "MANAGE_DLD_TRANSACTION_PRICE_PER_SQFT_ANALYTICS"
   }
 }

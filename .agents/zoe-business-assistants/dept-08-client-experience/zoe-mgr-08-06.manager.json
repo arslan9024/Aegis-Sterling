@@ -24,8 +24,8 @@
   ],
   "workings": "Publishes market-leading real estate narratives and manages executive communications across UAE & global media.",
   "ontology": {
-    "object": "Media, Public Relations & Communications (Division 06)",
+    "object": "Media, Public Relations & Communications (Business Operation)",
     "actor": "ZOE-MGR-08-06 (Manager Marwa)",
-    "action": "MANAGE_AMPLIFY_MARKET_PRESENCE_DIV_06"
+    "action": "MANAGE_PR_PRESS_RELEASES_THOUGHT_LEADERSHIP"
   }
 }

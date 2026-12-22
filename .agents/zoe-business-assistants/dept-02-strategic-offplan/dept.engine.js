@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-02-strategic-offplan',
   deptCode: 'DEPT-02',
-  deptName: 'Strategic Off-Plan Developments',
-  managerName: 'Zara',
+  deptName: 'Marketing, Branding & Digital Acquisition',
+  managerName: 'Manager Grace',
   skillSlug: 'zoe-sanctum-dept-02-strategic-offplan',
 });
 

@@ -24,8 +24,8 @@
   ],
   "workings": "Sources top-producing real estate talent, monitors daily activity KPIs, and enforces RERA licensing readiness.",
   "ontology": {
-    "object": "Human Resources, Performance & Recruiting (Division 01)",
+    "object": "Human Resources, Performance & Recruiting (Business Operation)",
     "actor": "ZOE-MGR-03-01 (Manager Hannah)",
-    "action": "MANAGE_SCALE_TALENT_PERFORMANCE_DIV_01"
+    "action": "MANAGE_BROKER_ADVISOR_RECRUITMENT_PIPELINE"
   }
 }

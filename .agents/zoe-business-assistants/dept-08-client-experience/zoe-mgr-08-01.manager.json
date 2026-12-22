@@ -24,8 +24,8 @@
   ],
   "workings": "Publishes market-leading real estate narratives and manages executive communications across UAE & global media.",
   "ontology": {
-    "object": "Media, Public Relations & Communications (Division 01)",
+    "object": "Media, Public Relations & Communications (Business Operation)",
     "actor": "ZOE-MGR-08-01 (Manager Haifa)",
-    "action": "MANAGE_AMPLIFY_MARKET_PRESENCE_DIV_01"
+    "action": "MANAGE_PR_PRESS_RELEASES_THOUGHT_LEADERSHIP"
   }
 }

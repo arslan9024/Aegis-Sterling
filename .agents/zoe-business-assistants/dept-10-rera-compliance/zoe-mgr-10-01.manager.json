@@ -24,8 +24,8 @@
   ],
   "workings": "Reconciles every closed deal, enforces UAE statutory tax reserves, and automates advisor commission payouts.",
   "ontology": {
-    "object": "Accounting, Finance & Tax (Division 01)",
+    "object": "Accounting, Finance & Tax (Business Operation)",
     "actor": "ZOE-MGR-10-01 (Manager Intisar)",
-    "action": "MANAGE_GOVERN_REVENUE_AND_TAX_DIV_01"
+    "action": "MANAGE_COMMISSION_INVOICING_ESCROW_RECONCILIATION"
   }
 }

@@ -24,8 +24,8 @@
   ],
   "workings": "Builds strategic developer and institutional partnerships to unlock exclusive allocations and bulk deals.",
   "ontology": {
-    "object": "Partnerships, Alliances & Capital Growth (Division 02)",
+    "object": "Partnerships, Alliances & Capital Growth (Business Operation)",
     "actor": "ZOE-MGR-07-02 (Manager Widad)",
-    "action": "MANAGE_EXPAND_CAPITAL_ALLIANCES_DIV_02"
+    "action": "MANAGE_DEVELOPER_INSTITUTIONAL_ALLIANCES"
   }
 }

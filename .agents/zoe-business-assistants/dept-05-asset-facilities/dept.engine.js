@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-05-asset-facilities',
   deptCode: 'DEPT-05',
-  deptName: 'Asset Management & Facilities (DH2 Hub)',
-  managerName: 'Selena',
+  deptName: 'Sales, Services & Operations',
+  managerName: 'Manager Ghada',
   skillSlug: 'zoe-sanctum-dept-05-asset-facilities',
 });
 

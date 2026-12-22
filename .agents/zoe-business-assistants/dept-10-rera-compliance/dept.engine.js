@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-10-rera-compliance',
   deptCode: 'DEPT-10',
-  deptName: 'Regulatory Affairs & RERA Compliance',
-  managerName: 'Sofia',
+  deptName: 'Accounting, Finance & Tax',
+  managerName: 'Manager Tahani',
   skillSlug: 'zoe-sanctum-dept-10-rera-compliance',
 });
 

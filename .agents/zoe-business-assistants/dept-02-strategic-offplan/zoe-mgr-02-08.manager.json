@@ -24,8 +24,8 @@
   ],
   "workings": "Drives qualified off-plan and resale buyer traffic into CRM pipelines with automated CPL/ROAS guardrails.",
   "ontology": {
-    "object": "Marketing, Branding & Digital Acquisition (Division 08)",
+    "object": "Marketing, Branding & Digital Acquisition (Business Operation)",
     "actor": "ZOE-MGR-02-08 (Manager Eva)",
-    "action": "MANAGE_ACQUIRE_OFFPLAN_DEMAND_DIV_08"
+    "action": "MANAGE_DIGITAL_BUYER_ACQUISITION_FUNNEL_ROI"
   }
 }

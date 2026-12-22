@@ -24,8 +24,8 @@
   ],
   "workings": "Synthesizes 12-floor performance into executive decisions, enforcing SLAs and strategic growth targets.",
   "ontology": {
-    "object": "Executive, Governance & Strategy (Division 08)",
+    "object": "Executive, Governance & Strategy (Business Operation)",
     "actor": "ZOE-MGR-12-08 (Manager Ohood)",
-    "action": "MANAGE_ORCHESTRATE_EXECUTIVE_STRATEGY_DIV_08"
+    "action": "MANAGE_MD_01_COO_STRATEGIC_OKR_ALIGNMENT"
   }
 }

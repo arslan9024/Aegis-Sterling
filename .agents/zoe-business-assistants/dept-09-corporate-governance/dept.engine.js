@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-09-corporate-governance',
   deptCode: 'DEPT-09',
-  deptName: 'Executive Office & Corporate Governance',
-  managerName: 'Aurora',
+  deptName: 'Research, Analytics & Market Intelligence',
+  managerName: 'Manager Heba',
   skillSlug: 'zoe-sanctum-dept-09-corporate-governance',
 });
 

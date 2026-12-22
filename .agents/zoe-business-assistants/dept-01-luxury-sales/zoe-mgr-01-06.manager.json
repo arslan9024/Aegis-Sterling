@@ -24,8 +24,8 @@
   ],
   "workings": "Captures inbound VIP inquiries, enriches buyer preferences, and dispatches private viewing briefs to luxury sales.",
   "ontology": {
-    "object": "Customer Experience, Concierge & Hospitality (Division 06)",
+    "object": "Customer Experience, Concierge & Hospitality (Business Operation)",
     "actor": "ZOE-MGR-01-06 (Manager Leila)",
-    "action": "MANAGE_CONCIERGE_VIP_MATCHING_DIV_06"
+    "action": "MANAGE_VIP_BUYER_CONCIERGE_PRIVATE_VIEWINGS"
   }
 }

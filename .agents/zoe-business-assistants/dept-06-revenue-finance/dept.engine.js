@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-06-revenue-finance',
   deptCode: 'DEPT-06',
-  deptName: 'Revenue, Finance & Treasury',
-  managerName: 'Theodora',
+  deptName: 'Inventory, Portfolio & Asset Management',
+  managerName: 'Manager Siham',
   skillSlug: 'zoe-sanctum-dept-06-revenue-finance',
 });
 

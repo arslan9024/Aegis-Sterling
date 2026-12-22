@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-07-performance-marketing',
   deptCode: 'DEPT-07',
-  deptName: 'Performance Marketing & Lead Acquisition',
-  managerName: 'Olivia',
+  deptName: 'Partnerships, Alliances & Capital Growth',
+  managerName: 'Manager Ghalia',
   skillSlug: 'zoe-sanctum-dept-07-performance-marketing',
 });
 

@@ -1,5 +1,5 @@
 # AEGIS Real Codebase Scan Report
-> Generated: 2026-12-21T15:19:58.236Z | Repos: White-Caves-Frontend, White-Caves-Server, White-Caves-Web, Aegis-Sterling | Files Scanned: 10531 | Findings: 138
+> Generated: 2026-12-22T20:37:33.043Z | Repos: White-Caves-Frontend, White-Caves-Server, White-Caves-Web, Aegis-Sterling | Files Scanned: 10581 | Findings: 138
 
 ## Summary by Rule
 - **AEG-042**: 106
@@ -13,7 +13,7 @@
 | SCAN-0001 | White-Caves-Frontend | AEG-042 | MEDIUM | `src/adapters/BasePortalAdapter.ts` | 351 lines exceeds 350-line Single Purpose File ceiling. |
 | SCAN-0002 | White-Caves-Frontend | AEG-042 | MEDIUM | `src/components/crm/AiAssistantManager/AiAssistantManagerView.tsx` | 351 lines exceeds 350-line Single Purpose File ceiling. |
 | SCAN-0003 | White-Caves-Frontend | WC-UI-ALERT | LOW | `src/pages/secondary-sales-agent/SalesPipelinePage.tsx` | Uses native alert() instead of AlertBanner / ToastContainer. |
-| SCAN-0004 | White-Caves-Server | AEG-042 | MEDIUM | `server/routes/whatsappFleetControl.routes.ts` | 364 lines exceeds 350-line Single Purpose File ceiling. |
+| SCAN-0004 | White-Caves-Frontend | AEG-042 | MEDIUM | `src/pages/serverStatus/useWhatsAppPairing.ts` | 351 lines exceeds 350-line Single Purpose File ceiling. |
 | SCAN-0005 | White-Caves-Server | AEG-042 | MEDIUM | `server/services/whatsapp/linda-core/imported/LindaOutreachPlanner.ts` | 479 lines exceeds 350-line Single Purpose File ceiling. |
 | SCAN-0006 | White-Caves-Server | AEG-042 | MEDIUM | `server/services/whatsapp/linda-core/imported/src/accounts/AccountBootstrapManager.ts` | 416 lines exceeds 350-line Single Purpose File ceiling. |
 | SCAN-0007 | White-Caves-Server | AEG-042 | MEDIUM | `server/services/whatsapp/linda-core/imported/src/accounts/AccountConfigManager.ts` | 582 lines exceeds 350-line Single Purpose File ceiling. |

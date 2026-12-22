@@ -24,8 +24,8 @@
   ],
   "workings": "Guides deals from qualified viewing to signed MOU/Ejari and verified commission collection.",
   "ontology": {
-    "object": "Sales, Services & Operations (Division 01)",
+    "object": "Sales, Services & Operations (Business Operation)",
     "actor": "ZOE-MGR-05-01 (Manager Sana)",
-    "action": "MANAGE_CLOSE_REVENUE_TRANSACTIONS_DIV_01"
+    "action": "MANAGE_END_TO_END_SALES_LEASING_EXECUTION"
   }
 }

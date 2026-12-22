@@ -32,7 +32,7 @@ function buildLiveDeptEngine(params: {
   skillSlug: string;
 }): string {
   return `#!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: '${params.slug}',

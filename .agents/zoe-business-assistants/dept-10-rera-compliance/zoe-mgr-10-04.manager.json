@@ -24,8 +24,8 @@
   ],
   "workings": "Reconciles every closed deal, enforces UAE statutory tax reserves, and automates advisor commission payouts.",
   "ontology": {
-    "object": "Accounting, Finance & Tax (Division 04)",
+    "object": "Accounting, Finance & Tax (Business Operation)",
     "actor": "ZOE-MGR-10-04 (Manager Manal)",
-    "action": "MANAGE_GOVERN_REVENUE_AND_TAX_DIV_04"
+    "action": "MANAGE_COMMISSION_INVOICING_ESCROW_RECONCILIATION"
   }
 }

@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-04-residential-leasing',
   deptCode: 'DEPT-04',
-  deptName: 'Portfolio Management & Residential Leasing',
-  managerName: 'Nadia',
+  deptName: 'Technology, Systems & Digital Infrastructure',
+  managerName: 'Manager Mona',
   skillSlug: 'zoe-sanctum-dept-04-residential-leasing',
 });
 

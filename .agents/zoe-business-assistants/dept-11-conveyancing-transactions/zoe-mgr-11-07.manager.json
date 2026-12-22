@@ -24,8 +24,8 @@
   ],
   "workings": "Validates every transaction against RERA/DLD/AML rules before conveyancing and trustee transfer.",
   "ontology": {
-    "object": "Legal, Compliance & Audit (Division 07)",
+    "object": "Legal, Compliance & Audit (Business Operation)",
     "actor": "ZOE-MGR-11-07 (Manager Hessa)",
-    "action": "MANAGE_ENFORCE_STATUTORY_COMPLIANCE_DIV_07"
+    "action": "MANAGE_RERA_DLD_AML_KYC_COMPLIANCE"
   }
 }

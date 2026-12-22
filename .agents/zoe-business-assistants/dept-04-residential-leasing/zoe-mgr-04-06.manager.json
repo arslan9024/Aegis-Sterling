@@ -24,8 +24,8 @@
   ],
   "workings": "Maintains 99.9% platform availability, portal syndication, and automated Ejari/leasing workflow integrations.",
   "ontology": {
-    "object": "Technology, Systems & Digital Infrastructure (Division 06)",
+    "object": "Technology, Systems & Digital Infrastructure (Business Operation)",
     "actor": "ZOE-MGR-04-06 (Manager Zara)",
-    "action": "MANAGE_OPERATE_DIGITAL_INFRASTRUCTURE_DIV_06"
+    "action": "MANAGE_CRM_PORTAL_API_UPTIME"
   }
 }

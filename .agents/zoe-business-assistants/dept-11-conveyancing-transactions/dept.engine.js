@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.fp.js';
+import { runDepartmentAudit, runDepartmentWatchdog } from '../zoeEngine.service.js';
 
 const DEPT_META = Object.freeze({
   slug: 'dept-11-conveyancing-transactions',
   deptCode: 'DEPT-11',
-  deptName: 'Conveyancing & Transaction Management',
-  managerName: 'Evangeline',
+  deptName: 'Legal, Compliance & Audit',
+  managerName: 'Manager Shamma',
   skillSlug: 'zoe-sanctum-dept-11-conveyancing-transactions',
 });
 
