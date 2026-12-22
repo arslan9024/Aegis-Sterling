@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-22T10:29:19.338Z",
+  "generatedAt": "2026-12-22T14:50:55.938Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 16645,
+  "totalSymbols": 16651,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -1098,6 +1098,116 @@
       "line": 140,
       "hash": "31341be8aeee",
       "signature": "getProtocolRuleById(ruleId: string)"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#DEFAULT_REQUEST_TIMEOUT_MS",
+      "name": "DEFAULT_REQUEST_TIMEOUT_MS",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts",
+      "line": 12,
+      "hash": "bd1dc3cf522d",
+      "signature": "export DEFAULT_REQUEST_TIMEOUT_MS"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#DEFAULT_TEMPERATURE",
+      "name": "DEFAULT_TEMPERATURE",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts",
+      "line": 13,
+      "hash": "4ee2d27b0add",
+      "signature": "export DEFAULT_TEMPERATURE"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#DEFAULT_MAX_TOKENS",
+      "name": "DEFAULT_MAX_TOKENS",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts",
+      "line": 14,
+      "hash": "a4da8b21c094",
+      "signature": "export DEFAULT_MAX_TOKENS"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#SECRETS_ENV_FILENAME",
+      "name": "SECRETS_ENV_FILENAME",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts",
+      "line": 16,
+      "hash": "ef1de97029d3",
+      "signature": "export SECRETS_ENV_FILENAME"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#LLM_PROVIDERS",
+      "name": "LLM_PROVIDERS",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts",
+      "line": 18,
+      "hash": "4f9551392248",
+      "signature": "export LLM_PROVIDERS"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#TASK_PROVIDER_PRIORITY",
+      "name": "TASK_PROVIDER_PRIORITY",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts",
+      "line": 77,
+      "hash": "ee0382fae1ea",
+      "signature": "export TASK_PROVIDER_PRIORITY"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts#selectProviderForTask",
+      "name": "selectProviderForTask",
+      "kind": "fp-function",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts",
+      "line": 22,
+      "hash": "b5aedd26377e",
+      "signature": "selectProviderForTask(task: LlmTaskCategory,availableKeys: Readonly<Record<string, string | undefined>>,excludedProviders: ReadonlySet<LlmProviderId> = new Set(),preferredProvider?: LlmProviderId)"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts#resolveProviderBaseUrl",
+      "name": "resolveProviderBaseUrl",
+      "kind": "fp-function",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts",
+      "line": 57,
+      "hash": "744dfe4d8285",
+      "signature": "resolveProviderBaseUrl(provider: LlmProviderConfig,accountId?: string)"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts#buildOpenAiCompatibleRequest",
+      "name": "buildOpenAiCompatibleRequest",
+      "kind": "fp-function",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts",
+      "line": 68,
+      "hash": "5bcaa2827a50",
+      "signature": "buildOpenAiCompatibleRequest(provider: LlmProviderConfig,task: LlmTaskCategory,messages: readonly LlmChatMessage[],apiKey: string,options?: {\n    accountId?: string;\n    temperature?: number;\n    maxTokens?: number;\n  })"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts#normalizeLlmResponse",
+      "name": "normalizeLlmResponse",
+      "kind": "fp-function",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.fp.ts",
+      "line": 110,
+      "hash": "97a1bb0ecdb6",
+      "signature": "normalizeLlmResponse(provider: LlmProviderId,model: string,rawJson: unknown)"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.service.ts#LlmMeshRouterService",
+      "name": "LlmMeshRouterService",
+      "kind": "oop-class",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/engines/llm-mesh/llmMesh.service.ts",
+      "line": 23,
+      "hash": "dc5f2901610f",
+      "signature": "class LlmMeshRouterService{envMap,timeoutMs,loadDefaultSecretsEnv,loadEnvFile,complete}"
     },
     {
       "id": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/aegis-ast-analyzer.ts#buildImportGraph",
@@ -2680,6 +2790,16 @@
       "signature": "getAegisTeamSummary()"
     },
     {
+      "id": "Aegis-Sterling:Aegis-Sterling/registry/dailyChoreTeamLeaders.ts#DAILY_CHORE_TEAM_LEADERS",
+      "name": "DAILY_CHORE_TEAM_LEADERS",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/registry/dailyChoreTeamLeaders.ts",
+      "line": 17,
+      "hash": "45c7e4317f99",
+      "signature": "export DAILY_CHORE_TEAM_LEADERS"
+    },
+    {
       "id": "Aegis-Sterling:Aegis-Sterling/registry/supervisorMissionRegistry.ts#TRACK_A_LEASING_PORTALS_CHAIN",
       "name": "TRACK_A_LEASING_PORTALS_CHAIN",
       "kind": "export",
@@ -2748,6 +2868,26 @@
       "line": 6,
       "hash": "fef01742b4d3",
       "signature": "validateContextTriadStrict(contexts: readonly string[])"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/rules/delegationMesh.rule.ts#DEFAULT_MAX_DELEGATION_DEPTH",
+      "name": "DEFAULT_MAX_DELEGATION_DEPTH",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/rules/delegationMesh.rule.ts",
+      "line": 41,
+      "hash": "040a8c5be691",
+      "signature": "export DEFAULT_MAX_DELEGATION_DEPTH"
+    },
+    {
+      "id": "Aegis-Sterling:Aegis-Sterling/rules/delegationMesh.rule.ts#validateDelegation",
+      "name": "validateDelegation",
+      "kind": "export",
+      "repo": "Aegis-Sterling",
+      "file": "Aegis-Sterling/rules/delegationMesh.rule.ts",
+      "line": 43,
+      "hash": "6adfab7937ae",
+      "signature": "validateDelegation(req: DelegationRequest)"
     },
     {
       "id": "Aegis-Sterling:Aegis-Sterling/rules/dmsErmsTms.rule.ts#DMS_ERMS_TMS_LAYERS",
@@ -132920,16 +133060,6 @@
       "signature": "react-component FleetControlToolbar"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetHealthSummaryBadge.tsx#FleetHealthSummaryBadge",
-      "name": "FleetHealthSummaryBadge",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetHealthSummaryBadge.tsx",
-      "line": 11,
-      "hash": "beab481d1312",
-      "signature": "react-component FleetHealthSummaryBadge"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetRecoveryErrorBanner.tsx#FleetRecoveryErrorBanner",
       "name": "FleetRecoveryErrorBanner",
       "kind": "react-component",
@@ -133018,46 +133148,6 @@
       "line": 30,
       "hash": "6061755262a2",
       "signature": "react-component PairingStageStepper"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/UnifiedFleetPairingModal.tsx#UnifiedFleetPairingModal",
-      "name": "UnifiedFleetPairingModal",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp/components/UnifiedFleetPairingModal.tsx",
-      "line": 25,
-      "hash": "904e92253ba5",
-      "signature": "react-component UnifiedFleetPairingModal"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts#FLEET_MASTER_SESSION_ID",
-      "name": "FLEET_MASTER_SESSION_ID",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts",
-      "line": 5,
-      "hash": "4d2ea99c74b6",
-      "signature": "export FLEET_MASTER_SESSION_ID"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts#FLEET_MASTER_SIM_ALIAS",
-      "name": "FLEET_MASTER_SIM_ALIAS",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts",
-      "line": 6,
-      "hash": "e22d7fce7d6b",
-      "signature": "export FLEET_MASTER_SIM_ALIAS"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts#FLEET_READY_STATUSES",
-      "name": "FLEET_READY_STATUSES",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp/fleet.constants.ts",
-      "line": 7,
-      "hash": "34563add334f",
-      "signature": "export FLEET_READY_STATUSES"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts#selectSortedFleetRows",
@@ -133479,36 +133569,6 @@
       "line": 39,
       "hash": "03583a62cab8",
       "signature": "isMasterSim(sim: FleetSimFilterable)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#matchesFleetStatus",
-      "name": "matchesFleetStatus",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
-      "line": 49,
-      "hash": "b6c0bb4ab515",
-      "signature": "matchesFleetStatus(simStatus: string,filterStatus: FleetStatusFilter)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#matchesFleetRoleTier",
-      "name": "matchesFleetRoleTier",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
-      "line": 66,
-      "hash": "6b79b65cedce",
-      "signature": "matchesFleetRoleTier(sim: FleetSimFilterable,filterRoleTier: FleetRoleTierFilter)"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#matchesFleetSearchQuery",
-      "name": "matchesFleetSearchQuery",
-      "kind": "fp-function",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts",
-      "line": 89,
-      "hash": "8edb7dceae2b",
-      "signature": "matchesFleetSearchQuery(sim: FleetSimFilterable,searchQuery: string)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp-fleet/utils/filterFleetSims.fp.ts#filterFleetSims",
@@ -143217,7 +143277,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
-      "line": 27,
+      "line": 37,
       "hash": "d53e9b1a9d06",
       "signature": "useWhatsAppPairing(account: WhatsAppFleetAccount | null,onClose: () => void,onPaired?: () => void)"
     },
@@ -167073,6 +167133,14 @@
       "similarity": 1
     },
     {
+      "symbolA": "Aegis-Sterling:Aegis-Sterling/engines/llm-mesh/llmMesh.constants.ts#LLM_PROVIDERS",
+      "symbolB": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/linda-core/imported/src/intelligence/MultiModelLLMGateway.ts#LLM_PROVIDERS",
+      "repoA": "Aegis-Sterling",
+      "repoB": "White-Caves-Server",
+      "reason": "ast-overlap",
+      "similarity": 1
+    },
+    {
       "symbolA": "Aegis-Sterling:Aegis-Sterling/engines/orchestrator/staleLockCleaner.fp.ts#isPidAlive",
       "symbolB": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/chromiumLockHygiene.fp.ts#isPidAlive",
       "repoA": "Aegis-Sterling",
@@ -168947,14 +169015,6 @@
     {
       "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part3_chunks/part3.c1.ts#SERVICES_SEED_PART_3_CHUNK_1",
       "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part3_chunks/part3.c1.ts#SERVICES_SEED_PART_3_CHUNK_1",
-      "repoA": "White-Caves-Server",
-      "repoB": "White-Caves-Server",
-      "reason": "ast-overlap",
-      "similarity": 1
-    },
-    {
-      "symbolA": "White-Caves-Server:White-Caves-Server/server/data/seedData/services_seed/part3_chunks/part3.c2.ts#SERVICES_SEED_PART_3_CHUNK_2",
-      "symbolB": "White-Caves-Server:White-Caves-Server/server/data/servicesSeed/part3_chunks/part3.c2.ts#SERVICES_SEED_PART_3_CHUNK_2",
       "repoA": "White-Caves-Server",
       "repoB": "White-Caves-Server",
       "reason": "ast-overlap",

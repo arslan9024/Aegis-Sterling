@@ -13,6 +13,7 @@ const allFiles = collectSourceFiles(GOVERNED_FRONTEND_DIRS);
 const consumerSearchFiles = collectSourceFiles([
   ...GOVERNED_FRONTEND_DIRS,
   path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'portals', 'md', 'aicc'),
+  path.join(MONOREPO_ROOT, 'White-Caves-Frontend', 'src', 'pages'),
 ]);
 const nonTestFiles = allFiles.filter(
   f =>

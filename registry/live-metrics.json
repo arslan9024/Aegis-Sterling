@@ -1,10 +1,10 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-22T10:29:19.423Z",
+  "generatedAt": "2026-12-22T14:50:56.036Z",
   "actors": {
-    "totalAiAgents": 1683,
+    "totalAiAgents": 1684,
     "aegisEngineeringDirectors": 12,
-    "aegisEngineeringSubagents": 133,
+    "aegisEngineeringSubagents": 134,
     "zoeBusinessAssistants": 1538,
     "floorBreakdown": {
       "Floor 00": 0,
@@ -30,11 +30,11 @@
     "unlinkedActions": 0
   },
   "codebase": {
-    "totalSymbols": 16645,
-    "totalFiles": 6935,
-    "oopServices": 805,
-    "fpModules": 1699,
-    "reactComponents": 2446,
+    "totalSymbols": 16651,
+    "totalFiles": 6937,
+    "oopServices": 806,
+    "fpModules": 1700,
+    "reactComponents": 2444,
     "apiRoutes": 275,
     "prismaModels": 143,
     "collisions": 250
