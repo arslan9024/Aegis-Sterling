@@ -112,4 +112,16 @@ export const DAILY_CHORE_TEAM_LEADERS: readonly DailyChoreTeamLeader[] = [
     ],
     teamMembers: [],
   },
+  {
+    id: 'chore-lead-kent',
+    name: '@Kent',
+    fullName: 'Kent Beck',
+    anchor: 'AEGIS_DAILY_OPS',
+    scope: 'Daily error handling, resilience, and fault-boundary chores (collaborating with @Beck on unit testing).',
+    dailyChores: [
+      'Audit silent catches, unhandled promise rejections, and error-boundary coverage across Server and Frontend.',
+      'Collaborate with @Beck (Testing/Vitest) to enforce Smalltalk/xUnit-style Given / When / Then structure on every error-path and unit test.',
+    ],
+    teamMembers: [],
+  },
 ];
