@@ -9,7 +9,8 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { auditAtomicBarrelFolder } from '../../protocols/wilkes12Way/atomicFolderBarrel.protocol.ts';
 
-export { auditAtomicBarrelFolder };
+import { auditSinglePurposeFiles } from './singlePurposeGate.fp.ts';
+export { auditSinglePurposeFiles };
 
 const MAX_LINES = 350;
 const IGNORE_DIRS = new Set([
@@ -226,6 +227,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
           totalOversized++;
           console.error(`❌ [AEG-042] ${path.relative(target, file)} (${lines} lines > ${MAX_LINES})`);
         }
+      }
+      const spViolations = auditSinglePurposeFiles(changed);
+      for (const v of spViolations) {
+        console.warn(`⚠️ [AEG-042 Single-Purpose] ${path.relative(target, v.file)}: ${v.detail}`);
       }
     }
     console.log(`⚡ [AEGIS Limits --changed] Repos: ${targets.length} | Changed Files: ${totalFiles} | Oversized (>350 lines): ${totalOversized}`);
