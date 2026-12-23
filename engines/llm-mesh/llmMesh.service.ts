@@ -7,12 +7,12 @@ import path from 'node:path';
 import {
   DEFAULT_REQUEST_TIMEOUT_MS,
   SECRETS_ENV_FILENAME,
-} from './llmMesh.constants.ts';
+} from './llmMesh.constants';
 import {
   buildOpenAiCompatibleRequest,
   normalizeLlmResponse,
   selectProviderForTask,
-} from './llmMesh.fp.ts';
+} from './llmMesh.fp';
 import type {
   LlmCompletionOptions,
   LlmMeshResult,

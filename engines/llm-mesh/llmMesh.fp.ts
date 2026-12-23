@@ -8,7 +8,7 @@ import {
   DEFAULT_TEMPERATURE,
   LLM_PROVIDERS,
   TASK_PROVIDER_PRIORITY,
-} from './llmMesh.constants.ts';
+} from './llmMesh.constants';
 import type {
   LlmChatMessage,
   LlmMeshResult,
