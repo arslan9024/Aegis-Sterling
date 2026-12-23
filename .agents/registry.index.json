@@ -1,24 +1,24 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-22T20:54:27.708Z",
-    "totalIndexed": 21606,
+    "generatedAt": "2026-12-22T21:21:32.942Z",
+    "totalIndexed": 21522,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 7028,
-      "FE": 14165,
+      "SRV": 7020,
+      "FE": 14089,
       "WEB": 413,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 12528,
+      "OBJ": 12447,
       "ACT": 503,
       "CMP": 2330,
       "API": 712,
       "OOP": 794,
-      "FP": 4739
+      "FP": 4736
     },
     "nextSeq": {
       "FE-ACT-00": 69,
@@ -62,13 +62,13 @@
       "FE-FP-11": 251,
       "FE-FP-12": 153,
       "FE-FP-13": 36,
-      "FE-OBJ-00": 2660,
-      "FE-OBJ-01": 73,
+      "FE-OBJ-00": 2664,
+      "FE-OBJ-01": 74,
       "FE-OBJ-02": 92,
       "FE-OBJ-03": 70,
       "FE-OBJ-04": 43,
       "FE-OBJ-05": 551,
-      "FE-OBJ-06": 2283,
+      "FE-OBJ-06": 2293,
       "FE-OBJ-07": 796,
       "FE-OBJ-08": 61,
       "FE-OBJ-09": 359,
@@ -184,180 +184,6 @@
     },
     "duplicateHashes": [
       {
-        "hash": "cc3508fc8b61",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-10-157",
-          "FE-OBJ-10-165",
-          "FE-OBJ-10-181",
-          "FE-OBJ-11-110",
-          "FE-OBJ-11-132",
-          "FE-OBJ-11-139",
-          "FE-OBJ-11-151",
-          "FE-OBJ-11-159",
-          "FE-OBJ-11-169",
-          "FE-OBJ-11-200",
-          "FE-OBJ-11-209",
-          "FE-OBJ-11-226",
-          "FE-OBJ-11-237",
-          "FE-OBJ-11-261",
-          "FE-OBJ-11-300",
-          "FE-OBJ-11-428"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts"
-        ]
-      },
-      {
-        "hash": "fb814b8cf2ad",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-10-146",
-          "FE-OBJ-10-150",
-          "FE-OBJ-10-155",
-          "FE-OBJ-10-187",
-          "FE-OBJ-10-191",
-          "FE-OBJ-10-194",
-          "FE-OBJ-10-197",
-          "FE-OBJ-10-202",
-          "FE-OBJ-10-208",
-          "FE-OBJ-11-437"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/finance/ArabicRTLInvoiceWidget/ArabicRTLInvoiceWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/CryptoPaymentWidget/CryptoPaymentWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceAlertsWidget/FinanceAlertsWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceI18NWidget/FinanceI18NWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceRBACWidget/FinanceRBACWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/IndustryBenchmarkWidget/IndustryBenchmarkWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/InsurancePremiumWidget/InsurancePremiumWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/InteractiveChartsWidget/InteractiveChartsWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/MobileFinanceWidget/MobileFinanceWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/ZakatCalculatorWidget/ZakatCalculatorWidget.style.ts"
-        ]
-      },
-      {
-        "hash": "fb64a78b8562",
-        "kind": "OBJ",
-        "ids": [
-          "SRV-OBJ-00-076",
-          "SRV-OBJ-00-088",
-          "SRV-OBJ-00-121",
-          "SRV-OBJ-00-533",
-          "SRV-OBJ-01-002",
-          "SRV-OBJ-05-066",
-          "SRV-OBJ-06-053",
-          "SRV-OBJ-06-066",
-          "SRV-OBJ-11-016"
-        ],
-        "files": [
-          "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
-          "White-Caves-Server/server/controllers/auth/authCommon.ts",
-          "White-Caves-Server/server/controllers/clients/clientCommon.ts",
-          "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
-          "White-Caves-Server/server/controllers/leads/leadCommon.ts",
-          "White-Caves-Server/server/controllers/orchestration/orchestrationTypes.ts",
-          "White-Caves-Server/server/controllers/shared/routeParams.fp.ts",
-          "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
-          "White-Caves-Server/server/controllers/users/userCommon.ts"
-        ]
-      },
-      {
-        "hash": "6487f7bdbbcb",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-00-660",
-          "FE-OBJ-00-678",
-          "FE-OBJ-00-701",
-          "FE-OBJ-06-1510",
-          "FE-OBJ-06-1521",
-          "FE-OBJ-06-1553",
-          "FE-OBJ-06-1579",
-          "FE-OBJ-06-1589"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-          "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-          "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-          "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-          "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-          "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-          "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-          "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts"
-        ]
-      },
-      {
-        "hash": "7af7b7be0730",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1147",
-          "FE-OBJ-06-379",
-          "FE-OBJ-06-440",
-          "FE-OBJ-06-524",
-          "FE-OBJ-06-562",
-          "FE-OBJ-12-249"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CustomerManager/CustomerManager.i18n.ts",
-          "White-Caves-Frontend/src/components/crm/DealManager/DealManager.i18n.ts",
-          "White-Caves-Frontend/src/components/crm/DocumentManager/DocumentManager.i18n.ts",
-          "White-Caves-Frontend/src/components/crm/EmployeeManager/EmployeeManager.i18n.ts",
-          "White-Caves-Frontend/src/components/crm/Leaderboard/Leaderboard.i18n.ts",
-          "White-Caves-Frontend/src/components/crm/TaskManager/TaskManager.i18n.ts"
-        ]
-      },
-      {
-        "hash": "012b4abfc065",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-00-659",
-          "FE-OBJ-06-1509",
-          "FE-OBJ-06-1520",
-          "FE-OBJ-06-1588",
-          "FE-OBJ-11-416"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-          "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-          "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-          "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-          "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts"
-        ]
-      },
-      {
-        "hash": "038ad31e8b3c",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1277",
-          "FE-OBJ-06-1440",
-          "FE-OBJ-07-182",
-          "FE-OBJ-07-203",
-          "FE-OBJ-10-050"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
-        ]
-      },
-      {
         "hash": "15d7973bf545",
         "kind": "OBJ",
         "ids": [
@@ -394,24 +220,6 @@
         ]
       },
       {
-        "hash": "1d6bb12d8e63",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-140",
-          "FE-OBJ-11-160",
-          "FE-OBJ-11-170",
-          "FE-OBJ-11-210",
-          "FE-OBJ-11-227"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts"
-        ]
-      },
-      {
         "hash": "1daebb79c77a",
         "kind": "OBJ",
         "ids": [
@@ -427,24 +235,6 @@
           "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
           "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
           "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts"
-        ]
-      },
-      {
-        "hash": "2e09080c1b33",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1279",
-          "FE-OBJ-06-1442",
-          "FE-OBJ-07-184",
-          "FE-OBJ-07-205",
-          "FE-OBJ-10-052"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
         ]
       },
       {
@@ -502,24 +292,6 @@
         ]
       },
       {
-        "hash": "448a91a64e73",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1278",
-          "FE-OBJ-06-1441",
-          "FE-OBJ-07-183",
-          "FE-OBJ-07-204",
-          "FE-OBJ-10-051"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
-        ]
-      },
-      {
         "hash": "5cfe6267c567",
         "kind": "OBJ",
         "ids": [
@@ -553,42 +325,6 @@
           "White-Caves-Server/server/services/whatsapp/linda-core/imported/src/linking/DeviceRecoveryManager.ts",
           "White-Caves-Server/server/services/whatsapp/linda-core/imported/src/services/MessagePersistenceService.ts",
           "White-Caves-Server/server/services/whatsapp/linda-core/imported/src/whatsapp/ReactionMemoryStore.ts"
-        ]
-      },
-      {
-        "hash": "7ccf428b6992",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1280",
-          "FE-OBJ-06-1443",
-          "FE-OBJ-07-185",
-          "FE-OBJ-07-206",
-          "FE-OBJ-10-053"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
-        ]
-      },
-      {
-        "hash": "80b0ea193b26",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-111",
-          "FE-OBJ-11-152",
-          "FE-OBJ-11-201",
-          "FE-OBJ-11-238",
-          "FE-OBJ-11-262"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts"
         ]
       },
       {
@@ -646,39 +382,21 @@
         ]
       },
       {
-        "hash": "98e43e44fd10",
+        "hash": "9515c5b2c4c7",
         "kind": "OBJ",
         "ids": [
-          "FE-OBJ-06-1276",
-          "FE-OBJ-06-1439",
-          "FE-OBJ-07-181",
-          "FE-OBJ-07-202",
-          "FE-OBJ-10-049"
+          "FE-OBJ-11-111",
+          "FE-OBJ-11-152",
+          "FE-OBJ-11-201",
+          "FE-OBJ-11-238",
+          "FE-OBJ-11-262"
         ],
         "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
-        ]
-      },
-      {
-        "hash": "9ef2aa04bf0f",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1275",
-          "FE-OBJ-06-1438",
-          "FE-OBJ-07-180",
-          "FE-OBJ-07-201",
-          "FE-OBJ-10-048"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
+          "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts"
         ]
       },
       {
@@ -718,21 +436,21 @@
         ]
       },
       {
-        "hash": "df100ca750dc",
+        "hash": "defe707ef748",
         "kind": "OBJ",
         "ids": [
-          "FE-OBJ-06-1274",
-          "FE-OBJ-06-1437",
-          "FE-OBJ-07-179",
-          "FE-OBJ-07-200",
-          "FE-OBJ-10-047"
+          "FE-OBJ-11-140",
+          "FE-OBJ-11-160",
+          "FE-OBJ-11-170",
+          "FE-OBJ-11-210",
+          "FE-OBJ-11-227"
         ],
         "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
+          "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts"
         ]
       },
       {
@@ -831,22 +549,6 @@
           "White-Caves-Frontend/src/components/crm/HenryDocumentStudio/passportScanner/styles.ts",
           "White-Caves-Frontend/src/components/crm/HenryDocumentStudio/tenancyJourney/TenancyJourney.styles.ts",
           "White-Caves-Frontend/src/components/crm/HenryDocumentStudio/titleDeedScanner/TitleDeedScanner.styles.ts"
-        ]
-      },
-      {
-        "hash": "7d7a37b17066",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1444",
-          "FE-OBJ-07-186",
-          "FE-OBJ-07-207",
-          "FE-OBJ-10-054"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
-          "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
         ]
       },
       {
@@ -1510,7 +1212,7 @@
         ]
       },
       {
-        "hash": "5ba9503a748e",
+        "hash": "5e89132a56be",
         "kind": "OBJ",
         "ids": [
           "FE-OBJ-11-161",
@@ -3074,18 +2776,6 @@
         ]
       },
       {
-        "hash": "037d492507ef",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-10-158",
-          "FE-OBJ-11-429"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts"
-        ]
-      },
-      {
         "hash": "049cfb45a5f0",
         "kind": "OBJ",
         "ids": [
@@ -3770,18 +3460,6 @@
         ]
       },
       {
-        "hash": "29d5307d79d7",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-10-173",
-          "FE-OBJ-11-133"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEngineProductionReleaseGateWidget/FinanceEngineProductionReleaseGateWidget.style.ts"
-        ]
-      },
-      {
         "hash": "2b21c0a0c6a5",
         "kind": "FP",
         "ids": [
@@ -3878,18 +3556,6 @@
         ]
       },
       {
-        "hash": "327c2e4ce044",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1445",
-          "FE-OBJ-10-055"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
-        ]
-      },
-      {
         "hash": "335510b84a43",
         "kind": "OBJ",
         "ids": [
@@ -3899,6 +3565,18 @@
         "files": [
           "White-Caves-Frontend/src/components/ui/advancedUI.types.ts",
           "White-Caves-Frontend/src/context/ToastContext.tsx"
+        ]
+      },
+      {
+        "hash": "346c1954afda",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-10-166",
+          "FE-OBJ-10-182"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
+          "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts"
         ]
       },
       {
@@ -4166,18 +3844,6 @@
         ]
       },
       {
-        "hash": "43b116f13fda",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-117",
-          "FE-OBJ-11-157"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts"
-        ]
-      },
-      {
         "hash": "440f162f991d",
         "kind": "OBJ",
         "ids": [
@@ -4211,18 +3877,6 @@
         "files": [
           "White-Caves-Server/server/services/whatsapp/fleetBootPolicy.fp.ts",
           "White-Caves-Server/server/services/whatsapp/sessionRecovery.constants.ts"
-        ]
-      },
-      {
-        "hash": "45d952cc52d6",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-153",
-          "FE-OBJ-11-202"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts"
         ]
       },
       {
@@ -4430,6 +4084,18 @@
         ]
       },
       {
+        "hash": "5037f57146dd",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-11-143",
+          "FE-OBJ-11-230"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts"
+        ]
+      },
+      {
         "hash": "50694b24e414",
         "kind": "FP",
         "ids": [
@@ -4511,18 +4177,6 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/CustomerManager/CustomerManager.data.ts",
           "White-Caves-Server/server/components/crm/CustomerManager/CustomerManager.data.ts"
-        ]
-      },
-      {
-        "hash": "53390480cfc1",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-00-858",
-          "FE-FP-00-894"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/utils/permissions.helpers.ts",
-          "White-Caves-Frontend/src/utils/roleHelpers.ts"
         ]
       },
       {
@@ -4994,18 +4648,6 @@
         ]
       },
       {
-        "hash": "65a90e8e928f",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-204",
-          "FE-OBJ-11-264"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts"
-        ]
-      },
-      {
         "hash": "65ece22740a0",
         "kind": "OBJ",
         "ids": [
@@ -5015,18 +4657,6 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/TaskManager/TaskManager.tasks2.data.ts",
           "White-Caves-Server/server/components/crm/TaskManager/TaskManager.tasks2.data.ts"
-        ]
-      },
-      {
-        "hash": "661864f8aa6a",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-10-166",
-          "FE-OBJ-10-182"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
-          "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts"
         ]
       },
       {
@@ -5270,18 +4900,6 @@
         ]
       },
       {
-        "hash": "747db01ce65a",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-143",
-          "FE-OBJ-11-230"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts"
-        ]
-      },
-      {
         "hash": "759deed6c24d",
         "kind": "FP",
         "ids": [
@@ -5339,18 +4957,6 @@
         "files": [
           "White-Caves-Server/server/services/nina/ninaFleetPacing.fp.ts",
           "White-Caves-Server/server/services/whatsapp/fleetLockHygieneIo.service.ts"
-        ]
-      },
-      {
-        "hash": "78733a38bdfc",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1446",
-          "FE-OBJ-10-056"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
-          "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts"
         ]
       },
       {
@@ -5534,6 +5140,18 @@
         ]
       },
       {
+        "hash": "84933ccd8686",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-11-117",
+          "FE-OBJ-11-157"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts"
+        ]
+      },
+      {
         "hash": "84d5b082f342",
         "kind": "OBJ",
         "ids": [
@@ -5639,18 +5257,6 @@
         "files": [
           "White-Caves-Server/server/controllers/auth/authCommon.ts",
           "White-Caves-Server/server/controllers/clients/clientCommon.ts"
-        ]
-      },
-      {
-        "hash": "899542d0465c",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-00-739",
-          "FE-OBJ-06-1550"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/documents/TitleDeedVerificationPortal/styles/TitleDeedVerificationPortal.style.ts",
-          "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts"
         ]
       },
       {
@@ -5918,18 +5524,6 @@
         ]
       },
       {
-        "hash": "96583881b3bd",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-03-013",
-          "FE-FP-03-014"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/utils/permissions.helpers.ts",
-          "White-Caves-Frontend/src/utils/roleHelpers.ts"
-        ]
-      },
-      {
         "hash": "9698a103d85c",
         "kind": "OBJ",
         "ids": [
@@ -6050,6 +5644,18 @@
         ]
       },
       {
+        "hash": "9d2dac55e792",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-10-158",
+          "FE-OBJ-11-429"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
+          "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts"
+        ]
+      },
+      {
         "hash": "9e277aa1ab93",
         "kind": "FP",
         "ids": [
@@ -6095,6 +5701,18 @@
         "files": [
           "White-Caves-Frontend/src/portals/md/aicc/sanctum-data/jobResponsibilities.data.ts",
           "White-Caves-Server/server/agents/registry/sanctumJobResponsibilities.ts"
+        ]
+      },
+      {
+        "hash": "a18f4039af29",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-11-158",
+          "FE-OBJ-11-307"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts"
         ]
       },
       {
@@ -6299,18 +5917,6 @@
         "files": [
           "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
           "White-Caves-Frontend/src/components/finance/FinanceEngineProductionReleaseGateWidget/FinanceEngineProductionReleaseGateWidget.style.ts"
-        ]
-      },
-      {
-        "hash": "ab22ecf0bf74",
-        "kind": "FP",
-        "ids": [
-          "FE-FP-01-003",
-          "FE-FP-01-004"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/utils/permissions.helpers.ts",
-          "White-Caves-Frontend/src/utils/roleHelpers.ts"
         ]
       },
       {
@@ -6710,6 +6316,18 @@
         ]
       },
       {
+        "hash": "bc795fa2e29d",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-11-153",
+          "FE-OBJ-11-202"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts"
+        ]
+      },
+      {
         "hash": "bc82458c015c",
         "kind": "FP",
         "ids": [
@@ -6803,18 +6421,6 @@
         "files": [
           "White-Caves-Server/server/config/uaeTaxFees.ts",
           "White-Caves-Server/shared/domain/ftaVat.fp.ts"
-        ]
-      },
-      {
-        "hash": "bf8467e3610a",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-11-158",
-          "FE-OBJ-11-307"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts"
         ]
       },
       {
@@ -8147,6 +7753,18 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/lindaCampaignDryRun.fp.ts",
           "White-Caves-Server/server/services/whatsapp/fleet/fleetPacingProbation.fp.ts"
+        ]
+      },
+      {
+        "hash": "fe5a530a6683",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-11-204",
+          "FE-OBJ-11-264"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
+          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts"
         ]
       },
       {
@@ -42523,7 +42141,7 @@
       "n": "isGeneralUser",
       "p": "White-Caves-Frontend/src/utils/roleHelpers.ts",
       "h": "53390480cfc1",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-00-895",
@@ -43613,7 +43231,7 @@
       "n": "isCustomer",
       "p": "White-Caves-Frontend/src/utils/roleHelpers.ts",
       "h": "ab22ecf0bf74",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-02-001",
@@ -44083,7 +43701,7 @@
       "n": "isStaff",
       "p": "White-Caves-Frontend/src/utils/roleHelpers.ts",
       "h": "96583881b3bd",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-FP-04-001",
@@ -77522,7 +77140,7 @@
       "f": 0,
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/hero/heroWidget.shared.style.ts",
-      "h": "4a8a43ec39be",
+      "h": "6e97838d5f68",
       "s": 1
     },
     {
@@ -77532,7 +77150,7 @@
       "f": 0,
       "n": "InfoGrid",
       "p": "White-Caves-Frontend/src/components/hero/heroWidget.shared.style.ts",
-      "h": "cbe4ddcb674b",
+      "h": "06990192fd20",
       "s": 1
     },
     {
@@ -77542,7 +77160,7 @@
       "f": 0,
       "n": "InfoCard",
       "p": "White-Caves-Frontend/src/components/hero/heroWidget.shared.style.ts",
-      "h": "64773e541ec9",
+      "h": "cd6c4bf32e76",
       "s": 1
     },
     {
@@ -77553,6 +77171,46 @@
       "n": "SidePanel",
       "p": "White-Caves-Frontend/src/components/InteractiveMap.styles.ts",
       "h": "e6dc2ab5d406",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2660",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WidgetContainer",
+      "p": "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts",
+      "h": "62ccd229704a",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2661",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WidgetContainerCompact",
+      "p": "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts",
+      "h": "732c99ea291d",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2662",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WidgetRoot",
+      "p": "White-Caves-Frontend/src/components/shared/widgetPrimitives.style.ts",
+      "h": "bf67191b0719",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2663",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WidgetTitle",
+      "p": "White-Caves-Frontend/src/components/shared/widgetPrimitives.style.ts",
+      "h": "ecf154e5c980",
       "s": 1
     },
     {
@@ -81483,7 +81141,7 @@
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
       "h": "012b4abfc065",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-00-660",
@@ -81493,7 +81151,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-00-661",
@@ -81502,7 +81160,7 @@
       "f": 0,
       "n": "FilterBar",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "1fb71fad82b9",
+      "h": "5bad6b9d6a20",
       "s": 1
     },
     {
@@ -81512,7 +81170,7 @@
       "f": 0,
       "n": "FilterPill",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "59afdd9332d1",
+      "h": "e234673c1759",
       "s": 1
     },
     {
@@ -81522,7 +81180,7 @@
       "f": 0,
       "n": "Grid",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "517395f4e6f0",
+      "h": "b92ef7409801",
       "s": 1
     },
     {
@@ -81532,7 +81190,7 @@
       "f": 0,
       "n": "Card",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "9f5be4d1c645",
+      "h": "215c40bfc299",
       "s": 1
     },
     {
@@ -81542,7 +81200,7 @@
       "f": 0,
       "n": "CardTitle",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "d4fd2a9b177c",
+      "h": "fa016ac8a94a",
       "s": 1
     },
     {
@@ -81552,7 +81210,7 @@
       "f": 0,
       "n": "CardMeta",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "21dd6d1f5cac",
+      "h": "9f707bcf690c",
       "s": 1
     },
     {
@@ -81562,7 +81220,7 @@
       "f": 0,
       "n": "PopularTag",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "74b92467888a",
+      "h": "a568a27ddab0",
       "s": 1
     },
     {
@@ -81572,7 +81230,7 @@
       "f": 0,
       "n": "UseBtn",
       "p": "White-Caves-Frontend/src/components/documents/ContractTemplateLibrary/styles/ContractTemplateLibrary.style.ts",
-      "h": "5bc6cc0ef8fc",
+      "h": "72ebb4f7b21f",
       "s": 1
     },
     {
@@ -81662,7 +81320,7 @@
       "f": 0,
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "47c33dd4c0e5",
+      "h": "e048e92826e7",
       "s": 1
     },
     {
@@ -81673,7 +81331,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-00-679",
@@ -81682,7 +81340,7 @@
       "f": 0,
       "n": "OptionRow",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "83577168661f",
+      "h": "609cd2d06bea",
       "s": 1
     },
     {
@@ -81692,7 +81350,7 @@
       "f": 0,
       "n": "OptionLabel",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "c7e687b2ee94",
+      "h": "25b91d3e6f31",
       "s": 1
     },
     {
@@ -81702,7 +81360,7 @@
       "f": 0,
       "n": "Select",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "13f578103286",
+      "h": "950cbef70c4f",
       "s": 1
     },
     {
@@ -81712,7 +81370,7 @@
       "f": 0,
       "n": "Toggle",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "e641806adc06",
+      "h": "372eb4662ef5",
       "s": 1
     },
     {
@@ -81722,7 +81380,7 @@
       "f": 0,
       "n": "GenBtn",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "c3299788bb58",
+      "h": "954a498148a6",
       "s": 1
     },
     {
@@ -81732,7 +81390,7 @@
       "f": 0,
       "n": "LinkBox",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "f0797f69c951",
+      "h": "22fe201800eb",
       "s": 1
     },
     {
@@ -81742,7 +81400,7 @@
       "f": 0,
       "n": "LinkText",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "3d77cfdb6ad1",
+      "h": "9cffa6553901",
       "s": 1
     },
     {
@@ -81752,7 +81410,7 @@
       "f": 0,
       "n": "CopyBtn",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "b47baa91b326",
+      "h": "35e090233b33",
       "s": 1
     },
     {
@@ -81762,7 +81420,7 @@
       "f": 0,
       "n": "PinBox",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "b700ba4da524",
+      "h": "b95499a27270",
       "s": 1
     },
     {
@@ -81772,7 +81430,7 @@
       "f": 0,
       "n": "PinCode",
       "p": "White-Caves-Frontend/src/components/documents/DocumentShareLinkGenerator/styles/DocumentShareLinkGenerator.style.ts",
-      "h": "8cbc86e6b6cc",
+      "h": "a3f425102fe0",
       "s": 1
     },
     {
@@ -81892,7 +81550,7 @@
       "f": 0,
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "d70793723650",
+      "h": "fda4ef040a31",
       "s": 1
     },
     {
@@ -81903,7 +81561,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-00-702",
@@ -81912,7 +81570,7 @@
       "f": 0,
       "n": "ModeBar",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "b8e34aa6dbf1",
+      "h": "7aa6760056f3",
       "s": 1
     },
     {
@@ -81922,7 +81580,7 @@
       "f": 0,
       "n": "ModeBtn",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "0918c15e2baa",
+      "h": "769d2a652bbe",
       "s": 1
     },
     {
@@ -81932,7 +81590,7 @@
       "f": 0,
       "n": "Canvas",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "fb40dab386f4",
+      "h": "43d08f33237a",
       "s": 1
     },
     {
@@ -81942,7 +81600,7 @@
       "f": 0,
       "n": "TypeInput",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "8183ed4dd4c4",
+      "h": "ce78c9184986",
       "s": 1
     },
     {
@@ -81952,7 +81610,7 @@
       "f": 0,
       "n": "ActionRow",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "4b818530bf33",
+      "h": "7859847b3490",
       "s": 1
     },
     {
@@ -81962,7 +81620,7 @@
       "f": 0,
       "n": "ClearBtn",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "4ce50f2967be",
+      "h": "a7c93e4beee8",
       "s": 1
     },
     {
@@ -81972,7 +81630,7 @@
       "f": 0,
       "n": "SaveBtn",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "e12649eb486e",
+      "h": "4e4f2fe8bb6b",
       "s": 1
     },
     {
@@ -81982,7 +81640,7 @@
       "f": 0,
       "n": "SavedBanner",
       "p": "White-Caves-Frontend/src/components/documents/ESignatureCapturepad/styles/ESignatureCapturepad.style.ts",
-      "h": "6e05e5fa9b9c",
+      "h": "cbeee7fb9ffd",
       "s": 1
     },
     {
@@ -85603,6 +85261,16 @@
       "n": "ClientPortalRole",
       "p": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
       "h": "b1ac1c894037",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-01-073",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 1,
+      "n": "SupportedLanguage",
+      "p": "White-Caves-Frontend/src/shared/i18n.types.ts",
+      "h": "7af7b7be0730",
       "s": 1
     },
     {
@@ -95743,7 +95411,7 @@
       "n": "SupportedLanguage",
       "p": "White-Caves-Frontend/src/components/crm/TaskManager/TaskManager.i18n.ts",
       "h": "7af7b7be0730",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1148",
@@ -97143,7 +96811,7 @@
       "n": "RED",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "df100ca750dc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1275",
@@ -97153,7 +96821,7 @@
       "n": "WHITE",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "9ef2aa04bf0f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1276",
@@ -97163,7 +96831,7 @@
       "n": "SLATE",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "98e43e44fd10",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1277",
@@ -97173,7 +96841,7 @@
       "n": "BORDER",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "038ad31e8b3c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1278",
@@ -97183,7 +96851,7 @@
       "n": "CARD_BG",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "448a91a64e73",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1279",
@@ -97193,7 +96861,7 @@
       "n": "TEXT_MUTED",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "2e09080c1b33",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-128",
@@ -97213,7 +96881,7 @@
       "n": "GREEN",
       "p": "White-Caves-Frontend/src/components/crm/documentGeneration/constants.ts",
       "h": "7ccf428b6992",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1281",
@@ -98933,7 +98601,7 @@
       "n": "RED",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "df100ca750dc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1438",
@@ -98943,7 +98611,7 @@
       "n": "WHITE",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "9ef2aa04bf0f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1439",
@@ -98953,7 +98621,7 @@
       "n": "SLATE",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "98e43e44fd10",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-144",
@@ -98973,7 +98641,7 @@
       "n": "BORDER",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "038ad31e8b3c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1441",
@@ -98983,7 +98651,7 @@
       "n": "CARD_BG",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "448a91a64e73",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1442",
@@ -98993,7 +98661,7 @@
       "n": "TEXT_MUTED",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "2e09080c1b33",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1443",
@@ -99003,7 +98671,7 @@
       "n": "GREEN",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "7ccf428b6992",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1444",
@@ -99013,7 +98681,7 @@
       "n": "ORANGE",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "7d7a37b17066",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1445",
@@ -99023,7 +98691,7 @@
       "n": "BLUE",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "327c2e4ce044",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1446",
@@ -99033,7 +98701,7 @@
       "n": "PURPLE",
       "p": "White-Caves-Frontend/src/components/crm/viewingScheduler.data.ts",
       "h": "78733a38bdfc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1447",
@@ -99723,7 +99391,7 @@
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
       "h": "012b4abfc065",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-151",
@@ -99743,7 +99411,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1511",
@@ -99752,7 +99420,7 @@
       "f": 6,
       "n": "StepList",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "13effa987600",
+      "h": "fea57e4c4c76",
       "s": 1
     },
     {
@@ -99762,7 +99430,7 @@
       "f": 6,
       "n": "Step",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "4daf3ae3dc63",
+      "h": "e7bc397881d1",
       "s": 1
     },
     {
@@ -99772,7 +99440,7 @@
       "f": 6,
       "n": "DayBadge",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "b05051a31f70",
+      "h": "24510818979e",
       "s": 1
     },
     {
@@ -99782,7 +99450,7 @@
       "f": 6,
       "n": "ChannelDot",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "2bc1e0462be1",
+      "h": "06fa6632a0e2",
       "s": 1
     },
     {
@@ -99792,7 +99460,7 @@
       "f": 6,
       "n": "StepText",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "02c72f796c16",
+      "h": "1bfe1c6b31a1",
       "s": 1
     },
     {
@@ -99802,7 +99470,7 @@
       "f": 6,
       "n": "RemoveBtn",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "d67a5288362e",
+      "h": "797ea65a5165",
       "s": 1
     },
     {
@@ -99812,7 +99480,7 @@
       "f": 6,
       "n": "AddBtn",
       "p": "White-Caves-Frontend/src/components/leads/FollowUpSequenceBuilder/styles/FollowUpSequenceBuilder.style.ts",
-      "h": "63559b6e2c4e",
+      "h": "6140c0e8ac08",
       "s": 1
     },
     {
@@ -99853,7 +99521,7 @@
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
       "h": "012b4abfc065",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1521",
@@ -99863,7 +99531,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1522",
@@ -99872,7 +99540,7 @@
       "f": 6,
       "n": "Grid",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-      "h": "fee054345793",
+      "h": "0f30c95cf5fc",
       "s": 1
     },
     {
@@ -99892,7 +99560,7 @@
       "f": 6,
       "n": "CellName",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-      "h": "3da2f61fa65d",
+      "h": "914ef5ab45b4",
       "s": 1
     },
     {
@@ -99902,7 +99570,7 @@
       "f": 6,
       "n": "CellDays",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-      "h": "2095d7c9051c",
+      "h": "31d99f39b698",
       "s": 1
     },
     {
@@ -99912,7 +99580,7 @@
       "f": 6,
       "n": "CellLabel",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-      "h": "544b58cfff39",
+      "h": "0220ea95704b",
       "s": 1
     },
     {
@@ -99922,7 +99590,7 @@
       "f": 6,
       "n": "Legend",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-      "h": "56210c6b6a38",
+      "h": "0126ec97ea46",
       "s": 1
     },
     {
@@ -99932,7 +99600,7 @@
       "f": 6,
       "n": "LegendItem",
       "p": "White-Caves-Frontend/src/components/leads/LeadAgingHeatmap/styles/LeadAgingHeatmap.style.ts",
-      "h": "0f2ea8084a75",
+      "h": "d90615bc02f4",
       "s": 1
     },
     {
@@ -100182,7 +99850,7 @@
       "f": 6,
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "899542d0465c",
+      "h": "83d14bcf9a3d",
       "s": 1
     },
     {
@@ -100192,7 +99860,7 @@
       "f": 6,
       "n": "StepIndicator",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "54b61c27043e",
+      "h": "3a0eae1dc475",
       "s": 1
     },
     {
@@ -100202,7 +99870,7 @@
       "f": 6,
       "n": "StepDot",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "6e3c6470fe33",
+      "h": "193065187178",
       "s": 1
     },
     {
@@ -100213,7 +99881,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1554",
@@ -100222,7 +99890,7 @@
       "f": 6,
       "n": "DropZone",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "b1651194d888",
+      "h": "1536f746c21b",
       "s": 1
     },
     {
@@ -100232,7 +99900,7 @@
       "f": 6,
       "n": "MapRow",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "80299009faab",
+      "h": "6d0114aae596",
       "s": 1
     },
     {
@@ -100242,7 +99910,7 @@
       "f": 6,
       "n": "MapLabel",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "7db5dd908a3f",
+      "h": "3aeb67f64a57",
       "s": 1
     },
     {
@@ -100252,7 +99920,7 @@
       "f": 6,
       "n": "Arrow",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "eaf9363cb314",
+      "h": "4af338c3f336",
       "s": 1
     },
     {
@@ -100262,7 +99930,7 @@
       "f": 6,
       "n": "MapSelect",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "05c0f60d32da",
+      "h": "b8f5e2ff3b29",
       "s": 1
     },
     {
@@ -100272,7 +99940,7 @@
       "f": 6,
       "n": "ImportBtn",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "d4cca6b6bd23",
+      "h": "97450b0c91b8",
       "s": 1
     },
     {
@@ -100292,7 +99960,7 @@
       "f": 6,
       "n": "SuccessBanner",
       "p": "White-Caves-Frontend/src/components/leads/LeadImportCsvWizard/styles/LeadImportCsvWizard.style.ts",
-      "h": "9e6077b1510c",
+      "h": "de04aaa34ed0",
       "s": 1
     },
     {
@@ -100482,7 +100150,7 @@
       "f": 6,
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "26898b798aef",
+      "h": "24143f1c1d75",
       "s": 1
     },
     {
@@ -100493,7 +100161,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-158",
@@ -100512,7 +100180,7 @@
       "f": 6,
       "n": "Row",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "a188cb3b3ea9",
+      "h": "3d82ccb33400",
       "s": 1
     },
     {
@@ -100522,7 +100190,7 @@
       "f": 6,
       "n": "SourceLabel",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "e980024e3016",
+      "h": "fbc5264e16df",
       "s": 1
     },
     {
@@ -100532,7 +100200,7 @@
       "f": 6,
       "n": "Bar",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "5f161bca1de8",
+      "h": "3f3c9527d422",
       "s": 1
     },
     {
@@ -100542,7 +100210,7 @@
       "f": 6,
       "n": "BarTrack",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "441c9058d097",
+      "h": "6981372f53f2",
       "s": 1
     },
     {
@@ -100552,7 +100220,7 @@
       "f": 6,
       "n": "Count",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "7709d5c85394",
+      "h": "81fbf57d502b",
       "s": 1
     },
     {
@@ -100562,7 +100230,7 @@
       "f": 6,
       "n": "Pct",
       "p": "White-Caves-Frontend/src/components/leads/LeadSourceAttributionChart/styles/LeadSourceAttributionChart.style.ts",
-      "h": "8ce304033b11",
+      "h": "698ab4b406ed",
       "s": 1
     },
     {
@@ -100593,7 +100261,7 @@
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
       "h": "012b4abfc065",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1589",
@@ -100603,7 +100271,7 @@
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
       "h": "6487f7bdbbcb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-159",
@@ -100622,7 +100290,7 @@
       "f": 6,
       "n": "GaugeRow",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "07b83f0e5170",
+      "h": "fd8641053b9a",
       "s": 1
     },
     {
@@ -100632,7 +100300,7 @@
       "f": 6,
       "n": "GaugeHeader",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "1b9fccc41fe4",
+      "h": "69487b0a846b",
       "s": 1
     },
     {
@@ -100642,7 +100310,7 @@
       "f": 6,
       "n": "StageName",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "66e04900ba73",
+      "h": "c8d18b1e8cbf",
       "s": 1
     },
     {
@@ -100652,7 +100320,7 @@
       "f": 6,
       "n": "DaysInfo",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "e2cb05f5ac53",
+      "h": "79ed62501282",
       "s": 1
     },
     {
@@ -100662,7 +100330,7 @@
       "f": 6,
       "n": "AvgDays",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "044df588eac8",
+      "h": "9f949d52377c",
       "s": 1
     },
     {
@@ -100672,7 +100340,7 @@
       "f": 6,
       "n": "TargetDays",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "8a996becd960",
+      "h": "d8f61dc6a85e",
       "s": 1
     },
     {
@@ -100682,7 +100350,7 @@
       "f": 6,
       "n": "Track",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "19a534cc4c08",
+      "h": "c74c064481ba",
       "s": 1
     },
     {
@@ -100692,7 +100360,7 @@
       "f": 6,
       "n": "Fill",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "13a0cc7f5df2",
+      "h": "7878d68fe562",
       "s": 1
     },
     {
@@ -100702,7 +100370,7 @@
       "f": 6,
       "n": "Summary",
       "p": "White-Caves-Frontend/src/components/leads/PipelineVelocityGauge/styles/PipelineVelocityGauge.style.ts",
-      "h": "94295a860226",
+      "h": "6f73df33d66a",
       "s": 1
     },
     {
@@ -108236,6 +107904,76 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-06-2283",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "RED",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "df100ca750dc",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2284",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "WHITE",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "9ef2aa04bf0f",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2285",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "SLATE",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "98e43e44fd10",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2286",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "BORDER",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "038ad31e8b3c",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2287",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "CARD_BG",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "448a91a64e73",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2288",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "TEXT_MUTED",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "2e09080c1b33",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2289",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "GREEN",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "7ccf428b6992",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-06-229",
       "r": "FE",
       "k": "OBJ",
@@ -108243,6 +107981,36 @@
       "n": "DocSubItemChip",
       "p": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
       "h": "b0d2a6eb7618",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2290",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "ORANGE",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "7d7a37b17066",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2291",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "BLUE",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "327c2e4ce044",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2292",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "PURPLE",
+      "p": "White-Caves-Frontend/src/components/shared/crmPalette.constants.ts",
+      "h": "78733a38bdfc",
       "s": 1
     },
     {
@@ -109743,7 +109511,7 @@
       "n": "SupportedLanguage",
       "p": "White-Caves-Frontend/src/components/crm/CustomerManager/CustomerManager.i18n.ts",
       "h": "7af7b7be0730",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-380",
@@ -110353,7 +110121,7 @@
       "n": "SupportedLanguage",
       "p": "White-Caves-Frontend/src/components/crm/DealManager/DealManager.i18n.ts",
       "h": "7af7b7be0730",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-441",
@@ -111193,7 +110961,7 @@
       "n": "SupportedLanguage",
       "p": "White-Caves-Frontend/src/components/crm/DocumentManager/DocumentManager.i18n.ts",
       "h": "7af7b7be0730",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-525",
@@ -111573,7 +111341,7 @@
       "n": "SupportedLanguage",
       "p": "White-Caves-Frontend/src/components/crm/EmployeeManager/EmployeeManager.i18n.ts",
       "h": "7af7b7be0730",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-563",
@@ -117733,7 +117501,7 @@
       "n": "RED",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "df100ca750dc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-180",
@@ -117743,7 +117511,7 @@
       "n": "WHITE",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "9ef2aa04bf0f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-181",
@@ -117753,7 +117521,7 @@
       "n": "SLATE",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "98e43e44fd10",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-182",
@@ -117763,7 +117531,7 @@
       "n": "BORDER",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "038ad31e8b3c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-183",
@@ -117773,7 +117541,7 @@
       "n": "CARD_BG",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "448a91a64e73",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-184",
@@ -117783,7 +117551,7 @@
       "n": "TEXT_MUTED",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "2e09080c1b33",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-185",
@@ -117793,7 +117561,7 @@
       "n": "GREEN",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "7ccf428b6992",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-186",
@@ -117803,7 +117571,7 @@
       "n": "ORANGE",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.data.ts",
       "h": "7d7a37b17066",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-187",
@@ -117943,7 +117711,7 @@
       "n": "RED",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "df100ca750dc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-201",
@@ -117953,7 +117721,7 @@
       "n": "WHITE",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "9ef2aa04bf0f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-202",
@@ -117963,7 +117731,7 @@
       "n": "SLATE",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "98e43e44fd10",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-203",
@@ -117973,7 +117741,7 @@
       "n": "BORDER",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "038ad31e8b3c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-204",
@@ -117983,7 +117751,7 @@
       "n": "CARD_BG",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "448a91a64e73",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-205",
@@ -117993,7 +117761,7 @@
       "n": "TEXT_MUTED",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "2e09080c1b33",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-206",
@@ -118003,7 +117771,7 @@
       "n": "GREEN",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "7ccf428b6992",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-207",
@@ -118013,7 +117781,7 @@
       "n": "ORANGE",
       "p": "White-Caves-Frontend/src/components/crm/PropertySearchSidebar.types.ts",
       "h": "7d7a37b17066",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-07-208",
@@ -128543,7 +128311,7 @@
       "n": "RED",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "df100ca750dc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-048",
@@ -128553,7 +128321,7 @@
       "n": "WHITE",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "9ef2aa04bf0f",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-049",
@@ -128563,7 +128331,7 @@
       "n": "SLATE",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "98e43e44fd10",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-050",
@@ -128573,7 +128341,7 @@
       "n": "BORDER",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "038ad31e8b3c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-051",
@@ -128583,7 +128351,7 @@
       "n": "CARD_BG",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "448a91a64e73",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-052",
@@ -128593,7 +128361,7 @@
       "n": "TEXT_MUTED",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "2e09080c1b33",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-053",
@@ -128603,7 +128371,7 @@
       "n": "GREEN",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "7ccf428b6992",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-054",
@@ -128613,7 +128381,7 @@
       "n": "ORANGE",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "7d7a37b17066",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-055",
@@ -128623,7 +128391,7 @@
       "n": "BLUE",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "327c2e4ce044",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-056",
@@ -128633,7 +128401,7 @@
       "n": "PURPLE",
       "p": "White-Caves-Frontend/src/components/crm/CommissionManagementPanel.data.ts",
       "h": "78733a38bdfc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-057",
@@ -129533,7 +129301,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/ArabicRTLInvoiceWidget/ArabicRTLInvoiceWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-147",
@@ -129542,7 +129310,7 @@
       "f": 10,
       "n": "InvoiceBox",
       "p": "White-Caves-Frontend/src/components/finance/ArabicRTLInvoiceWidget/ArabicRTLInvoiceWidget.style.ts",
-      "h": "14916e424f6b",
+      "h": "7623f3661c74",
       "s": 1
     },
     {
@@ -129552,7 +129320,7 @@
       "f": 10,
       "n": "InvoiceTable",
       "p": "White-Caves-Frontend/src/components/finance/ArabicRTLInvoiceWidget/ArabicRTLInvoiceWidget.style.ts",
-      "h": "07f09ed5f4cf",
+      "h": "6362edba840d",
       "s": 1
     },
     {
@@ -129562,7 +129330,7 @@
       "f": 10,
       "n": "TotalRow",
       "p": "White-Caves-Frontend/src/components/finance/ArabicRTLInvoiceWidget/ArabicRTLInvoiceWidget.style.ts",
-      "h": "025f40a083b9",
+      "h": "6393a306c0d1",
       "s": 1
     },
     {
@@ -129573,7 +129341,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/CryptoPaymentWidget/CryptoPaymentWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-151",
@@ -129582,7 +129350,7 @@
       "f": 10,
       "n": "CryptoTable",
       "p": "White-Caves-Frontend/src/components/finance/CryptoPaymentWidget/CryptoPaymentWidget.style.ts",
-      "h": "21b08bed0b00",
+      "h": "d7b7c56acddd",
       "s": 1
     },
     {
@@ -129592,7 +129360,7 @@
       "f": 10,
       "n": "CoinBadge",
       "p": "White-Caves-Frontend/src/components/finance/CryptoPaymentWidget/CryptoPaymentWidget.style.ts",
-      "h": "e68a89672535",
+      "h": "52117d4d2c1f",
       "s": 1
     },
     {
@@ -129623,7 +129391,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceAlertsWidget/FinanceAlertsWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-156",
@@ -129632,7 +129400,7 @@
       "f": 10,
       "n": "AlertCard",
       "p": "White-Caves-Frontend/src/components/finance/FinanceAlertsWidget/FinanceAlertsWidget.style.ts",
-      "h": "45c559557c46",
+      "h": "40ed2628ebf3",
       "s": 1
     },
     {
@@ -129643,7 +129411,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-158",
@@ -129652,7 +129420,7 @@
       "f": 10,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts",
-      "h": "037d492507ef",
+      "h": "9d2dac55e792",
       "s": 1
     },
     {
@@ -129662,7 +129430,7 @@
       "f": 10,
       "n": "StatusBanner",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts",
-      "h": "528698787365",
+      "h": "3a74e63f2c58",
       "s": 1
     },
     {
@@ -129682,7 +129450,7 @@
       "f": 10,
       "n": "MetricCard",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts",
-      "h": "2cf727428dd0",
+      "h": "73e80622f676",
       "s": 1
     },
     {
@@ -129692,7 +129460,7 @@
       "f": 10,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineLedgerBenchmarkWidget/FinanceEngineLedgerBenchmarkWidget.style.ts",
-      "h": "1536b02db43c",
+      "h": "d11a980358fe",
       "s": 1
     },
     {
@@ -129723,7 +129491,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-166",
@@ -129732,7 +129500,7 @@
       "f": 10,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
-      "h": "661864f8aa6a",
+      "h": "346c1954afda",
       "s": 1
     },
     {
@@ -129742,7 +129510,7 @@
       "f": 10,
       "n": "RunButton",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
-      "h": "49c1a2fa1d9c",
+      "h": "e80daae82524",
       "s": 1
     },
     {
@@ -129762,7 +129530,7 @@
       "f": 10,
       "n": "StepItem",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
-      "h": "f2729d3c01f1",
+      "h": "bb7e9e6af8a2",
       "s": 1
     },
     {
@@ -129772,7 +129540,7 @@
       "f": 10,
       "n": "LogsContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEnginePlaywrightE2EWidget/FinanceEnginePlaywrightE2EWidget.style.ts",
-      "h": "806b1903ed63",
+      "h": "6f668509b953",
       "s": 1
     },
     {
@@ -129883,7 +129651,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-182",
@@ -129892,7 +129660,7 @@
       "f": 10,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts",
-      "h": "661864f8aa6a",
+      "h": "346c1954afda",
       "s": 1
     },
     {
@@ -129902,7 +129670,7 @@
       "f": 10,
       "n": "RunButton",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts",
-      "h": "ea7be7d89755",
+      "h": "df19bd152cd5",
       "s": 1
     },
     {
@@ -129922,7 +129690,7 @@
       "f": 10,
       "n": "StepItem",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts",
-      "h": "231fa94085cf",
+      "h": "4b1701e505e1",
       "s": 1
     },
     {
@@ -129932,7 +129700,7 @@
       "f": 10,
       "n": "CoverageCard",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineVitestUnitTestsWidget/FinanceEngineVitestUnitTestsWidget.style.ts",
-      "h": "fc881bad390e",
+      "h": "4226e9279da2",
       "s": 1
     },
     {
@@ -129943,7 +129711,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceI18NWidget/FinanceI18NWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-188",
@@ -129952,7 +129720,7 @@
       "f": 10,
       "n": "MetricsGrid",
       "p": "White-Caves-Frontend/src/components/finance/FinanceI18NWidget/FinanceI18NWidget.style.ts",
-      "h": "93409978e395",
+      "h": "44ac39ff0e35",
       "s": 1
     },
     {
@@ -129962,7 +129730,7 @@
       "f": 10,
       "n": "MetricCard",
       "p": "White-Caves-Frontend/src/components/finance/FinanceI18NWidget/FinanceI18NWidget.style.ts",
-      "h": "941fa1ad5f0e",
+      "h": "bf62c7a826ce",
       "s": 1
     },
     {
@@ -129972,7 +129740,7 @@
       "f": 10,
       "n": "ModuleChip",
       "p": "White-Caves-Frontend/src/components/finance/FinanceI18NWidget/FinanceI18NWidget.style.ts",
-      "h": "61db19bc344b",
+      "h": "f84661163c63",
       "s": 1
     },
     {
@@ -129983,7 +129751,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/IndustryBenchmarkWidget/IndustryBenchmarkWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-192",
@@ -129992,7 +129760,7 @@
       "f": 10,
       "n": "BenchTable",
       "p": "White-Caves-Frontend/src/components/finance/IndustryBenchmarkWidget/IndustryBenchmarkWidget.style.ts",
-      "h": "512285379498",
+      "h": "67b8b451e0fb",
       "s": 1
     },
     {
@@ -130002,7 +129770,7 @@
       "f": 10,
       "n": "StatusBadge",
       "p": "White-Caves-Frontend/src/components/finance/IndustryBenchmarkWidget/IndustryBenchmarkWidget.style.ts",
-      "h": "93daa0a523d3",
+      "h": "f20669b5f26e",
       "s": 1
     },
     {
@@ -130013,7 +129781,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/InsurancePremiumWidget/InsurancePremiumWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-195",
@@ -130022,7 +129790,7 @@
       "f": 10,
       "n": "PolicyTable",
       "p": "White-Caves-Frontend/src/components/finance/InsurancePremiumWidget/InsurancePremiumWidget.style.ts",
-      "h": "22c7affb347b",
+      "h": "5adcabbf9618",
       "s": 1
     },
     {
@@ -130032,7 +129800,7 @@
       "f": 10,
       "n": "StatusBadge",
       "p": "White-Caves-Frontend/src/components/finance/InsurancePremiumWidget/InsurancePremiumWidget.style.ts",
-      "h": "eab888a12da4",
+      "h": "7e1a7cd401f0",
       "s": 1
     },
     {
@@ -130043,7 +129811,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/InteractiveChartsWidget/InteractiveChartsWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-198",
@@ -130052,7 +129820,7 @@
       "f": 10,
       "n": "ChartTabs",
       "p": "White-Caves-Frontend/src/components/finance/InteractiveChartsWidget/InteractiveChartsWidget.style.ts",
-      "h": "82b96bb47a94",
+      "h": "dae056105b29",
       "s": 1
     },
     {
@@ -130062,7 +129830,7 @@
       "f": 10,
       "n": "ChartTab",
       "p": "White-Caves-Frontend/src/components/finance/InteractiveChartsWidget/InteractiveChartsWidget.style.ts",
-      "h": "269288b8f431",
+      "h": "ced96bffe5e3",
       "s": 1
     },
     {
@@ -130072,7 +129840,7 @@
       "f": 10,
       "n": "ChartArea",
       "p": "White-Caves-Frontend/src/components/finance/InteractiveChartsWidget/InteractiveChartsWidget.style.ts",
-      "h": "d776289d67e5",
+      "h": "e4f8e46e2dfb",
       "s": 1
     },
     {
@@ -130082,7 +129850,7 @@
       "f": 10,
       "n": "Bar",
       "p": "White-Caves-Frontend/src/components/finance/InteractiveChartsWidget/InteractiveChartsWidget.style.ts",
-      "h": "a3bac2092536",
+      "h": "b7088ebd9fb2",
       "s": 1
     },
     {
@@ -130093,7 +129861,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/MobileFinanceWidget/MobileFinanceWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-203",
@@ -130102,7 +129870,7 @@
       "f": 10,
       "n": "ActionGrid",
       "p": "White-Caves-Frontend/src/components/finance/MobileFinanceWidget/MobileFinanceWidget.style.ts",
-      "h": "3dfa2ebdc01a",
+      "h": "7969b2695b49",
       "s": 1
     },
     {
@@ -130112,7 +129880,7 @@
       "f": 10,
       "n": "ActionCard",
       "p": "White-Caves-Frontend/src/components/finance/MobileFinanceWidget/MobileFinanceWidget.style.ts",
-      "h": "ac30e20354a0",
+      "h": "8c278d9e3f59",
       "s": 1
     },
     {
@@ -130122,7 +129890,7 @@
       "f": 10,
       "n": "Badge",
       "p": "White-Caves-Frontend/src/components/finance/MobileFinanceWidget/MobileFinanceWidget.style.ts",
-      "h": "5a296332b3d8",
+      "h": "f0ffcd366806",
       "s": 1
     },
     {
@@ -130153,7 +129921,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/ZakatCalculatorWidget/ZakatCalculatorWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-10-209",
@@ -130162,7 +129930,7 @@
       "f": 10,
       "n": "InputGroup",
       "p": "White-Caves-Frontend/src/components/finance/ZakatCalculatorWidget/ZakatCalculatorWidget.style.ts",
-      "h": "3430c91eaf9d",
+      "h": "88e0f300bcf9",
       "s": 1
     },
     {
@@ -130172,7 +129940,7 @@
       "f": 10,
       "n": "ResultCard",
       "p": "White-Caves-Frontend/src/components/finance/ZakatCalculatorWidget/ZakatCalculatorWidget.style.ts",
-      "h": "a6a6af1e3eb4",
+      "h": "91fd4478477f",
       "s": 1
     },
     {
@@ -134533,7 +134301,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-111",
@@ -134542,7 +134310,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "80b0ea193b26",
+      "h": "9515c5b2c4c7",
       "s": 1
     },
     {
@@ -134552,7 +134320,7 @@
       "f": 11,
       "n": "SectionTitle",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "a450ab2cf445",
+      "h": "b8d240fe7bfb",
       "s": 1
     },
     {
@@ -134572,7 +134340,7 @@
       "f": 11,
       "n": "FormGroup",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "b51297db8e5e",
+      "h": "112e56367de1",
       "s": 1
     },
     {
@@ -134582,7 +134350,7 @@
       "f": 11,
       "n": "ToggleGroup",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "ba9531926c48",
+      "h": "7194f8e69278",
       "s": 1
     },
     {
@@ -134592,7 +134360,7 @@
       "f": 11,
       "n": "CheckboxGroup",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "51462003ebdc",
+      "h": "68b3c165bc11",
       "s": 1
     },
     {
@@ -134602,7 +134370,7 @@
       "f": 11,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "43b116f13fda",
+      "h": "84933ccd8686",
       "s": 1
     },
     {
@@ -134612,7 +134380,7 @@
       "f": 11,
       "n": "ResultCard",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "h": "1711129f79be",
+      "h": "524393e72ef3",
       "s": 1
     },
     {
@@ -134753,7 +134521,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-133",
@@ -134762,7 +134530,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
-      "h": "29d5307d79d7",
+      "h": "06127a39e465",
       "s": 1
     },
     {
@@ -134782,7 +134550,7 @@
       "f": 11,
       "n": "ModuleCard",
       "p": "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
-      "h": "3ccc0aad45ef",
+      "h": "7a83c7b18c86",
       "s": 1
     },
     {
@@ -134792,7 +134560,7 @@
       "f": 11,
       "n": "EngineStatus",
       "p": "White-Caves-Frontend/src/components/compliance/ComplianceArchitectureWidget/ComplianceArchitectureWidget.style.ts",
-      "h": "da818119c13c",
+      "h": "54f884e66b13",
       "s": 1
     },
     {
@@ -134823,7 +134591,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-140",
@@ -134832,7 +134600,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-      "h": "1d6bb12d8e63",
+      "h": "defe707ef748",
       "s": 1
     },
     {
@@ -134842,7 +134610,7 @@
       "f": 11,
       "n": "AlertBanner",
       "p": "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-      "h": "1fc030d3f112",
+      "h": "64dfa0238bc4",
       "s": 1
     },
     {
@@ -134862,7 +134630,7 @@
       "f": 11,
       "n": "InfoCard",
       "p": "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-      "h": "747db01ce65a",
+      "h": "5037f57146dd",
       "s": 1
     },
     {
@@ -134882,7 +134650,7 @@
       "f": 11,
       "n": "PhaseCard",
       "p": "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-      "h": "560a2ca0d2d1",
+      "h": "b64881b82aca",
       "s": 1
     },
     {
@@ -134902,7 +134670,7 @@
       "f": 11,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/compliance/DETLicenseMonitorWidget/DETLicenseMonitorWidget.style.ts",
-      "h": "2b81e52c92cc",
+      "h": "fdf851756ba5",
       "s": 1
     },
     {
@@ -134943,7 +134711,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-152",
@@ -134952,7 +134720,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "h": "80b0ea193b26",
+      "h": "9515c5b2c4c7",
       "s": 1
     },
     {
@@ -134962,7 +134730,7 @@
       "f": 11,
       "n": "SectionTitle",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "h": "45d952cc52d6",
+      "h": "bc795fa2e29d",
       "s": 1
     },
     {
@@ -134982,7 +134750,7 @@
       "f": 11,
       "n": "FormGroup",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "h": "f4e8e65afcf7",
+      "h": "888c42ef2c35",
       "s": 1
     },
     {
@@ -134992,7 +134760,7 @@
       "f": 11,
       "n": "ThresholdWarning",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "h": "cdbf3451b3ab",
+      "h": "648646936369",
       "s": 1
     },
     {
@@ -135002,7 +134770,7 @@
       "f": 11,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "h": "43b116f13fda",
+      "h": "84933ccd8686",
       "s": 1
     },
     {
@@ -135012,7 +134780,7 @@
       "f": 11,
       "n": "SuccessCard",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "h": "bf8467e3610a",
+      "h": "a18f4039af29",
       "s": 1
     },
     {
@@ -135023,7 +134791,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-160",
@@ -135032,7 +134800,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-      "h": "1d6bb12d8e63",
+      "h": "defe707ef748",
       "s": 1
     },
     {
@@ -135042,7 +134810,7 @@
       "f": 11,
       "n": "AlertBanner",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-      "h": "5ba9503a748e",
+      "h": "5e89132a56be",
       "s": 1
     },
     {
@@ -135062,7 +134830,7 @@
       "f": 11,
       "n": "InfoCard",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-      "h": "506fad797393",
+      "h": "5955fc45fc2b",
       "s": 1
     },
     {
@@ -135072,7 +134840,7 @@
       "f": 11,
       "n": "DetailGroup",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-      "h": "f79d21833477",
+      "h": "242c1f97a7ee",
       "s": 1
     },
     {
@@ -135092,7 +134860,7 @@
       "f": 11,
       "n": "StatusCard",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-      "h": "a6965b3d6bcb",
+      "h": "7442e4b83c9e",
       "s": 1
     },
     {
@@ -135112,7 +134880,7 @@
       "f": 11,
       "n": "Checklist",
       "p": "White-Caves-Frontend/src/components/compliance/HQEjariRenewalWidget/HQEjariRenewalWidget.style.ts",
-      "h": "5e3d5d4d0f33",
+      "h": "ccf7e103da0f",
       "s": 1
     },
     {
@@ -135123,7 +134891,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-170",
@@ -135132,7 +134900,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-      "h": "1d6bb12d8e63",
+      "h": "defe707ef748",
       "s": 1
     },
     {
@@ -135142,7 +134910,7 @@
       "f": 11,
       "n": "AlertBanner",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-      "h": "5ba9503a748e",
+      "h": "5e89132a56be",
       "s": 1
     },
     {
@@ -135162,7 +134930,7 @@
       "f": 11,
       "n": "InfoCard",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-      "h": "f2d16204a57e",
+      "h": "c357748bde74",
       "s": 1
     },
     {
@@ -135172,7 +134940,7 @@
       "f": 11,
       "n": "InfoRow",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-      "h": "1c06adc981c0",
+      "h": "08235d11200a",
       "s": 1
     },
     {
@@ -135182,7 +134950,7 @@
       "f": 11,
       "n": "StatusBadge",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-      "h": "5c57a7058323",
+      "h": "e9f7a9575960",
       "s": 1
     },
     {
@@ -135202,7 +134970,7 @@
       "f": 11,
       "n": "ActivityList",
       "p": "White-Caves-Frontend/src/components/compliance/ICPEstablishmentCardWidget/ICPEstablishmentCardWidget.style.ts",
-      "h": "49dc08806eb6",
+      "h": "62e4fb07604e",
       "s": 1
     },
     {
@@ -135433,7 +135201,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-201",
@@ -135442,7 +135210,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "h": "80b0ea193b26",
+      "h": "9515c5b2c4c7",
       "s": 1
     },
     {
@@ -135452,7 +135220,7 @@
       "f": 11,
       "n": "SectionTitle",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "h": "45d952cc52d6",
+      "h": "bc795fa2e29d",
       "s": 1
     },
     {
@@ -135472,7 +135240,7 @@
       "f": 11,
       "n": "FormGroup",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "h": "65a90e8e928f",
+      "h": "fe5a530a6683",
       "s": 1
     },
     {
@@ -135482,7 +135250,7 @@
       "f": 11,
       "n": "FinancialSummary",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "h": "26cae72ac0ca",
+      "h": "5bda0dc6de03",
       "s": 1
     },
     {
@@ -135492,7 +135260,7 @@
       "f": 11,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "h": "d64e238fe094",
+      "h": "a14fe9395545",
       "s": 1
     },
     {
@@ -135502,7 +135270,7 @@
       "f": 11,
       "n": "SuccessCard",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "h": "51a2ec57b841",
+      "h": "0b5f8488dddd",
       "s": 1
     },
     {
@@ -135523,7 +135291,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-210",
@@ -135532,7 +135300,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-      "h": "1d6bb12d8e63",
+      "h": "defe707ef748",
       "s": 1
     },
     {
@@ -135552,7 +135320,7 @@
       "f": 11,
       "n": "StatCard",
       "p": "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-      "h": "c7e60d3b14eb",
+      "h": "d7230e249f60",
       "s": 1
     },
     {
@@ -135562,7 +135330,7 @@
       "f": 11,
       "n": "ControlsBar",
       "p": "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-      "h": "3e2808124c5a",
+      "h": "755465165dca",
       "s": 1
     },
     {
@@ -135572,7 +135340,7 @@
       "f": 11,
       "n": "TrackerTable",
       "p": "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-      "h": "a122a679d46f",
+      "h": "1336ee90f0bb",
       "s": 1
     },
     {
@@ -135582,7 +135350,7 @@
       "f": 11,
       "n": "StatusBadge",
       "p": "White-Caves-Frontend/src/components/compliance/RERACertificateTrackerWidget/RERACertificateTrackerWidget.style.ts",
-      "h": "1539bef5c85f",
+      "h": "e8ce00617c21",
       "s": 1
     },
     {
@@ -135693,7 +135461,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-227",
@@ -135702,7 +135470,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
-      "h": "1d6bb12d8e63",
+      "h": "defe707ef748",
       "s": 1
     },
     {
@@ -135712,7 +135480,7 @@
       "f": 11,
       "n": "AlertBanner",
       "p": "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
-      "h": "5ba9503a748e",
+      "h": "5e89132a56be",
       "s": 1
     },
     {
@@ -135732,7 +135500,7 @@
       "f": 11,
       "n": "InfoCard",
       "p": "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
-      "h": "747db01ce65a",
+      "h": "5037f57146dd",
       "s": 1
     },
     {
@@ -135742,7 +135510,7 @@
       "f": 11,
       "n": "WorkflowContainer",
       "p": "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
-      "h": "5eaaed788aa6",
+      "h": "21f9abfbdcbb",
       "s": 1
     },
     {
@@ -135762,7 +135530,7 @@
       "f": 11,
       "n": "StepItem",
       "p": "White-Caves-Frontend/src/components/compliance/RERAORNAutoRenewalWidget/RERAORNAutoRenewalWidget.style.ts",
-      "h": "203b6ea5cc3c",
+      "h": "c6bec9762387",
       "s": 1
     },
     {
@@ -135803,7 +135571,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-238",
@@ -135812,7 +135580,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "80b0ea193b26",
+      "h": "9515c5b2c4c7",
       "s": 1
     },
     {
@@ -135822,7 +135590,7 @@
       "f": 11,
       "n": "ScoreSection",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "44021c5926c7",
+      "h": "1ce125bce5da",
       "s": 1
     },
     {
@@ -135832,7 +135600,7 @@
       "f": 11,
       "n": "ProgressBar",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "c21b2272ae69",
+      "h": "c9a45e60f0c2",
       "s": 1
     },
     {
@@ -135852,7 +135620,7 @@
       "f": 11,
       "n": "ChecklistItem",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "a411b09d4415",
+      "h": "cdfb01cd5412",
       "s": 1
     },
     {
@@ -135862,7 +135630,7 @@
       "f": 11,
       "n": "FileUploadArea",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "0d44567342ca",
+      "h": "3705476ea29c",
       "s": 1
     },
     {
@@ -135872,7 +135640,7 @@
       "f": 11,
       "n": "SubmitButton",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "8400ba024827",
+      "h": "1dc140935efb",
       "s": 1
     },
     {
@@ -135882,7 +135650,7 @@
       "f": 11,
       "n": "SuccessMessage",
       "p": "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-      "h": "c22d41e963d0",
+      "h": "6fd2f0075c27",
       "s": 1
     },
     {
@@ -136043,7 +135811,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-262",
@@ -136052,7 +135820,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "h": "80b0ea193b26",
+      "h": "9515c5b2c4c7",
       "s": 1
     },
     {
@@ -136072,7 +135840,7 @@
       "f": 11,
       "n": "FormGroup",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "h": "65a90e8e928f",
+      "h": "fe5a530a6683",
       "s": 1
     },
     {
@@ -136082,7 +135850,7 @@
       "f": 11,
       "n": "QRUploadZone",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "h": "0c5ce048a0e7",
+      "h": "9ecf28c3460c",
       "s": 1
     },
     {
@@ -136102,7 +135870,7 @@
       "f": 11,
       "n": "ValidateButton",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "h": "0ef1cde1541d",
+      "h": "441a2e58f2b6",
       "s": 1
     },
     {
@@ -136122,7 +135890,7 @@
       "f": 11,
       "n": "ResultHeader",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "h": "edfe05fdd0c8",
+      "h": "ea8132449fcc",
       "s": 1
     },
     {
@@ -136142,7 +135910,7 @@
       "f": 11,
       "n": "DetailItem",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "h": "74649ff903c1",
+      "h": "bdbb3daad58c",
       "s": 1
     },
     {
@@ -136433,7 +136201,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-301",
@@ -136442,7 +136210,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-      "h": "d767d9b297bb",
+      "h": "cfde2243f2cc",
       "s": 1
     },
     {
@@ -136452,7 +136220,7 @@
       "f": 11,
       "n": "SectionTitle",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-      "h": "1bd9c901eb10",
+      "h": "6265dfbe4dfd",
       "s": 1
     },
     {
@@ -136472,7 +136240,7 @@
       "f": 11,
       "n": "FormGroup",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-      "h": "b3ba5002e86f",
+      "h": "10599b2a5682",
       "s": 1
     },
     {
@@ -136482,7 +136250,7 @@
       "f": 11,
       "n": "ConsentList",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-      "h": "6d590f78947e",
+      "h": "031d8a78663b",
       "s": 1
     },
     {
@@ -136492,7 +136260,7 @@
       "f": 11,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-      "h": "a99a3fffe883",
+      "h": "c89cfb9960b9",
       "s": 1
     },
     {
@@ -136502,7 +136270,7 @@
       "f": 11,
       "n": "SuccessCard",
       "p": "White-Caves-Frontend/src/components/compliance/UAE_PDPL_DataPrivacyWidget/UAE_PDPL_DataPrivacyWidget.style.ts",
-      "h": "bf8467e3610a",
+      "h": "a18f4039af29",
       "s": 1
     },
     {
@@ -137593,7 +137361,7 @@
       "n": "Root",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
       "h": "012b4abfc065",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-417",
@@ -137602,7 +137370,7 @@
       "f": 11,
       "n": "Header",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "83da83f31d1a",
+      "h": "c5016cb8fead",
       "s": 1
     },
     {
@@ -137612,7 +137380,7 @@
       "f": 11,
       "n": "Title",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "5b9ef9106a88",
+      "h": "0d8e62ad5199",
       "s": 1
     },
     {
@@ -137622,7 +137390,7 @@
       "f": 11,
       "n": "Score",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "ddfd6c51964b",
+      "h": "0833bebc599f",
       "s": 1
     },
     {
@@ -137632,7 +137400,7 @@
       "f": 11,
       "n": "Group",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "149c13ca5f94",
+      "h": "134eec68f099",
       "s": 1
     },
     {
@@ -137642,7 +137410,7 @@
       "f": 11,
       "n": "GroupTitle",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "b5f7cf45016a",
+      "h": "b969ac1cf96f",
       "s": 1
     },
     {
@@ -137652,7 +137420,7 @@
       "f": 11,
       "n": "Item",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "7f7ad47b3bdb",
+      "h": "27eb1d7f5174",
       "s": 1
     },
     {
@@ -137662,7 +137430,7 @@
       "f": 11,
       "n": "CheckIcon",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "f041d14e689f",
+      "h": "28a92c6378c5",
       "s": 1
     },
     {
@@ -137672,7 +137440,7 @@
       "f": 11,
       "n": "ItemText",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "f0541ec27fb2",
+      "h": "f742253670ab",
       "s": 1
     },
     {
@@ -137682,7 +137450,7 @@
       "f": 11,
       "n": "ItemLabel",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "69596fb2f818",
+      "h": "c8a7b3dffafb",
       "s": 1
     },
     {
@@ -137692,7 +137460,7 @@
       "f": 11,
       "n": "ItemNote",
       "p": "White-Caves-Frontend/src/components/documents/DocumentComplianceChecklist/styles/DocumentComplianceChecklist.style.ts",
-      "h": "9d0faf671964",
+      "h": "f82dc6343014",
       "s": 1
     },
     {
@@ -137713,7 +137481,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
       "h": "cc3508fc8b61",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-429",
@@ -137722,7 +137490,7 @@
       "f": 11,
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
-      "h": "037d492507ef",
+      "h": "9d2dac55e792",
       "s": 1
     },
     {
@@ -137772,7 +137540,7 @@
       "f": 11,
       "n": "COAItem",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
-      "h": "76a17a7afcbc",
+      "h": "71fcc8f4ad88",
       "s": 1
     },
     {
@@ -137782,7 +137550,7 @@
       "f": 11,
       "n": "FTACard",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
-      "h": "0130cfdd67db",
+      "h": "e2c2e0140103",
       "s": 1
     },
     {
@@ -137792,7 +137560,7 @@
       "f": 11,
       "n": "ActionButton",
       "p": "White-Caves-Frontend/src/components/finance/FinanceEngineFTAComplianceWidget/FinanceEngineFTAComplianceWidget.style.ts",
-      "h": "318c83f86ddc",
+      "h": "70743a8de44b",
       "s": 1
     },
     {
@@ -137803,7 +137571,7 @@
       "n": "WidgetContainer",
       "p": "White-Caves-Frontend/src/components/finance/FinanceRBACWidget/FinanceRBACWidget.style.ts",
       "h": "fb814b8cf2ad",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-438",
@@ -137812,7 +137580,7 @@
       "f": 11,
       "n": "MatrixTable",
       "p": "White-Caves-Frontend/src/components/finance/FinanceRBACWidget/FinanceRBACWidget.style.ts",
-      "h": "983b9e6c6fd6",
+      "h": "f28c638cfdbd",
       "s": 1
     },
     {
@@ -137822,7 +137590,7 @@
       "f": 11,
       "n": "Badge",
       "p": "White-Caves-Frontend/src/components/finance/FinanceRBACWidget/FinanceRBACWidget.style.ts",
-      "h": "245cf7c609c3",
+      "h": "d490b2c042c1",
       "s": 1
     },
     {
@@ -142663,7 +142431,7 @@
       "n": "SupportedLanguage",
       "p": "White-Caves-Frontend/src/components/crm/Leaderboard/Leaderboard.i18n.ts",
       "h": "7af7b7be0730",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-250",
@@ -184393,7 +184161,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/appointments/appointmentCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-00-077",
@@ -184513,7 +184281,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/departments/departmentCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-00-089",
@@ -184843,7 +184611,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/users/userCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-00-122",
@@ -189123,7 +188891,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/clients/clientCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-01-003",
@@ -190663,7 +190431,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/orchestration/orchestrationTypes.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-05-067",
@@ -203443,7 +203211,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/leads/leadCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-06-054",
@@ -203573,7 +203341,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/tenants/tenantCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-06-067",
@@ -211563,7 +211331,7 @@
       "n": "RouteRequest",
       "p": "White-Caves-Server/server/controllers/auth/authCommon.ts",
       "h": "fb64a78b8562",
-      "s": 1
+      "s": 0
     },
     {
       "i": "SRV-OBJ-11-017",
