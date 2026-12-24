@@ -17,8 +17,27 @@
   "responsibilities": [
     "FTA Form 201 VAT 5% filing & audit verification",
     "Corporate Tax 9% & Small Business Relief compliance",
-    "Director Loan Account (DLA) & multi-currency escrow"
+    "Director Loan Account (DLA) & multi-currency escrow",
+    "Loss-Proof Total Spend Governance & fail-closed margin/ROAS circuit breakers"
   ],
+  "lossProofSpendFormulas": {
+    "netContributionMarginFloor": {
+      "formula": "NetMargin = GrossRevenue - (AgentCommission + VAT_5pct + CorpTaxReserve_9pct + TotalSpend)",
+      "rule": "MUST be strictly > MinimumProfitBuffer; if projected NetMargin <= 0, freeze/block all non-essential spend immediately."
+    },
+    "strictRoasAndCacCircuitBreaker": {
+      "roasFormula": "ROAS = AttributedRevenue / TotalSpend",
+      "minRoasFloor": 3.0,
+      "cacRule": "CAC must be recovered within payback window; if CAC > MaxAllowedCAC or ROAS < 3.0, auto-throttle campaign spend."
+    },
+    "zeroLossDynamicSpendCeiling": {
+      "formula": "MaxAllowedSpend = min(ApprovedBudget, ConfirmedCollectedCashflow * SafeSpendRatio)",
+      "rule": "Never budget or spend against uncollected/projected pipeline."
+    },
+    "burnRateAndRunwayLock": {
+      "rule": "Hard stop if monthly TotalSpend exceeds strict % of realized net profit; operating expenses must never outrun cash reserves."
+    }
+  },
   "supervisorsManagedCount": 9,
   "slaWatchdogThresholdMinutes": 15,
   "engine": ".agents/zoe-business-assistants/dept-06-revenue-finance/dept.engine.js",

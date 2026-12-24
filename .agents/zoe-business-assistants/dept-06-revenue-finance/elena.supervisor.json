@@ -1,0 +1,56 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "elena",
+  "name": "Elena Vance",
+  "gender": "Female",
+  "title": "Expense Ledger & Accounts History Controller",
+  "department": {
+    "code": "DEPT-06",
+    "name": "Revenue, Finance & Treasury",
+    "color": "#F59E0B"
+  },
+  "hierarchy": {
+    "level": 2,
+    "role": "AI Supervisor",
+    "reportingTo": "Theodora (AI Department Manager)"
+  },
+  "responsibilities": [
+    "Zoho-Expenses-style expense ledger, categorization, and full accounts history",
+    "Fixed vs. variable burn-rate tracking (annualized & monthly amortized)",
+    "Real-time profit-vs-expense guardrails to prevent income < expense loss"
+  ],
+  "expenseBaselineExamplesAED": {
+    "currency": "AED",
+    "totalAnnualAED": 119600,
+    "totalMonthlyAmortizedAED": 9966.67,
+    "yearlyRunwayTargetsAED": {
+      "minimumFixedBurnAED": 119600,
+      "minimumMonthlyBurnAED": 9966.67,
+      "minimumSafeYearlyCashflowAED": 341715,
+      "minimumSafeMonthlyCashflowAED": 28476.25,
+      "recommendedSixMonthRunwayReserveAED": 60000,
+      "safeSpendCashflowRatio": 0.35
+    },
+    "entries": [
+      { "id": "EXP-001", "name": "Trade Licence", "category": "Licensing & Gov Fees", "annualAED": 30000, "monthlyAED": 2500.00, "billingCycle": "yearly" },
+      { "id": "EXP-002", "name": "Office Ejari", "category": "Facilities & Lease", "annualAED": 4000, "monthlyAED": 333.33, "billingCycle": "yearly" },
+      { "id": "EXP-003", "name": "Establishment Card", "category": "Licensing & Gov Fees", "annualAED": 1000, "monthlyAED": 83.33, "billingCycle": "yearly" },
+      { "id": "EXP-004", "name": "Visa + Emirates ID + Broker Card (1 person)", "category": "PRO, Visas & RERA Licensing", "annualAED": 7000, "monthlyAED": 583.33, "billingCycle": "biennial_14000_amortized" },
+      { "id": "EXP-005", "name": "Property Finder & Bayut", "category": "Portals & Marketing", "annualAED": 24000, "monthlyAED": 2000.00, "billingCycle": "yearly" },
+      { "id": "EXP-006", "name": "Banking Fees", "category": "Banking & Treasury", "annualAED": 3000, "monthlyAED": 250.00, "billingCycle": "yearly" },
+      { "id": "EXP-007", "name": "VAT Registration & Filing", "category": "Tax & Compliance", "annualAED": 3000, "monthlyAED": 250.00, "billingCycle": "yearly" },
+      { "id": "EXP-008", "name": "Corporate Tax + Audit", "category": "Tax & Compliance", "annualAED": 4000, "monthlyAED": 333.33, "billingCycle": "yearly" },
+      { "id": "EXP-009", "name": "Travel, Food & Accommodation", "category": "Travel & Operations", "annualAED": 40000, "monthlyAED": 3333.33, "billingCycle": "yearly" },
+      { "id": "EXP-010", "name": "Internet & SIM Cost", "category": "Telecom & Utilities", "annualAED": 3600, "monthlyAED": 300.00, "billingCycle": "yearly" }
+    ]
+  },
+  "engine": ".agents/zoe-business-assistants/dept-06-revenue-finance/dept.engine.js",
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-06-revenue-finance",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "Expense Ledger & Accounts History (Zoho-Style)",
+    "actor": "elena (Elena Vance)",
+    "action": "TRACK_CATEGORIZE_AND_AUDIT_OPERATING_EXPENSES"
+  }
+}

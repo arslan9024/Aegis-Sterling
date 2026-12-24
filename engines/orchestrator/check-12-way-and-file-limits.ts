@@ -159,6 +159,70 @@ export function auditTwelveWayInventory(targetRoot: string = process.cwd()): Twe
 export const auditTwelveWayArchitecture = auditTwelveWayInventory;
 export const auditSevenCategoryInventory = auditTwelveWayInventory;
 
+export interface CssSeparationAuditResult {
+  navbarDirs: number;
+  navbarWithCss: number;
+  navbarWithLegacyStyleTs: string[];
+  pageDirs: number;
+  pageWithCss: number;
+  pageWithLegacyStyleTs: string[];
+}
+
+export function auditCssSeparationForPagesAndNavbars(targetRoot: string = process.cwd()): CssSeparationAuditResult {
+  const result: CssSeparationAuditResult = {
+    navbarDirs: 0,
+    navbarWithCss: 0,
+    navbarWithLegacyStyleTs: [],
+    pageDirs: 0,
+    pageWithCss: 0,
+    pageWithLegacyStyleTs: [],
+  };
+
+  function walkDirs(dirPath: string, onDir: (dir: string, files: string[]) => void): void {
+    if (!fs.existsSync(dirPath)) return;
+    const entries = fs.readdirSync(dirPath, { withFileTypes: true });
+    const files = entries.filter(e => !e.isDirectory()).map(e => e.name);
+    onDir(dirPath, files);
+    for (const entry of entries) {
+      if (entry.isDirectory() && !IGNORE_DIRS.has(entry.name) && !entry.name.startsWith('.')) {
+        walkDirs(path.join(dirPath, entry.name), onDir);
+      }
+    }
+  }
+
+  walkDirs(path.join(targetRoot, 'src', 'components'), (dir, files) => {
+    if (!/Navbar$/i.test(path.basename(dir))) return;
+    const hasView = files.some(f => f.endsWith('.tsx') && !/\.(test|spec)\./.test(f));
+    if (!hasView) return;
+    result.navbarDirs++;
+    if (files.some(f => f.endsWith('.module.css') || f.endsWith('.css'))) result.navbarWithCss++;
+    const legacy = files.filter(f => /\.styles?\.ts$/.test(f));
+    for (const f of legacy) result.navbarWithLegacyStyleTs.push(path.relative(targetRoot, path.join(dir, f)));
+  });
+
+  walkDirs(path.join(targetRoot, 'src', 'pages'), (dir, files) => {
+    const hasView = files.some(f => f.endsWith('.tsx') && !/\.(test|spec)\./.test(f));
+    if (!hasView) return;
+    result.pageDirs++;
+    if (files.some(f => f.endsWith('.module.css') || f.endsWith('.css'))) result.pageWithCss++;
+    const legacy = files.filter(f => /\.styles?\.ts$/.test(f));
+    for (const f of legacy) result.pageWithLegacyStyleTs.push(path.relative(targetRoot, path.join(dir, f)));
+  });
+
+  if (result.navbarDirs > 0 || result.pageDirs > 0) {
+    console.log(
+      `\n🎨 [AEG-042 #7 CSS Separation] Navbars: ${result.navbarWithCss}/${result.navbarDirs} with *.css (${result.navbarWithLegacyStyleTs.length} legacy *.style.ts) | Pages: ${result.pageWithCss}/${result.pageDirs} with *.css (${result.pageWithLegacyStyleTs.length} legacy *.style.ts)`
+    );
+    if (result.navbarWithLegacyStyleTs.length > 0) {
+      for (const f of result.navbarWithLegacyStyleTs) {
+        console.error(`❌ [AEG-042 #7] Navbar must use *.css instead of ${f}`);
+      }
+    }
+  }
+
+  return result;
+}
+
 const MONOREPO_SUBREPOS = [
   'White-Caves-Frontend',
   'White-Caves-Server',
@@ -241,6 +305,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       totalFiles += result.total;
       totalOversized += result.oversizedCount;
       auditTwelveWayInventory(target);
+      const cssAudit = auditCssSeparationForPagesAndNavbars(target);
+      if (cssAudit.navbarWithLegacyStyleTs.length > 0) process.exitCode = 1;
       const atomicMatrixDir = path.join(target, 'src', 'aegis-protocols', 'canonical-108-divisions-matrix');
       if (fs.existsSync(atomicMatrixDir)) {
         const atomic = auditAtomicBarrelFolder(atomicMatrixDir);
