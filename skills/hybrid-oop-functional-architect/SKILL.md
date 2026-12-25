@@ -32,6 +32,19 @@ Use **pure functions, immutable data, and composition** for all stateless busine
 
 ## 3. Structural Guardrails (`AEG-042` & 12-Way Wilkes)
 
-- **Single-Purpose File Ceiling (`AEG-042`)**: Every non-test source file MUST stay strictly under `350` lines. Split oversized classes or function collections before they breach the ceiling.
-- **12-Way Mary Allen Wilkes Architecture**: Organize modules into clean, single-purpose units across `laws/`, `rules/`, `protocols/`, `skills/`, `hooks/`, and `registry/` TypeScript modules.
+- **Single-Purpose File Ceiling (`AEG-042`)**: Every non-test source file (`.ts`, `.tsx`, `.js`, `.jsx`, `.css`, `.scss`) MUST stay strictly under `350` lines, and whenever you touch any file, dissect and decompose it into the smallest cohesive single-purpose files possible.
+- **12-Way Mary Allen Wilkes Architecture**: Organize modules into clean, single-purpose units inside feature folders across:
+  1. `types` (`*.types.ts`, `interfaces/`, `dto/`)
+  2. `constants` (`*.constants.ts`, `enums/`)
+  3. `data` (`*.data.ts`, `fixtures/`, `schemas/`)
+  4. `logic` — strictly separated: pure FP (`*.fp.ts`, `mappers/`, `validators/`) vs OOP (`*.service.ts`, `*.controller.ts`)
+  5. `hooks` (`use*.ts`, `hooks/`)
+  6. `view` (`*.tsx` — presentation only, no business logic or hardcoded data)
+  7. `styles` (`*.css`, `*.scss` — split per component/section, zero monolithic stylesheets)
+  8. `laws/` (statutory & domain invariants)
+  9. `rules/` (enforcement & validation rules)
+  10. `protocols/` (inter-module / system protocols)
+  11. `skills/` (reusable agent/system capabilities)
+  12. `registry/` & `tests/` (`*.registry.ts`, `*.test.ts`, `*.spec.ts`)
+- **Touch-to-Decompose Rule**: Whenever touching an existing file for a feature or bugfix, if it mixes responsibilities (e.g., UI + logic + data, or a large CSS/server/UI file), dissect it into its 12-Way slices in the same wave.
 - **Verification**: Run `npm --prefix .. run aegis:limits` (`check-12-way-and-file-limits.ts`) to verify `<350`-line compliance after refactoring.

@@ -68,7 +68,7 @@ function walkSourceFiles(dir: string, fileList: string[] = []): string[] {
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       walkSourceFiles(fullPath, fileList);
-    } else if (/\.(tsx?|jsx?)$/.test(entry.name) && !entry.name.endsWith('.d.ts')) {
+    } else if (/\.(tsx?|jsx?|css|scss)$/.test(entry.name) && !entry.name.endsWith('.d.ts')) {
       fileList.push(fullPath);
     }
   }
