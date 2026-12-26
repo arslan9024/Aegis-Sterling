@@ -9,8 +9,12 @@ import {
 } from './gateTargets.constants.ts';
 
 const FORBIDDEN_PATTERNS: readonly { pattern: RegExp; label: string }[] = [
-  { pattern: /https?:\/\/localhost:\d+/, label: 'hardcoded localhost URL (move to *.constants.*)' },
-  { pattern: /['"`]\/api\/v\d+\//, label: 'hardcoded API route string (move to *.constants.*)' },
+  { pattern: /https?:\/\/[^\s'"`)>]+/, label: 'hardcoded http(s) URL (move to *.constants.*)' },
+  { pattern: /wss?:\/\/[^\s'"`)>]+/, label: 'hardcoded ws(s) URL (move to *.constants.*)' },
+  { pattern: /['"`]\/api\/[^'"`]+/, label: 'hardcoded /api/ route string (move to *.constants.*)' },
+  { pattern: /(?:setTimeout|setInterval)\([^,]+,\s*\d{3,}/, label: 'hardcoded timer duration (move to *.constants.*)' },
+  { pattern: /(?:timeout|delay|interval|ttl|maxAge)\s*:\s*\d{3,}/i, label: 'hardcoded timeout/delay/ttl value (move to *.constants.*)' },
+  { pattern: /\b(?:port|PORT)\s*[:=]\s*\d{4,5}\b/, label: 'hardcoded port number (import from ports.manifest.json or *.constants.*)' },
   { pattern: /\bAPI_TIMEOUT_MS\s*=\s*\d+/, label: 'hardcoded timeout constant (move to *.constants.*)' },
 ];
 
