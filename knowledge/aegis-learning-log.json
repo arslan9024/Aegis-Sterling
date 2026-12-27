@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T20:45:36.234Z",
+  "updatedAt": "2026-12-27T09:30:26.158Z",
   "entries": [
     {
       "id": "scan-rule-PHOENIX-TS-STRICT",
@@ -8,23 +8,23 @@
       "pattern": "PHOENIX-TS-STRICT",
       "resolution": "Active across 4 finding(s); enforce PHOENIX-TS-STRICT in pre-commit & CI.",
       "enforcedRuleId": "PHOENIX-TS-STRICT",
-      "recordedAt": "2026-12-22T20:45:36.232Z"
+      "recordedAt": "2026-12-27T09:30:26.155Z"
     },
     {
       "id": "scan-rule-WC-UI-ALERT",
       "category": "scan-finding",
       "pattern": "WC-UI-ALERT",
-      "resolution": "Active across 1 finding(s); enforce WC-UI-ALERT in pre-commit & CI.",
+      "resolution": "Active across 2 finding(s); enforce WC-UI-ALERT in pre-commit & CI.",
       "enforcedRuleId": "WC-UI-ALERT",
-      "recordedAt": "2026-12-22T20:45:36.231Z"
+      "recordedAt": "2026-12-27T09:30:26.154Z"
     },
     {
       "id": "scan-rule-AEG-042",
       "category": "scan-finding",
       "pattern": "AEG-042",
-      "resolution": "Active across 106 finding(s); enforce AEG-042 in pre-commit & CI.",
+      "resolution": "Active across 107 finding(s); enforce AEG-042 in pre-commit & CI.",
       "enforcedRuleId": "AEG-042",
-      "recordedAt": "2026-12-22T20:45:36.229Z"
+      "recordedAt": "2026-12-27T09:30:26.151Z"
     },
     {
       "id": "scan-rule-AEGIS-TS-MIGRATION",
@@ -32,7 +32,7 @@
       "pattern": "AEGIS-TS-MIGRATION",
       "resolution": "Active across 27 finding(s); enforce AEGIS-TS-MIGRATION in pre-commit & CI.",
       "enforcedRuleId": "AEGIS-TS-MIGRATION",
-      "recordedAt": "2026-12-22T20:45:36.233Z"
+      "recordedAt": "2026-12-27T09:30:26.157Z"
     },
     {
       "id": "scan-rule-TURING-ROOT-007",
@@ -40,7 +40,7 @@
       "pattern": "TURING-ROOT-007",
       "resolution": "RESOLVED (0 findings in latest scan). Enforced permanently.",
       "enforcedRuleId": "TURING-ROOT-007",
-      "recordedAt": "2026-12-22T20:45:36.234Z"
+      "recordedAt": "2026-12-27T09:30:26.158Z"
     }
   ]
 }

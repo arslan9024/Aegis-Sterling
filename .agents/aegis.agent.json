@@ -4,9 +4,16 @@
   "name": "AEGIS",
   "fullName": "Autonomous Enterprise Governance & Intelligent Orchestration System",
   "tagline": "Unified Multi-Expert Autonomous Mesh & Enterprise Governance Architecture",
-  "version": "5.0.0",
-  "lastUpdated": "2026-11-06",
+  "version": "6.1.0",
+  "lastUpdated": "2026-12-27",
   "protocol": "AEGIS_SOVEREIGN_ORCHESTRATOR",
+  "goalLeaders": {
+    "subCycle": ["Plan", "Check", "Implement"],
+    "build": "@Torvalds",
+    "debug": "@Hoare",
+    "refactor": "@Fowler",
+    "maintain": "@Brooks"
+  },
   "hierarchy": {
     "level": 0,
     "role": "Autonomous Sovereign Orchestrator",

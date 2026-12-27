@@ -15,7 +15,7 @@ export const AEGIS_DIRECTORS: readonly AegisDirectorSpec[] = [
     modelTier: 'pro',
     skills: ['aegis-infinite-crucible', 'strategic-planner', 'orchestration-progress-intelligence'],
     tools: ['read_file', 'edit_file', 'write_file', 'run_command', 'search_web'],
-    scope: 'System architecture, AEGIS protocol invariants (AEG-001..AEG-042), and wave orchestration.',
+    scope: 'System architecture, AEGIS protocol invariants (AEG-001..AEG-059+ & TURING-*), and wave orchestration.',
   },
   {
     id: 'aegis-dir-02',

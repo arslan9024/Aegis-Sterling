@@ -60,25 +60,25 @@ function main(): void {
     n => n.endsWith('.manager.json') || n.endsWith('.supervisor.json'),
   );
 
-  const audits: MemberRupTriadAudit[] = [
+  const audits: Array<MemberRupTriadAudit & { sequenceIndex: number }> = [
     ...aegisFiles.map(f => auditFile(f, 'TRACK_1_AEGIS_ENGINEERING')),
     ...zoeFiles.map(f => auditFile(f, 'TRACK_2_ZOE_BUSINESS_OPS')),
-  ];
+  ].map((entry, idx) => ({ ...entry, sequenceIndex: idx + 1 }));
 
   const failures = audits.filter(
-    a => !a.actorNodeId || !a.actionCode || !a.objectType || a.domainDriftDetected,
+    a => !a.actorNodeId || !a.actionCode || !a.objectType || a.domainDriftDetected || a.sequenceIndex < 1,
   );
 
   if (failures.length > 0) {
     console.error(`[AEGIS RUP Triad] FAIL: ${failures.length} member(s) failed triad/boundary audit:`);
     for (const f of failures.slice(0, 15)) {
-      console.error(`  - [${f.track}] ${f.memberId} (${f.name}): drift=${f.domainDriftDetected}`);
+      console.error(`  ${f.sequenceIndex}. [${f.track}] ${f.memberId} (${f.name}): drift=${f.domainDriftDetected}`);
     }
     process.exit(1);
   }
 
   console.log(
-    `[AEGIS RUP Triad] PASS: ${aegisFiles.length} Track-1 AEGIS + ${zoeFiles.length} Track-2 Zoe members verified (>=1 Actor, >=1 Action, >=1 Object, 0 domain drift).`,
+    `[AEGIS RUP Triad] PASS: ${aegisFiles.length} Track-1 AEGIS + ${zoeFiles.length} Track-2 Zoe members verified (sequenceIndex 1..${audits.length}, >=1 Actor, >=1 Action, >=1 Object, 0 domain drift).`,
   );
 }
 
