@@ -25,5 +25,6 @@ When fixing a leaf feature (e.g., `Needs Pairing` -> `Lifecycle` -> `WhatsApp Fl
 - **`AI Zoe (COO)`**: Holds the canonical White Caves operational tree asset.
 
 ## 4. Boy Scout Law (`TURING-BOY-SCOUT-UPGRADE-026`) + Exhaustive Lifecycles
-- Represent every domain lifecycle (e.g., WhatsApp Fleet Pairing Lifecycle) using an **exhaustive `switch`** (with `never` check) or a **typed `Record<State, Handler>`** lookup table rather than scattered `if/else` chains.
+- **Top-of-File Ontology Header**: Every touched file must include `sequenceIndex` (with 12-way layer suffix `.1`–`.12`: `.1` `types`, `.2` `constants`, `.3` `data`, `.4` `fp`/`service`, `.5` `hooks`, `.6` `view`, `.7` `styles`, `.8` `laws`, `.9` `rules`, `.10` `protocols`, `.11` `skills`, `.12` `registry`/`tests`), `Actor · Object · Action`, and the count of objects & actions in that file.
+- **Exhaustive Lifecycles**: Represent every domain lifecycle (e.g., WhatsApp Fleet Pairing Lifecycle) using an **exhaustive `switch`** (with `never` check) or a **typed `Record<State, Handler>`** lookup table rather than scattered `if/else` chains.
 - TypeScript enforces compile-time completeness whenever a new lifecycle state is added.
