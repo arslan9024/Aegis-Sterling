@@ -2018,6 +2018,16 @@
       "get": {
         "summary": "MD Hub overview"
       }
+    },
+    "/api/finance/ebitda": {
+      "get": {
+        "summary": "Floor 10 EBITDA Enforcement Report",
+        "responses": {
+          "200": {
+            "description": "EBITDA report payload"
+          }
+        }
+      }
     }
   },
   "components": {

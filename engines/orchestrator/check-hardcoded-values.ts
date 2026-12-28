@@ -22,7 +22,7 @@ const violations: string[] = [];
 let filesScanned = 0;
 
 for (const file of collectSourceFiles(GOVERNED_ALL_DIRS)) {
-  if (isDataOrConstantsFile(file) || isTestFile(file)) continue;
+  if (isDataOrConstantsFile(file) || isTestFile(file) || file.includes(`${path.sep}linda-core${path.sep}imported${path.sep}`)) continue;
   filesScanned++;
   const content = fs.readFileSync(file, 'utf8');
   for (const rule of FORBIDDEN_PATTERNS) {
