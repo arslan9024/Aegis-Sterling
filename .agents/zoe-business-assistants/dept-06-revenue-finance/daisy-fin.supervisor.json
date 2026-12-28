@@ -17,7 +17,8 @@
   "assignedTasks": [
     "Rolling 365-Day Runway Simulator",
     "Receivables Collection Forecast",
-    "Capex Outflow Scheduling"
+    "Capex Outflow Scheduling",
+    "ARR (Annual Recurring Revenue) & Investor Royalties Projection"
   ],
   "performanceStandard": {
     "slaResponseTime": "15-Minute Watchdog",

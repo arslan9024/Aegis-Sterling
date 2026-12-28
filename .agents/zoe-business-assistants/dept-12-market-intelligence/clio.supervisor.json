@@ -17,7 +17,9 @@
   "assignedTasks": [
     "Service Charge Drag Calculations",
     "Refurbishment ROI Projections",
-    "Optimal Rent Pricing Recommendation"
+    "Optimal Rent Pricing Recommendation",
+    "NOI & Net Rental Yield Benchmarking",
+    "B2B/B2C/C2C Segment Demand & LTV Analytics"
   ],
   "performanceStandard": {
     "slaResponseTime": "15-Minute Watchdog",

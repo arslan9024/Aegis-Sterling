@@ -17,7 +17,8 @@
   "assignedTasks": [
     "UTM Parameter Validation",
     "Cost-Per-Qualified-Lead Score",
-    "Under-Performing Channel Alerts"
+    "Under-Performing Channel Alerts",
+    "LTV (Lifetime Value) & B2B/B2C/C2C Acquisition Attribution"
   ],
   "performanceStandard": {
     "slaResponseTime": "15-Minute Watchdog",

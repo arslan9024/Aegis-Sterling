@@ -17,7 +17,8 @@
   "assignedTasks": [
     "Gross Operating Income Audit",
     "Tenancy Schedule Verification",
-    "Institutional CAP Rate Calc"
+    "Institutional CAP Rate Calc",
+    "NOI (Net Operating Income) & Gross/Net Rental Yield Calculation"
   ],
   "performanceStandard": {
     "slaResponseTime": "15-Minute Watchdog",

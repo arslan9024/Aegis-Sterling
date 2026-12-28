@@ -17,7 +17,8 @@
   "assignedTasks": [
     "10-Year DCF Simulation",
     "Internal Rate of Return (IRR)",
-    "Exit Capitalization Pricing"
+    "Exit Capitalization Pricing",
+    "LTV (Loan-to-Value) & Debt Service Coverage Modeling"
   ],
   "performanceStandard": {
     "slaResponseTime": "15-Minute Watchdog",

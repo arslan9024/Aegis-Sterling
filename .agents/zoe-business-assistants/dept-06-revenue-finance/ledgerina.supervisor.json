@@ -17,7 +17,10 @@
   "assignedTasks": [
     "Assets = Liabilities + Equity Check",
     "Monthly Trial Balance Generation",
-    "P&L Variance Calculation"
+    "P&L Variance Calculation",
+    "Gross Revenue, Net Revenue, COGS & Gross Profit Reconciliation",
+    "EBIT / EBITDA & PAT (Profit After Tax) Computation",
+    "Equity & Amortization Schedule Tracking"
   ],
   "performanceStandard": {
     "slaResponseTime": "15-Minute Watchdog",
