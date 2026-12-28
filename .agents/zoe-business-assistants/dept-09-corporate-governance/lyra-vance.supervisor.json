@@ -1,0 +1,37 @@
+{
+  "$schema": "https://whitecaves.com/schemas/agent-runtime.v1.json",
+  "id": "lyra-vance",
+  "name": "Lyra Vance",
+  "gender": "Female",
+  "title": "Enterprise Lifecycle & Topology Supervisor",
+  "supervisorSlot": 10,
+  "department": {
+    "code": "DEPT-09",
+    "name": "Corporate Governance & Cross-Department Orchestration"
+  },
+  "hierarchy": {
+    "level": 2,
+    "role": "AI Department Supervisor",
+    "reportingTo": "Aurora"
+  },
+  "assignedTasks": [
+    "Universal 6-Stage State Machine Governance",
+    "Downward Cascade & Compliance Hold Enforcement",
+    "Upward Rollup & 30/70 Health Scoring",
+    "Immutable Deal & Statutory Audit Archival"
+  ],
+  "performanceStandard": {
+    "slaResponseTime": "15-Minute Watchdog",
+    "targetLookupLatency": "< 10ms (MapIndexHash)",
+    "complianceAudit": "100% Green"
+  },
+  "engine": ".agents/zoe-business-assistants/dept-09-corporate-governance/dept.engine.js",
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-09-corporate-governance",
+  "team": "ZOE_AICC_SANCTUM",
+  "aegisDevSubagentPool": false,
+  "ontology": {
+    "object": "White Caves Root-to-Leaf Connected Lifecycle Graph",
+    "actor": "lyra-vance (Lyra Vance)",
+    "action": "ORCHESTRATE_ROOT_TO_LEAF_LIFECYCLE"
+  }
+}
