@@ -26,7 +26,7 @@
     "complianceAudit": "100% Green"
   },
   "engine": ".agents/zoe-business-assistants/dept-09-corporate-governance/dept.engine.js",
-  "attachedSkill": ".agents/skills/zoe-sanctum-dept-09-corporate-governance",
+  "attachedSkill": ".agents/skills/zoe-sanctum-dept-09-lifecycle-governance",
   "team": "ZOE_AICC_SANCTUM",
   "aegisDevSubagentPool": false,
   "ontology": {
