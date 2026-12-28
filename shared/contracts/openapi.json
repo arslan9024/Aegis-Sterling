@@ -2028,6 +2028,16 @@
           }
         }
       }
+    },
+    "/api/governance/lifecycle": {
+      "get": {
+        "summary": "DEPT-09 Root-to-Leaf Connected Lifecycle Topology (Lyra Vance)",
+        "responses": {
+          "200": {
+            "description": "Lifecycle topology nodes"
+          }
+        }
+      }
     }
   },
   "components": {
