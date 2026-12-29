@@ -111,9 +111,9 @@ Aegis Sterling strictly abides by the 42 immutable engineering rules:
 **License:** MIT
 
 <!-- AEGIS:METRICS:START -->
-**AEGIS V6.1 Live Telemetry** (generated `2026-12-22T21:22:09.492Z`)
-- **Symbols Indexed:** 16613 across 6953 files
-- **Architecture:** 807 OOP classes | 1630 FP functions | 2454 React components | 143 Prisma models
-- **AI Actors:** 1684 total (12 Directors, 134 Subagents, 1538 Zoe Business Assistants)
-- **RUP Triads:** 503 actions | 0 domain objects | 503 linked symbols
+**AEGIS V6.1 Live Telemetry** (generated `2026-12-29T22:05:14.413Z`)
+- **Symbols Indexed:** 17323 across 7214 files
+- **Architecture:** 834 OOP classes | 1944 FP functions | 2529 React components | 148 Prisma models
+- **AI Actors:** 1688 total (12 Directors, 134 Subagents, 1542 Zoe Business Assistants)
+- **RUP Triads:** 520 actions | 0 domain objects | 520 linked symbols
 <!-- AEGIS:METRICS:END -->
