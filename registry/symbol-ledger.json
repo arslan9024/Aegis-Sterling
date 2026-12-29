@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-29T22:05:14.282Z",
+  "generatedAt": "2026-12-29T22:16:04.411Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 17323,
+  "totalSymbols": 17288,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -39361,12 +39361,22 @@
       "signature": "export FLEET_MASTER_DISK_SESSION_ID"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleet.constants.ts#CANONICAL_HUNTER_PHONE_DIGITS",
+      "name": "CANONICAL_HUNTER_PHONE_DIGITS",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
+      "line": 22,
+      "hash": "7c1a986b7c54",
+      "signature": "export CANONICAL_HUNTER_PHONE_DIGITS"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleet.constants.ts#FLEET_READY_STATUSES",
       "name": "FLEET_READY_STATUSES",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 21,
+      "line": 29,
       "hash": "34563add334f",
       "signature": "export FLEET_READY_STATUSES"
     },
@@ -39376,7 +39386,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 23,
+      "line": 31,
       "hash": "ef20936cfc68",
       "signature": "export FLEET_AUTH_DIR"
     },
@@ -39386,7 +39396,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 24,
+      "line": 32,
       "hash": "ea316b816c5a",
       "signature": "export FLEET_BACKUP_DIR"
     },
@@ -39396,7 +39406,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 25,
+      "line": 33,
       "hash": "55e0bea26478",
       "signature": "export FLEET_DEVICE_STATUS_DIR"
     },
@@ -39406,7 +39416,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 27,
+      "line": 35,
       "hash": "6b877c7dfc1d",
       "signature": "export FLEET_SYNC_COOLDOWN_MS"
     },
@@ -39416,7 +39426,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 28,
+      "line": 36,
       "hash": "7d84aeeca73d",
       "signature": "export FLEET_MASTER_HOURLY_LIMIT"
     },
@@ -39426,7 +39436,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 29,
+      "line": 37,
       "hash": "b55981790dc5",
       "signature": "export FLEET_SERVANT_HOURLY_LIMIT"
     },
@@ -39436,7 +39446,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/fleet.constants.ts",
-      "line": 30,
+      "line": 38,
       "hash": "43a207a9f7dc",
       "signature": "export FLEET_PAIR_RETRY_AFTER_SEC"
     },
@@ -41381,9 +41391,19 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 40,
+      "line": 44,
       "hash": "153722cdd6cf",
       "signature": "export PRIMARY_MASTER_PHONE"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts#CANONICAL_5_SIM_FLEET",
+      "name": "CANONICAL_5_SIM_FLEET",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
+      "line": 46,
+      "hash": "e13f36cf42e1",
+      "signature": "export CANONICAL_5_SIM_FLEET"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts#CANONICAL_10_SIM_FLEET",
@@ -41391,7 +41411,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 42,
+      "line": 78,
       "hash": "cdc0d7187d06",
       "signature": "export CANONICAL_10_SIM_FLEET"
     },
@@ -41401,7 +41421,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 90,
+      "line": 87,
       "hash": "0a6014213195",
       "signature": "getAllSimLines()"
     },
@@ -41411,7 +41431,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 94,
+      "line": 91,
       "hash": "ec0ed949b49b",
       "signature": "getHunterOutreachSims(agentUserId?: string)"
     },
@@ -41421,7 +41441,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 100,
+      "line": 97,
       "hash": "2a90d69338be",
       "signature": "getPrimaryMasterCloserSim()"
     },
@@ -41431,7 +41451,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 108,
+      "line": 105,
       "hash": "116d23b0f9a8",
       "signature": "registerEmployeeHunterSim(input: {\n  phoneNumber: string;\n  displayName: string;\n  assignedUserId: string;\n  actorRole: OrgJobRole;\n})"
     },
@@ -41441,7 +41461,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 143,
+      "line": 140,
       "hash": "179eb68067bf",
       "signature": "enforceSimDispatchPolicy(input: {\n  simPhone: string;\n  mission: WhatsAppMessageMission;\n  actorRole: OrgJobRole;\n})",
       "rupId": "ACT-06-092"
@@ -41452,7 +41472,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 176,
+      "line": 173,
       "hash": "280137542b7e",
       "signature": "createHunterToPrimaryMasterHandoff(input: {\n  hunterSimPhone: string;\n  discoveredByUserId: string;\n  discoveredByRole: OrgJobRole;\n  landlordName: string;\n  landlordPhone: string;\n  area: string;\n  project: string;\n  unitNumber: string;\n  askingRentAed?: number;\n  notes?: string;\n})",
       "rupId": "ACT-07-025"
@@ -73984,22 +74004,12 @@
       "signature": "useAdaArchitectureHubLogic()"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#Container",
-      "name": "Container",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 9,
-      "hash": "9d649582d93c",
-      "signature": "export Container"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#HeaderBanner",
       "name": "HeaderBanner",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 18,
+      "line": 11,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -74009,39 +74019,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 26,
+      "line": 19,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#Title",
-      "name": "Title",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 40,
-      "hash": "e0a4a175d20e",
-      "signature": "export Title"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#Subtitle",
-      "name": "Subtitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 47,
-      "hash": "a1880a915eb7",
-      "signature": "export Subtitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#ControlsRow",
-      "name": "ControlsRow",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 54,
-      "hash": "9f1a7b5b41d5",
-      "signature": "export ControlsRow"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#SearchInput",
@@ -74049,19 +74029,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 62,
+      "line": 33,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#CategoryPills",
-      "name": "CategoryPills",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 79,
-      "hash": "4f7425c1a20a",
-      "signature": "export CategoryPills"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#CategoryPill",
@@ -74069,7 +74039,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 86,
+      "line": 50,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -74079,7 +74049,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 102,
+      "line": 66,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -74089,7 +74059,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 108,
+      "line": 72,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -74099,39 +74069,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 126,
+      "line": 90,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#DocCardTitle",
-      "name": "DocCardTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 137,
-      "hash": "5855e4ce16da",
-      "signature": "export DocCardTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#DocCardSummary",
-      "name": "DocCardSummary",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 144,
-      "hash": "e941c81a7f5e",
-      "signature": "export DocCardSummary"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#DocSubItemsList",
-      "name": "DocSubItemsList",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 151,
-      "hash": "236e2100bbaf",
-      "signature": "export DocSubItemsList"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#DocSubItemChip",
@@ -74139,19 +74079,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 158,
+      "line": 101,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#ViewerSubItemsNav",
-      "name": "ViewerSubItemsNav",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 175,
-      "hash": "c1e75784baab",
-      "signature": "export ViewerSubItemsNav"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#ViewerSubItemPill",
@@ -74159,19 +74089,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 187,
+      "line": 118,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#DocCardFooter",
-      "name": "DocCardFooter",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 208,
-      "hash": "29e338cc5cdf",
-      "signature": "export DocCardFooter"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts#ViewerOverlay",
@@ -74179,7 +74099,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 218,
+      "line": 139,
       "hash": "1fbfd66d4e71",
       "signature": "export ViewerOverlay"
     },
@@ -74189,7 +74109,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 294,
+      "line": 215,
       "hash": "6dea9cb03a7c",
       "signature": "export ViewerHeader"
     },
@@ -74199,7 +74119,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 303,
+      "line": 224,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -74234,22 +74154,12 @@
       "signature": "useAegisAutopilotHubLogic()"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#Container",
-      "name": "Container",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 9,
-      "hash": "9d649582d93c",
-      "signature": "export Container"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#HeaderBanner",
       "name": "HeaderBanner",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 18,
+      "line": 11,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -74259,39 +74169,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 26,
+      "line": 19,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#Title",
-      "name": "Title",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 40,
-      "hash": "e0a4a175d20e",
-      "signature": "export Title"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#Subtitle",
-      "name": "Subtitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 47,
-      "hash": "a1880a915eb7",
-      "signature": "export Subtitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#ControlsRow",
-      "name": "ControlsRow",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 54,
-      "hash": "9f1a7b5b41d5",
-      "signature": "export ControlsRow"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#SearchInput",
@@ -74299,19 +74179,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 62,
+      "line": 33,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#CategoryPills",
-      "name": "CategoryPills",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 79,
-      "hash": "4f7425c1a20a",
-      "signature": "export CategoryPills"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#CategoryPill",
@@ -74319,7 +74189,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 86,
+      "line": 50,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -74329,7 +74199,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 102,
+      "line": 66,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -74339,7 +74209,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 108,
+      "line": 72,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -74349,39 +74219,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 126,
+      "line": 90,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#DocCardTitle",
-      "name": "DocCardTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 137,
-      "hash": "5855e4ce16da",
-      "signature": "export DocCardTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#DocCardSummary",
-      "name": "DocCardSummary",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 144,
-      "hash": "e941c81a7f5e",
-      "signature": "export DocCardSummary"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#DocSubItemsList",
-      "name": "DocSubItemsList",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 151,
-      "hash": "236e2100bbaf",
-      "signature": "export DocSubItemsList"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#DocSubItemChip",
@@ -74389,19 +74229,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 158,
+      "line": 101,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#ViewerSubItemsNav",
-      "name": "ViewerSubItemsNav",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 175,
-      "hash": "c1e75784baab",
-      "signature": "export ViewerSubItemsNav"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#ViewerSubItemPill",
@@ -74409,19 +74239,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 187,
+      "line": 118,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#DocCardFooter",
-      "name": "DocCardFooter",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 208,
-      "hash": "29e338cc5cdf",
-      "signature": "export DocCardFooter"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts#ViewerOverlay",
@@ -74429,7 +74249,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 218,
+      "line": 139,
       "hash": "1fbfd66d4e71",
       "signature": "export ViewerOverlay"
     },
@@ -74439,7 +74259,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 310,
+      "line": 231,
       "hash": "6dea9cb03a7c",
       "signature": "export ViewerHeader"
     },
@@ -74449,7 +74269,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 319,
+      "line": 240,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -75977,22 +75797,12 @@
       "signature": "useAuroraSoftwareHubLogic()"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#Container",
-      "name": "Container",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 9,
-      "hash": "9d649582d93c",
-      "signature": "export Container"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#HeaderBanner",
       "name": "HeaderBanner",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 18,
+      "line": 11,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -76002,39 +75812,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 26,
+      "line": 19,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#Title",
-      "name": "Title",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 40,
-      "hash": "e0a4a175d20e",
-      "signature": "export Title"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#Subtitle",
-      "name": "Subtitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 47,
-      "hash": "a1880a915eb7",
-      "signature": "export Subtitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#ControlsRow",
-      "name": "ControlsRow",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 54,
-      "hash": "9f1a7b5b41d5",
-      "signature": "export ControlsRow"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#SearchInput",
@@ -76042,19 +75822,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 62,
+      "line": 33,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#CategoryPills",
-      "name": "CategoryPills",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 79,
-      "hash": "4f7425c1a20a",
-      "signature": "export CategoryPills"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#CategoryPill",
@@ -76062,7 +75832,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 86,
+      "line": 50,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -76072,7 +75842,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 102,
+      "line": 66,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -76082,7 +75852,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 108,
+      "line": 72,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -76092,39 +75862,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 126,
+      "line": 90,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#DocCardTitle",
-      "name": "DocCardTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 137,
-      "hash": "5855e4ce16da",
-      "signature": "export DocCardTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#DocCardSummary",
-      "name": "DocCardSummary",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 144,
-      "hash": "e941c81a7f5e",
-      "signature": "export DocCardSummary"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#DocSubItemsList",
-      "name": "DocSubItemsList",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 151,
-      "hash": "236e2100bbaf",
-      "signature": "export DocSubItemsList"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#DocSubItemChip",
@@ -76132,19 +75872,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 158,
+      "line": 101,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#ViewerSubItemsNav",
-      "name": "ViewerSubItemsNav",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 175,
-      "hash": "c1e75784baab",
-      "signature": "export ViewerSubItemsNav"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#ViewerSubItemPill",
@@ -76152,19 +75882,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 187,
+      "line": 118,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#DocCardFooter",
-      "name": "DocCardFooter",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 208,
-      "hash": "29e338cc5cdf",
-      "signature": "export DocCardFooter"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts#ViewerOverlay",
@@ -76172,7 +75892,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 218,
+      "line": 139,
       "hash": "1fbfd66d4e71",
       "signature": "export ViewerOverlay"
     },
@@ -76182,7 +75902,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 320,
+      "line": 241,
       "hash": "6dea9cb03a7c",
       "signature": "export ViewerHeader"
     },
@@ -76192,7 +75912,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 329,
+      "line": 250,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -89545,22 +89265,12 @@
       "signature": "react-component MargaretPlansHub"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#Container",
-      "name": "Container",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 11,
-      "hash": "9d649582d93c",
-      "signature": "export Container"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#HeaderBanner",
       "name": "HeaderBanner",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 20,
+      "line": 13,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -89570,39 +89280,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 28,
+      "line": 21,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#Title",
-      "name": "Title",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 42,
-      "hash": "e0a4a175d20e",
-      "signature": "export Title"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#Subtitle",
-      "name": "Subtitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 49,
-      "hash": "a1880a915eb7",
-      "signature": "export Subtitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#ControlsRow",
-      "name": "ControlsRow",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 56,
-      "hash": "9f1a7b5b41d5",
-      "signature": "export ControlsRow"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#SearchInput",
@@ -89610,19 +89290,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 64,
+      "line": 35,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#CategoryPills",
-      "name": "CategoryPills",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 81,
-      "hash": "4f7425c1a20a",
-      "signature": "export CategoryPills"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#CategoryPill",
@@ -89630,7 +89300,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 88,
+      "line": 52,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -89640,7 +89310,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 104,
+      "line": 68,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -89650,7 +89320,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 110,
+      "line": 74,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -89660,39 +89330,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 128,
+      "line": 92,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#DocCardTitle",
-      "name": "DocCardTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 139,
-      "hash": "5855e4ce16da",
-      "signature": "export DocCardTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#DocCardSummary",
-      "name": "DocCardSummary",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 146,
-      "hash": "e941c81a7f5e",
-      "signature": "export DocCardSummary"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#DocSubItemsList",
-      "name": "DocSubItemsList",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 153,
-      "hash": "236e2100bbaf",
-      "signature": "export DocSubItemsList"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#DocSubItemChip",
@@ -89700,19 +89340,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 160,
+      "line": 103,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#ViewerSubItemsNav",
-      "name": "ViewerSubItemsNav",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 177,
-      "hash": "c1e75784baab",
-      "signature": "export ViewerSubItemsNav"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#ViewerSubItemPill",
@@ -89720,19 +89350,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 189,
+      "line": 120,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts#DocCardFooter",
-      "name": "DocCardFooter",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 210,
-      "hash": "29e338cc5cdf",
-      "signature": "export DocCardFooter"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansViewer.style.ts#ViewerOverlay",
@@ -94153,6 +93773,106 @@
       "signature": "export QuickActionButton"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#Container",
+      "name": "Container",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 3,
+      "hash": "9d649582d93c",
+      "signature": "export Container"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#Title",
+      "name": "Title",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 12,
+      "hash": "e0a4a175d20e",
+      "signature": "export Title"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#Subtitle",
+      "name": "Subtitle",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 19,
+      "hash": "a1880a915eb7",
+      "signature": "export Subtitle"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#ControlsRow",
+      "name": "ControlsRow",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 26,
+      "hash": "9f1a7b5b41d5",
+      "signature": "export ControlsRow"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#CategoryPills",
+      "name": "CategoryPills",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 34,
+      "hash": "4f7425c1a20a",
+      "signature": "export CategoryPills"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#DocCardTitle",
+      "name": "DocCardTitle",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 41,
+      "hash": "5855e4ce16da",
+      "signature": "export DocCardTitle"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#DocCardSummary",
+      "name": "DocCardSummary",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 48,
+      "hash": "e941c81a7f5e",
+      "signature": "export DocCardSummary"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#DocSubItemsList",
+      "name": "DocSubItemsList",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 55,
+      "hash": "236e2100bbaf",
+      "signature": "export DocSubItemsList"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#ViewerSubItemsNav",
+      "name": "ViewerSubItemsNav",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 62,
+      "hash": "c1e75784baab",
+      "signature": "export ViewerSubItemsNav"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts#DocCardFooter",
+      "name": "DocCardFooter",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "line": 74,
+      "hash": "29e338cc5cdf",
+      "signature": "export DocCardFooter"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/shared/DataGridView.styles.ts#DataGridViewContainer",
       "name": "DataGridViewContainer",
       "kind": "export",
@@ -98340,22 +98060,12 @@
       "signature": "useZoeBusinessHubLogic()"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#Container",
-      "name": "Container",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 9,
-      "hash": "9d649582d93c",
-      "signature": "export Container"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#HeaderBanner",
       "name": "HeaderBanner",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 18,
+      "line": 11,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -98365,39 +98075,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 26,
+      "line": 19,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#Title",
-      "name": "Title",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 40,
-      "hash": "e0a4a175d20e",
-      "signature": "export Title"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#Subtitle",
-      "name": "Subtitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 47,
-      "hash": "a1880a915eb7",
-      "signature": "export Subtitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#ControlsRow",
-      "name": "ControlsRow",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 54,
-      "hash": "9f1a7b5b41d5",
-      "signature": "export ControlsRow"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#SearchInput",
@@ -98405,19 +98085,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 62,
+      "line": 33,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#CategoryPills",
-      "name": "CategoryPills",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 79,
-      "hash": "4f7425c1a20a",
-      "signature": "export CategoryPills"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#CategoryPill",
@@ -98425,7 +98095,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 86,
+      "line": 50,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -98435,7 +98105,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 102,
+      "line": 66,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -98445,7 +98115,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 108,
+      "line": 72,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -98455,39 +98125,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 126,
+      "line": 90,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#DocCardTitle",
-      "name": "DocCardTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 137,
-      "hash": "5855e4ce16da",
-      "signature": "export DocCardTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#DocCardSummary",
-      "name": "DocCardSummary",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 144,
-      "hash": "e941c81a7f5e",
-      "signature": "export DocCardSummary"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#DocSubItemsList",
-      "name": "DocSubItemsList",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 151,
-      "hash": "236e2100bbaf",
-      "signature": "export DocSubItemsList"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#DocSubItemChip",
@@ -98495,19 +98135,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 158,
+      "line": 101,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#ViewerSubItemsNav",
-      "name": "ViewerSubItemsNav",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 175,
-      "hash": "c1e75784baab",
-      "signature": "export ViewerSubItemsNav"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts#ViewerSubItemPill",
@@ -98515,7 +98145,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 187,
+      "line": 118,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
     },
@@ -136210,7 +135840,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
-      "line": 17,
+      "line": 25,
       "hash": "4e8d8014962f",
       "signature": "fetchJobOffers(status?: string)"
     },
@@ -136220,7 +135850,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
-      "line": 23,
+      "line": 31,
       "hash": "d4e1cb1b71fb",
       "signature": "createJobOfferDraft(values: JobOfferFormValues)",
       "rupId": "ACT-03-001"
@@ -136231,7 +135861,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
-      "line": 32,
+      "line": 40,
       "hash": "6e9dd6468e32",
       "signature": "transitionJobOffer(id: string,action: OfferTransitionAction)"
     },
@@ -136241,7 +135871,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
-      "line": 44,
+      "line": 52,
       "hash": "4c163a0266f5",
       "signature": "renderOfferPreviewApi(values: Partial<JobOfferFormValues>)"
     },
@@ -136251,9 +135881,29 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
-      "line": 55,
+      "line": 63,
       "hash": "e09ac42fb31f",
       "signature": "getOfferPdfUrl(id: string)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts#fetchHrOfferRoles",
+      "name": "fetchHrOfferRoles",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
+      "line": 67,
+      "hash": "7fcdd349e1af",
+      "signature": "fetchHrOfferRoles(track: CandidateTrack)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts#evaluateCandidateTrack",
+      "name": "evaluateCandidateTrack",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
+      "line": 76,
+      "hash": "978f47712c4a",
+      "signature": "evaluateCandidateTrack(body: EvaluateTrackPayload)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/hr-offers/hrOffers.constants.ts#HR_OFFERS_API_BASE",
@@ -136341,7 +135991,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/OfferLetterForm.tsx",
-      "line": 21,
+      "line": 27,
       "hash": "d9fdb120a6a0",
       "signature": "react-component OfferLetterForm"
     },
