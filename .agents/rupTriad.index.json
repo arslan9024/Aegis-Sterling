@@ -1,7 +1,7 @@
 {
   "version": "6.0.0",
-  "generatedAt": "2026-12-31T15:57:59.521Z",
-  "totalActions": 521,
+  "generatedAt": "2026-12-31T16:44:41.279Z",
+  "totalActions": 522,
   "orphanActions": 0,
   "triads": [
     {
@@ -3939,10 +3939,10 @@
       "o": "FE-OBJ-00-001",
       "m": [
         "SRV-ACT-00-062",
+        "SRV-ACT-00-064",
         "SRV-ACT-06-028",
         "SRV-ACT-06-029",
-        "SRV-FP-00-417",
-        "SRV-FP-00-418"
+        "SRV-FP-00-417"
       ],
       "s": 1
     },
@@ -3955,6 +3955,20 @@
         "SRV-ACT-00-063",
         "FE-API-00-001",
         "FE-API-00-002"
+      ],
+      "s": 1
+    },
+    {
+      "a": "ACT-00-139",
+      "f": 0,
+      "u": "AEGIS-CORE-00",
+      "o": "FE-OBJ-00-001",
+      "m": [
+        "SRV-ACT-00-064",
+        "SRV-ACT-00-062",
+        "SRV-ACT-06-028",
+        "SRV-ACT-06-029",
+        "SRV-FP-00-417"
       ],
       "s": 1
     },
@@ -5842,9 +5856,9 @@
       "m": [
         "SRV-ACT-06-028",
         "SRV-ACT-00-062",
+        "SRV-ACT-00-064",
         "SRV-ACT-06-029",
-        "SRV-FP-00-417",
-        "SRV-FP-00-418"
+        "SRV-FP-00-417"
       ],
       "s": 1
     },
@@ -5856,9 +5870,9 @@
       "m": [
         "SRV-ACT-06-029",
         "SRV-ACT-00-062",
+        "SRV-ACT-00-064",
         "SRV-ACT-06-028",
-        "SRV-FP-00-417",
-        "SRV-FP-00-418"
+        "SRV-FP-00-417"
       ],
       "s": 1
     },

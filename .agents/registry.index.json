@@ -1,24 +1,24 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-31T15:57:59.521Z",
-    "totalIndexed": 22601,
+    "generatedAt": "2026-12-31T16:44:41.279Z",
+    "totalIndexed": 22605,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 7760,
-      "FE": 14346,
+      "SRV": 7761,
+      "FE": 14349,
       "WEB": 495,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 13005,
-      "ACT": 521,
+      "OBJ": 13006,
+      "ACT": 522,
       "CMP": 2415,
       "API": 719,
       "OOP": 824,
-      "FP": 5117
+      "FP": 5119
     },
     "nextSeq": {
       "FE-ACT-00": 71,
@@ -54,7 +54,7 @@
       "FE-FP-03": 17,
       "FE-FP-04": 7,
       "FE-FP-05": 217,
-      "FE-FP-06": 413,
+      "FE-FP-06": 415,
       "FE-FP-07": 154,
       "FE-FP-08": 15,
       "FE-FP-09": 74,
@@ -68,7 +68,7 @@
       "FE-OBJ-03": 76,
       "FE-OBJ-04": 44,
       "FE-OBJ-05": 622,
-      "FE-OBJ-06": 2339,
+      "FE-OBJ-06": 2343,
       "FE-OBJ-07": 811,
       "FE-OBJ-08": 61,
       "FE-OBJ-09": 364,
@@ -84,7 +84,7 @@
       "FE-OOP-10": 5,
       "FE-OOP-11": 2,
       "FE-OOP-13": 7,
-      "SRV-ACT-00": 64,
+      "SRV-ACT-00": 65,
       "SRV-ACT-01": 2,
       "SRV-ACT-02": 5,
       "SRV-ACT-03": 2,
@@ -259,24 +259,6 @@
           "White-Caves-Web/src/app/properties/page.tsx",
           "White-Caves-Web/src/app/rent/[slug]/page.tsx",
           "White-Caves-Web/src/app/rent/page.tsx"
-        ]
-      },
-      {
-        "hash": "9515c5b2c4c7",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-00-2709",
-          "FE-OBJ-11-152",
-          "FE-OBJ-11-201",
-          "FE-OBJ-11-238",
-          "FE-OBJ-11-262"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-          "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts"
         ]
       },
       {
@@ -5377,6 +5359,18 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/dealTypes.ts",
           "White-Caves-Server/shared/contracts/dealTypes.ts"
+        ]
+      },
+      {
+        "hash": "9515c5b2c4c7",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-00-2709",
+          "FE-OBJ-11-238"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
+          "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts"
         ]
       },
       {
@@ -24294,7 +24288,7 @@
       "f": 6,
       "n": "DealPipelineKanban",
       "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/DealPipelineKanban.tsx",
-      "h": "b492a6c6e2a1",
+      "h": "0ba6f7efd8dd",
       "s": 1
     },
     {
@@ -50895,6 +50889,26 @@
       "n": "filterLeadsByType",
       "p": "White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts",
       "h": "c15ad7706d49",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-06-413",
+      "r": "FE",
+      "k": "FP",
+      "f": 6,
+      "n": "resolveDealPipelineSupervisor",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "h": "fb3392000ff3",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-06-414",
+      "r": "FE",
+      "k": "FP",
+      "f": 6,
+      "n": "buildTmsHandoffTasksForStage",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "h": "7c2c0fd4c0ba",
       "s": 1
     },
     {
@@ -110854,7 +110868,7 @@
       "f": 6,
       "n": "DealPipelineKanbanProps",
       "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/DealPipelineKanban.tsx",
-      "h": "7ed5c3af35b1",
+      "h": "8d4ade5de3ec",
       "s": 1
     },
     {
@@ -110934,7 +110948,7 @@
       "f": 6,
       "n": "PipelineDeal",
       "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipeline.types.ts",
-      "h": "186c6e91cf72",
+      "h": "2261b6a41c40",
       "s": 1
     },
     {
@@ -111288,6 +111302,16 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-06-2339",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "DealPipelineCategory",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipeline.types.ts",
+      "h": "410625680375",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-06-234",
       "r": "FE",
       "k": "OBJ",
@@ -111295,6 +111319,36 @@
       "n": "ViewerHeader",
       "p": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
       "h": "36e4918a7f33",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2340",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "PipelineSupervisorRoute",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipeline.types.ts",
+      "h": "3c4371fb12ff",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2341",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "DEAL_PIPELINE_SUPERVISOR_ROUTES",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "h": "b4ae1a1d6eb6",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2342",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "TmsHandoffTask",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "h": "a76481aafa0b",
       "s": 1
     },
     {
@@ -138205,7 +138259,7 @@
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
       "h": "9515c5b2c4c7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-153",
@@ -138695,7 +138749,7 @@
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
       "h": "9515c5b2c4c7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-202",
@@ -139305,7 +139359,7 @@
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
       "h": "9515c5b2c4c7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-263",
@@ -155788,6 +155842,16 @@
       "s": 1
     },
     {
+      "i": "SRV-ACT-00-064",
+      "r": "SRV",
+      "k": "ACT",
+      "f": 0,
+      "n": "dispatchCaptainTmsHandoff",
+      "p": "White-Caves-Server/src/captain/captain.controller.ts",
+      "h": "0681a98ce72d",
+      "s": 1
+    },
+    {
       "i": "SRV-ACT-01-001",
       "r": "SRV",
       "k": "ACT",
@@ -157314,7 +157378,7 @@
       "f": 6,
       "n": "updateCaptainLeadAvailability",
       "p": "White-Caves-Server/src/captain/captain.controller.ts",
-      "h": "587a2e463db7",
+      "h": "4a3dd1e9e644",
       "s": 1
     },
     {

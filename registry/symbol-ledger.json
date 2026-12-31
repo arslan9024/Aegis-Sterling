@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-31T15:44:46.459Z",
+  "generatedAt": "2026-12-31T15:58:34.276Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 17332,
+  "totalSymbols": 17333,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -67638,12 +67638,22 @@
       "signature": "react-component LindaWhatsAppCRMPage"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/App/App.pages.tsx#FLEET_ALLOWED_ROLES",
+      "name": "FLEET_ALLOWED_ROLES",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
+      "line": 48,
+      "hash": "4ae4b30dabf4",
+      "signature": "react-component FLEET_ALLOWED_ROLES"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/App/App.pages.tsx#CRMHubPage",
       "name": "CRMHubPage",
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 48,
+      "line": 56,
       "hash": "1c01f3223781",
       "signature": "react-component CRMHubPage"
     },
@@ -67653,7 +67663,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 49,
+      "line": 57,
       "hash": "455b2a30caef",
       "signature": "react-component ModernDashboardPage"
     },
@@ -67663,7 +67673,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 52,
+      "line": 60,
       "hash": "0d4b16faf302",
       "signature": "react-component ViewingsPage"
     },
@@ -67673,7 +67683,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 53,
+      "line": 61,
       "hash": "0e76a0d942d1",
       "signature": "react-component LeadDedupeReviewPage"
     },
@@ -67683,7 +67693,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 56,
+      "line": 64,
       "hash": "f7037bf54494",
       "signature": "react-component NadiaPage"
     },
@@ -67693,7 +67703,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 57,
+      "line": 65,
       "hash": "74b841e75dad",
       "signature": "react-component ArgentinaGoalPage"
     },
@@ -67703,7 +67713,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 58,
+      "line": 66,
       "hash": "7c059f870a57",
       "signature": "react-component SystemHealthPage"
     },
@@ -67713,7 +67723,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 59,
+      "line": 67,
       "hash": "78ad2ec5a759",
       "signature": "react-component LoginSecurityPage"
     },
@@ -67723,7 +67733,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 60,
+      "line": 68,
       "hash": "95ded7ed2c2d",
       "signature": "react-component WhatsAppDashboardPage"
     },
@@ -67733,7 +67743,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 61,
+      "line": 69,
       "hash": "b29c59ede7c9",
       "signature": "react-component WhatsAppChatbotPage"
     },
@@ -67743,7 +67753,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 62,
+      "line": 70,
       "hash": "821677acfdb1",
       "signature": "react-component WhatsAppAnalyticsPage"
     },
@@ -67753,7 +67763,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 63,
+      "line": 71,
       "hash": "d76d17cdbee0",
       "signature": "react-component WhatsAppSettingsPage"
     },
@@ -67763,7 +67773,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 64,
+      "line": 72,
       "hash": "ffc07cd9b69e",
       "signature": "react-component GovernanceDashboard"
     },
@@ -67773,7 +67783,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 67,
+      "line": 75,
       "hash": "b7276b4c4939",
       "signature": "react-component NotFoundPage"
     },
@@ -67783,7 +67793,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 68,
+      "line": 76,
       "hash": "b998c2327a74",
       "signature": "react-component AIIntelligencePage"
     },
@@ -67793,7 +67803,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 69,
+      "line": 77,
       "hash": "fef7c169a50e",
       "signature": "react-component PWAInstallPrompt"
     },
@@ -67803,7 +67813,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 72,
+      "line": 80,
       "hash": "69d9c1fb61aa",
       "signature": "react-component UAEPassSuccessPage"
     },
@@ -67813,7 +67823,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 73,
+      "line": 81,
       "hash": "7b121c4405bc",
       "signature": "react-component SignContractPage"
     },
@@ -67823,7 +67833,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 74,
+      "line": 82,
       "hash": "e7fd74eb2476",
       "signature": "react-component DesignSystemTest"
     },
@@ -67833,7 +67843,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 75,
+      "line": 83,
       "hash": "6a073679c82c",
       "signature": "react-component ValuationPage"
     },
@@ -67843,7 +67853,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 76,
+      "line": 84,
       "hash": "5400b8c04493",
       "signature": "react-component MarketIntelligencePage"
     },
@@ -67853,7 +67863,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 77,
+      "line": 85,
       "hash": "4f23798feede",
       "signature": "react-component BiometricPrompt"
     },
@@ -67863,7 +67873,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.pages.tsx",
-      "line": 88,
+      "line": 96,
       "hash": "682c7f48374b",
       "signature": "react-component WebVitalsTracker"
     },
@@ -71674,32 +71684,12 @@
       "signature": "export useAMLPolicyScreeningLogic"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts#WidgetHeader",
-      "name": "WidgetHeader",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 5,
-      "hash": "a7b10411c2c1",
-      "signature": "export WidgetHeader"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts#SectionTitle",
-      "name": "SectionTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 27,
-      "hash": "c620fb22340c",
-      "signature": "export SectionTitle"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts#FormGrid",
       "name": "FormGrid",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 41,
+      "line": 5,
       "hash": "2750f6e2207d",
       "signature": "export FormGrid"
     },
@@ -71709,7 +71699,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 48,
+      "line": 12,
       "hash": "4116e69e8a46",
       "signature": "export FormGroup"
     },
@@ -71719,7 +71709,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 78,
+      "line": 42,
       "hash": "2294e3400964",
       "signature": "export ToggleGroup"
     },
@@ -71729,7 +71719,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 111,
+      "line": 75,
       "hash": "00c6613f14ed",
       "signature": "export CheckboxGroup"
     },
@@ -71739,7 +71729,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 138,
+      "line": 102,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -71749,7 +71739,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 165,
+      "line": 129,
       "hash": "8a3e2d2f6881",
       "signature": "export ResultCard"
     },
@@ -122128,6 +122118,26 @@
       "line": 14,
       "hash": "1e037a7bb1f7",
       "signature": "export WidgetContainerCompact"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts#WidgetHeader",
+      "name": "WidgetHeader",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts",
+      "line": 36,
+      "hash": "a7b10411c2c1",
+      "signature": "export WidgetHeader"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts#SectionTitle",
+      "name": "SectionTitle",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts",
+      "line": 58,
+      "hash": "c620fb22340c",
+      "signature": "export SectionTitle"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/shared/widgetPrimitives.style.ts#WidgetRoot",
