@@ -1,14 +1,14 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-31T16:44:41.279Z",
-    "totalIndexed": 22605,
+    "generatedAt": "2026-12-31T16:49:20.632Z",
+    "totalIndexed": 22606,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
       "SRV": 7761,
-      "FE": 14349,
+      "FE": 14350,
       "WEB": 495,
       "AEG": 0
     },
@@ -18,7 +18,7 @@
       "CMP": 2415,
       "API": 719,
       "OOP": 824,
-      "FP": 5119
+      "FP": 5120
     },
     "nextSeq": {
       "FE-ACT-00": 71,
@@ -54,7 +54,7 @@
       "FE-FP-03": 17,
       "FE-FP-04": 7,
       "FE-FP-05": 217,
-      "FE-FP-06": 415,
+      "FE-FP-06": 416,
       "FE-FP-07": 154,
       "FE-FP-08": 15,
       "FE-FP-09": 74,
@@ -10458,7 +10458,7 @@
       "f": 0,
       "n": "AppView",
       "p": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "h": "e5c8931872a2",
+      "h": "5b2d8248e7bb",
       "s": 1
     },
     {
@@ -50909,6 +50909,16 @@
       "n": "buildTmsHandoffTasksForStage",
       "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
       "h": "7c2c0fd4c0ba",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-06-415",
+      "r": "FE",
+      "k": "FP",
+      "f": 6,
+      "n": "resolveTmsSlaEscalationTarget",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "h": "c0025e58cb65",
       "s": 1
     },
     {

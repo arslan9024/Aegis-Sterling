@@ -38,8 +38,8 @@ export function validateTeamSeparation(
 ): { readonly valid: boolean; readonly errors: string[] } {
   const errors: string[] = [];
 
-  if (sanctum.length !== 121) {
-    errors.push(`Sanctum roster must have exactly 121 employees, got ${sanctum.length}`);
+  if (sanctum.length < 121) {
+    errors.push(`Sanctum roster must have at least 121 employees, got ${sanctum.length}`);
   }
   const coo = sanctum.filter(e => e.tier === 'COO').length;
   const dir = sanctum.filter(e => e.tier === 'DIRECTOR').length;

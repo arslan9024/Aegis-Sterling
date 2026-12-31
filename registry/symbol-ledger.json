@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-31T15:58:34.276Z",
+  "generatedAt": "2026-12-31T16:49:54.178Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 17333,
+  "totalSymbols": 17335,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -61055,7 +61055,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 33,
+      "line": 42,
       "hash": "da7d0ed6ac38",
       "signature": "getCaptainDashboard(_req: Request,res: Response)"
     },
@@ -61065,9 +61065,20 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 73,
+      "line": 82,
       "hash": "e18285728c49",
       "signature": "verifyCaptainFiveKeyUnlock(req: Request,res: Response)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/captain/captain.controller.ts#dispatchCaptainTmsHandoff",
+      "name": "dispatchCaptainTmsHandoff",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/captain/captain.controller.ts",
+      "line": 125,
+      "hash": "b0df70f42de4",
+      "signature": "dispatchCaptainTmsHandoff(req: Request,res: Response)",
+      "rupId": "ACT-00-139"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/src/captain/captain.controller.ts#updateCaptainLeadAvailability",
@@ -61075,7 +61086,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 116,
+      "line": 141,
       "hash": "e384d9c3cd7b",
       "signature": "updateCaptainLeadAvailability(req: Request,res: Response)",
       "rupId": "ACT-06-099"
@@ -61086,7 +61097,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 160,
+      "line": 188,
       "hash": "cd6076673deb",
       "signature": "updateCaptainProfile(req: Request,res: Response)",
       "rupId": "ACT-00-136"
@@ -61097,7 +61108,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 177,
+      "line": 205,
       "hash": "36970b86f02d",
       "signature": "lookupCaptainOwner(req: Request,res: Response)"
     },
@@ -61107,7 +61118,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 197,
+      "line": 225,
       "hash": "1f97b102db24",
       "signature": "claimCaptainLead(req: Request,res: Response)"
     },
@@ -61117,7 +61128,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 211,
+      "line": 239,
       "hash": "0a93a5fb3574",
       "signature": "listCaptainLeads(req: Request,res: Response)"
     },
@@ -61127,7 +61138,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 234,
+      "line": 262,
       "hash": "0e3c16d72c12",
       "signature": "updateCaptainLeadStatus(req: Request,res: Response)",
       "rupId": "ACT-06-100"
@@ -61138,7 +61149,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 252,
+      "line": 280,
       "hash": "d0bb0060366c",
       "signature": "listCaptainInventory(req: Request,res: Response)"
     },
@@ -61198,7 +61209,7 @@
       "kind": "api-route",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.routes.ts",
-      "line": 26,
+      "line": 28,
       "hash": "66495be0f88a",
       "signature": "createCaptainRouter()",
       "rupId": "ACT-00-137"
@@ -71689,7 +71700,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 5,
+      "line": 9,
       "hash": "2750f6e2207d",
       "signature": "export FormGrid"
     },
@@ -71699,7 +71710,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 12,
+      "line": 16,
       "hash": "4116e69e8a46",
       "signature": "export FormGroup"
     },
@@ -71709,7 +71720,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 42,
+      "line": 46,
       "hash": "2294e3400964",
       "signature": "export ToggleGroup"
     },
@@ -71719,7 +71730,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 75,
+      "line": 79,
       "hash": "00c6613f14ed",
       "signature": "export CheckboxGroup"
     },
@@ -71729,7 +71740,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 102,
+      "line": 106,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -71739,7 +71750,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
-      "line": 129,
+      "line": 133,
       "hash": "8a3e2d2f6881",
       "signature": "export ResultCard"
     },
@@ -72264,22 +72275,12 @@
       "signature": "export useGoAMLRegistrationLogic"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts#WidgetHeader",
-      "name": "WidgetHeader",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 5,
-      "hash": "a7b10411c2c1",
-      "signature": "export WidgetHeader"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts#SectionTitle",
       "name": "SectionTitle",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 27,
+      "line": 5,
       "hash": "c620fb22340c",
       "signature": "export SectionTitle"
     },
@@ -72289,7 +72290,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 41,
+      "line": 19,
       "hash": "2750f6e2207d",
       "signature": "export FormGrid"
     },
@@ -72299,7 +72300,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 48,
+      "line": 26,
       "hash": "4116e69e8a46",
       "signature": "export FormGroup"
     },
@@ -72309,7 +72310,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 84,
+      "line": 62,
       "hash": "dacb7d689943",
       "signature": "export ThresholdWarning"
     },
@@ -72319,7 +72320,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 121,
+      "line": 99,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -72329,7 +72330,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
-      "line": 148,
+      "line": 126,
       "hash": "390988ea1c46",
       "signature": "export SuccessCard"
     },
@@ -72864,22 +72865,12 @@
       "signature": "export useOqoodRegistrationLogic"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts#WidgetHeader",
-      "name": "WidgetHeader",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 5,
-      "hash": "a7b10411c2c1",
-      "signature": "export WidgetHeader"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts#SectionTitle",
       "name": "SectionTitle",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 27,
+      "line": 5,
       "hash": "c620fb22340c",
       "signature": "export SectionTitle"
     },
@@ -72889,7 +72880,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 41,
+      "line": 19,
       "hash": "2750f6e2207d",
       "signature": "export FormGrid"
     },
@@ -72899,7 +72890,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 48,
+      "line": 26,
       "hash": "4116e69e8a46",
       "signature": "export FormGroup"
     },
@@ -72909,7 +72900,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 78,
+      "line": 56,
       "hash": "6df78c3b9fd6",
       "signature": "export FinancialSummary"
     },
@@ -72919,7 +72910,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 128,
+      "line": 106,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -72929,7 +72920,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
-      "line": 155,
+      "line": 133,
       "hash": "390988ea1c46",
       "signature": "export SuccessCard"
     },
@@ -73594,22 +73585,12 @@
       "signature": "export useTitleDeedVerificationLogic"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts#WidgetHeader",
-      "name": "WidgetHeader",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 5,
-      "hash": "a7b10411c2c1",
-      "signature": "export WidgetHeader"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts#FormGrid",
       "name": "FormGrid",
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 27,
+      "line": 5,
       "hash": "2750f6e2207d",
       "signature": "export FormGrid"
     },
@@ -73619,7 +73600,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 34,
+      "line": 12,
       "hash": "4116e69e8a46",
       "signature": "export FormGroup"
     },
@@ -73629,7 +73610,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 64,
+      "line": 42,
       "hash": "c890bb6b3138",
       "signature": "export QRUploadZone"
     },
@@ -73639,7 +73620,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 102,
+      "line": 80,
       "hash": "57cf07e83cca",
       "signature": "export ActionRow"
     },
@@ -73649,7 +73630,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 108,
+      "line": 86,
       "hash": "34d4dd3d3fa8",
       "signature": "export ValidateButton"
     },
@@ -73659,7 +73640,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 141,
+      "line": 119,
       "hash": "8a3e2d2f6881",
       "signature": "export ResultCard"
     },
@@ -73669,7 +73650,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 171,
+      "line": 149,
       "hash": "66054680fa9d",
       "signature": "export ResultHeader"
     },
@@ -73679,7 +73660,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 207,
+      "line": 185,
       "hash": "de4e1ce5ed28",
       "signature": "export DetailGrid"
     },
@@ -73689,7 +73670,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
-      "line": 213,
+      "line": 191,
       "hash": "97e06aac2d20",
       "signature": "export DetailItem"
     },
@@ -79138,9 +79119,49 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/DealPipelineKanban.tsx",
-      "line": 20,
+      "line": 27,
       "hash": "969f78faac1f",
       "signature": "react-component DealPipelineKanban"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts#DEAL_PIPELINE_SUPERVISOR_ROUTES",
+      "name": "DEAL_PIPELINE_SUPERVISOR_ROUTES",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "line": 11,
+      "hash": "6ab6de25c8ca",
+      "signature": "fp-function DEAL_PIPELINE_SUPERVISOR_ROUTES"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts#resolveDealPipelineSupervisor",
+      "name": "resolveDealPipelineSupervisor",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "line": 118,
+      "hash": "a93b69db4700",
+      "signature": "resolveDealPipelineSupervisor(category: DealPipelineCategory)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts#buildTmsHandoffTasksForStage",
+      "name": "buildTmsHandoffTasksForStage",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "line": 146,
+      "hash": "ff86baff683d",
+      "signature": "buildTmsHandoffTasksForStage(deal: PipelineDeal,toStage: DealStageId)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts#resolveTmsSlaEscalationTarget",
+      "name": "resolveTmsSlaEscalationTarget",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "line": 171,
+      "hash": "8eec64a96d26",
+      "signature": "resolveTmsSlaEscalationTarget(category: DealPipelineCategory,breachLevel: 1 | 2 | 3)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DepartmentManager/DepartmentCard.styles.ts#DepartmentCard",
@@ -176169,6 +176190,7 @@
     "ACT-00-127": "b1bdd243d143",
     "ACT-00-136": "cd6076673deb",
     "ACT-00-137": "66495be0f88a",
+    "ACT-00-139": "b0df70f42de4",
     "ACT-01-001": "fbc68c949a25",
     "ACT-02-002": "f6bdd8e066aa",
     "ACT-02-003": "b7eebcadb2ce",
