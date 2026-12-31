@@ -1,24 +1,24 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-30T11:12:47.942Z",
-    "totalIndexed": 22461,
+    "generatedAt": "2026-12-31T15:44:04.370Z",
+    "totalIndexed": 22600,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 7679,
-      "FE": 14322,
-      "WEB": 460,
+      "SRV": 7760,
+      "FE": 14345,
+      "WEB": 495,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 12915,
+      "OBJ": 13004,
       "ACT": 521,
-      "CMP": 2402,
-      "API": 718,
-      "OOP": 821,
-      "FP": 5084
+      "CMP": 2415,
+      "API": 719,
+      "OOP": 824,
+      "FP": 5117
     },
     "nextSeq": {
       "FE-ACT-00": 71,
@@ -35,25 +35,25 @@
       "FE-API-00": 23,
       "FE-API-02": 3,
       "FE-API-11": 4,
-      "FE-CMP-00": 488,
+      "FE-CMP-00": 489,
       "FE-CMP-02": 14,
       "FE-CMP-03": 10,
       "FE-CMP-04": 4,
-      "FE-CMP-05": 124,
-      "FE-CMP-06": 753,
+      "FE-CMP-05": 125,
+      "FE-CMP-06": 754,
       "FE-CMP-07": 159,
       "FE-CMP-08": 20,
-      "FE-CMP-09": 103,
+      "FE-CMP-09": 109,
       "FE-CMP-10": 126,
       "FE-CMP-11": 193,
       "FE-CMP-12": 297,
       "FE-CMP-13": 39,
-      "FE-FP-00": 1033,
+      "FE-FP-00": 1034,
       "FE-FP-01": 5,
       "FE-FP-02": 34,
       "FE-FP-03": 17,
       "FE-FP-04": 7,
-      "FE-FP-05": 216,
+      "FE-FP-05": 217,
       "FE-FP-06": 413,
       "FE-FP-07": 154,
       "FE-FP-08": 15,
@@ -62,20 +62,20 @@
       "FE-FP-11": 254,
       "FE-FP-12": 155,
       "FE-FP-13": 46,
-      "FE-OBJ-00": 2706,
+      "FE-OBJ-00": 2708,
       "FE-OBJ-01": 76,
       "FE-OBJ-02": 92,
-      "FE-OBJ-03": 75,
+      "FE-OBJ-03": 76,
       "FE-OBJ-04": 44,
-      "FE-OBJ-05": 621,
-      "FE-OBJ-06": 2336,
-      "FE-OBJ-07": 809,
+      "FE-OBJ-05": 622,
+      "FE-OBJ-06": 2339,
+      "FE-OBJ-07": 811,
       "FE-OBJ-08": 61,
-      "FE-OBJ-09": 362,
+      "FE-OBJ-09": 364,
       "FE-OBJ-10": 542,
       "FE-OBJ-11": 683,
       "FE-OBJ-12": 933,
-      "FE-OBJ-13": 175,
+      "FE-OBJ-13": 177,
       "FE-OOP-00": 35,
       "FE-OOP-01": 2,
       "FE-OOP-05": 5,
@@ -100,6 +100,7 @@
       "SRV-ACT-13": 3,
       "SRV-API-00": 135,
       "SRV-API-01": 10,
+      "SRV-API-02": 2,
       "SRV-API-03": 5,
       "SRV-API-04": 9,
       "SRV-API-05": 208,
@@ -110,32 +111,32 @@
       "SRV-API-10": 22,
       "SRV-API-11": 120,
       "SRV-API-12": 12,
-      "SRV-FP-00": 422,
+      "SRV-FP-00": 431,
       "SRV-FP-01": 7,
       "SRV-FP-02": 18,
       "SRV-FP-03": 30,
       "SRV-FP-04": 3,
       "SRV-FP-05": 1075,
-      "SRV-FP-06": 227,
+      "SRV-FP-06": 230,
       "SRV-FP-07": 145,
       "SRV-FP-08": 10,
-      "SRV-FP-09": 157,
+      "SRV-FP-09": 160,
       "SRV-FP-10": 86,
-      "SRV-FP-11": 315,
-      "SRV-FP-12": 59,
+      "SRV-FP-11": 321,
+      "SRV-FP-12": 60,
       "SRV-FP-13": 23,
-      "SRV-OBJ-00": 614,
+      "SRV-OBJ-00": 633,
       "SRV-OBJ-01": 17,
       "SRV-OBJ-02": 21,
       "SRV-OBJ-03": 60,
       "SRV-OBJ-04": 16,
-      "SRV-OBJ-05": 1492,
-      "SRV-OBJ-06": 473,
+      "SRV-OBJ-05": 1495,
+      "SRV-OBJ-06": 476,
       "SRV-OBJ-07": 173,
-      "SRV-OBJ-08": 7,
-      "SRV-OBJ-09": 116,
-      "SRV-OBJ-10": 155,
-      "SRV-OBJ-11": 425,
+      "SRV-OBJ-08": 8,
+      "SRV-OBJ-09": 138,
+      "SRV-OBJ-10": 156,
+      "SRV-OBJ-11": 431,
       "SRV-OBJ-12": 38,
       "SRV-OBJ-13": 51,
       "SRV-OOP-00": 57,
@@ -143,11 +144,11 @@
       "SRV-OOP-02": 2,
       "SRV-OOP-03": 4,
       "SRV-OOP-04": 3,
-      "SRV-OOP-05": 392,
+      "SRV-OOP-05": 393,
       "SRV-OOP-06": 66,
       "SRV-OOP-07": 30,
       "SRV-OOP-08": 2,
-      "SRV-OOP-09": 102,
+      "SRV-OOP-09": 104,
       "SRV-OOP-10": 25,
       "SRV-OOP-11": 84,
       "SRV-OOP-12": 10,
@@ -155,36 +156,36 @@
       "WEB-ACT-00": 6,
       "WEB-API-00": 2,
       "WEB-API-06": 4,
-      "WEB-CMP-00": 49,
+      "WEB-CMP-00": 53,
       "WEB-CMP-01": 2,
       "WEB-CMP-02": 4,
       "WEB-CMP-03": 2,
       "WEB-CMP-05": 3,
       "WEB-CMP-06": 7,
-      "WEB-CMP-07": 28,
+      "WEB-CMP-07": 29,
       "WEB-CMP-09": 7,
       "WEB-CMP-10": 3,
       "WEB-CMP-11": 3,
       "WEB-CMP-12": 4,
-      "WEB-FP-00": 49,
+      "WEB-FP-00": 51,
       "WEB-FP-01": 2,
-      "WEB-FP-02": 2,
-      "WEB-FP-05": 8,
-      "WEB-FP-06": 8,
+      "WEB-FP-02": 4,
+      "WEB-FP-05": 10,
+      "WEB-FP-06": 10,
       "WEB-FP-07": 38,
       "WEB-FP-10": 7,
-      "WEB-FP-11": 6,
-      "WEB-OBJ-00": 116,
+      "WEB-FP-11": 7,
+      "WEB-OBJ-00": 119,
       "WEB-OBJ-01": 7,
       "WEB-OBJ-02": 5,
       "WEB-OBJ-03": 2,
       "WEB-OBJ-05": 23,
-      "WEB-OBJ-06": 14,
-      "WEB-OBJ-07": 54,
+      "WEB-OBJ-06": 17,
+      "WEB-OBJ-07": 63,
       "WEB-OBJ-08": 14,
-      "WEB-OBJ-09": 8,
+      "WEB-OBJ-09": 10,
       "WEB-OBJ-10": 7,
-      "WEB-OBJ-11": 19,
+      "WEB-OBJ-11": 23,
       "WEB-OBJ-12": 3
     },
     "duplicateHashes": [
@@ -10444,7 +10445,7 @@
       "n": "AppRouter",
       "p": "White-Caves-Frontend/src/AppRouter.tsx",
       "h": "c4afb7f6d90c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-CMP-00-002",
@@ -10463,7 +10464,7 @@
       "f": 0,
       "n": "AppView",
       "p": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "h": "fa076ee23def",
+      "h": "20f870e9017b",
       "s": 1
     },
     {
@@ -11183,7 +11184,7 @@
       "f": 0,
       "n": "TopNavbar",
       "p": "White-Caves-Frontend/src/components/TopNavbar/TopNavbar.tsx",
-      "h": "816cbbae8638",
+      "h": "3a4c34ff8323",
       "s": 1
     },
     {
@@ -15307,6 +15308,16 @@
       "s": 1
     },
     {
+      "i": "FE-CMP-00-488",
+      "r": "FE",
+      "k": "CMP",
+      "f": 0,
+      "n": "ResponsiveLazyView",
+      "p": "White-Caves-Frontend/src/components/common/ResponsiveLazyView.tsx",
+      "h": "a2191e5b1696",
+      "s": 1
+    },
+    {
       "i": "FE-CMP-02-001",
       "r": "FE",
       "k": "CMP",
@@ -16787,6 +16798,16 @@
       "s": 1
     },
     {
+      "i": "FE-CMP-05-124",
+      "r": "FE",
+      "k": "CMP",
+      "f": 5,
+      "n": "BranchWorkspace",
+      "p": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
+      "h": "f38df89a2a47",
+      "s": 1
+    },
+    {
       "i": "FE-CMP-06-001",
       "r": "FE",
       "k": "CMP",
@@ -17023,7 +17044,7 @@
       "f": 6,
       "n": "AiAssistantManagerView",
       "p": "White-Caves-Frontend/src/components/crm/AiAssistantManager/AiAssistantManagerView.tsx",
-      "h": "75767b645f89",
+      "h": "16de1ca5fe57",
       "s": 1
     },
     {
@@ -24053,7 +24074,7 @@
       "f": 6,
       "n": "ProfilePreferencesTab",
       "p": "White-Caves-Frontend/src/pages/crm/profile/ProfilePreferencesTab.tsx",
-      "h": "2437c0eda2a8",
+      "h": "7b41a7533464",
       "s": 1
     },
     {
@@ -24304,6 +24325,16 @@
       "n": "ServerStatusLeadsView",
       "p": "White-Caves-Frontend/src/pages/serverStatus/leads/ServerStatusLeadsView.tsx",
       "h": "8123661dc611",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-06-753",
+      "r": "FE",
+      "k": "CMP",
+      "f": 6,
+      "n": "SocialLeadNurturePanel",
+      "p": "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/SocialLeadNurturePanel.tsx",
+      "h": "856cd5100fab",
       "s": 1
     },
     {
@@ -24943,7 +24974,7 @@
       "f": 7,
       "n": "REPropertyCard",
       "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyCard.tsx",
-      "h": "35f74a13ae72",
+      "h": "caddbde92fa6",
       "s": 1
     },
     {
@@ -24983,7 +25014,7 @@
       "f": 7,
       "n": "REPropertyManagerView",
       "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManagerView.tsx",
-      "h": "d74f74b7769d",
+      "h": "8eaf1445db29",
       "s": 1
     },
     {
@@ -26693,7 +26724,7 @@
       "f": 9,
       "n": "MarketingView",
       "p": "White-Caves-Frontend/src/components/crm/views/MarketingView.tsx",
-      "h": "99e727288a42",
+      "h": "769fb85ede89",
       "s": 1
     },
     {
@@ -27094,6 +27125,66 @@
       "n": "Metrics100Explorer",
       "p": "White-Caves-Frontend/src/components/analytics/metrics100/Metrics100Explorer.tsx",
       "h": "34c96302426b",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-09-103",
+      "r": "FE",
+      "k": "CMP",
+      "f": 9,
+      "n": "ReelsBatchStudio",
+      "p": "White-Caves-Frontend/src/components/marketing/social/ReelsBatchStudio.tsx",
+      "h": "5f30f2ad0a60",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-09-104",
+      "r": "FE",
+      "k": "CMP",
+      "f": 9,
+      "n": "SocialApprovalQueue",
+      "p": "White-Caves-Frontend/src/components/marketing/social/SocialApprovalQueue.tsx",
+      "h": "01a8149c6d40",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-09-105",
+      "r": "FE",
+      "k": "CMP",
+      "f": 9,
+      "n": "SocialCommandCenter",
+      "p": "White-Caves-Frontend/src/components/marketing/social/SocialCommandCenter.tsx",
+      "h": "86e6c825f3c7",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-09-106",
+      "r": "FE",
+      "k": "CMP",
+      "f": 9,
+      "n": "SocialContentCalendar",
+      "p": "White-Caves-Frontend/src/components/marketing/social/SocialContentCalendar.tsx",
+      "h": "73c22cce623e",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-09-107",
+      "r": "FE",
+      "k": "CMP",
+      "f": 9,
+      "n": "SocialPostComposer",
+      "p": "White-Caves-Frontend/src/components/marketing/social/SocialPostComposer.tsx",
+      "h": "6c8fc1bbb4f7",
+      "s": 1
+    },
+    {
+      "i": "FE-CMP-09-108",
+      "r": "FE",
+      "k": "CMP",
+      "f": 9,
+      "n": "SocialRoiAttributionCard",
+      "p": "White-Caves-Frontend/src/components/marketing/social/SocialRoiAttributionCard.tsx",
+      "h": "7774f72d2b4b",
       "s": 1
     },
     {
@@ -32013,7 +32104,7 @@
       "f": 12,
       "n": "MdExecutiveCockpit",
       "p": "White-Caves-Frontend/src/components/dashboard/cockpit/MdExecutiveCockpit.tsx",
-      "h": "9119e3747e50",
+      "h": "baa9030d7bc0",
       "s": 1
     },
     {
@@ -33153,7 +33244,7 @@
       "f": 12,
       "n": "ModernDashboardPage",
       "p": "White-Caves-Frontend/src/pages/dashboard/ModernDashboardPage.tsx",
-      "h": "aabb88320ee9",
+      "h": "0ffc544a9f52",
       "s": 1
     },
     {
@@ -33633,7 +33724,7 @@
       "f": 0,
       "n": "registerAndLoginViaApi",
       "p": "White-Caves-Frontend/e2e/fixtures/subdomainSso.fixture.ts",
-      "h": "64f705426786",
+      "h": "19b80ebf8233",
       "s": 1
     },
     {
@@ -33643,7 +33734,7 @@
       "f": 0,
       "n": "logoutViaApi",
       "p": "White-Caves-Frontend/e2e/fixtures/subdomainSso.fixture.ts",
-      "h": "32a19686ca9b",
+      "h": "d786214f7e4e",
       "s": 1
     },
     {
@@ -34203,7 +34294,7 @@
       "f": 0,
       "n": "renderMdSovereignRoutes",
       "p": "White-Caves-Frontend/src/components/App/App.sovereignRoutes.tsx",
-      "h": "4ea7f8cdc9d7",
+      "h": "8ffdaa49c558",
       "s": 1
     },
     {
@@ -34964,6 +35055,16 @@
       "n": "selectActiveEntity",
       "p": "White-Caves-Frontend/src/utils/masterDetailSelection.fp.ts",
       "h": "95a09433d34e",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-1033",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "evaluateMdSubdomainAccess",
+      "p": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "h": "34e7ab3e89ce",
       "s": 1
     },
     {
@@ -38403,7 +38504,7 @@
       "f": 0,
       "n": "useSubdomainIngress",
       "p": "White-Caves-Frontend/src/hooks/useSubdomainIngress.ts",
-      "h": "639b784b7dfe",
+      "h": "a05044e48032",
       "s": 1
     },
     {
@@ -39043,7 +39144,7 @@
       "f": 0,
       "n": "resolveServerStatusTab",
       "p": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "h": "c82e2078b671",
+      "h": "993a63d91479",
       "s": 1
     },
     {
@@ -39053,7 +39154,7 @@
       "f": 0,
       "n": "resolveServerStatusRoute",
       "p": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "h": "72a5c9e11cee",
+      "h": "60f324a47396",
       "s": 1
     },
     {
@@ -39063,7 +39164,7 @@
       "f": 0,
       "n": "resolveActivePublicItemId",
       "p": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "h": "39d7c7091afd",
+      "h": "b135a8f9e343",
       "s": 1
     },
     {
@@ -43003,7 +43104,7 @@
       "f": 0,
       "n": "getOriginForRole",
       "p": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "h": "f2f1ae41f170",
+      "h": "3792d2336da1",
       "s": 1
     },
     {
@@ -43023,7 +43124,7 @@
       "f": 0,
       "n": "resolvePostLoginDestination",
       "p": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "h": "b5e83d4f957e",
+      "h": "d61b3c770342",
       "s": 1
     },
     {
@@ -43283,7 +43384,7 @@
       "f": 0,
       "n": "resolveSubdomainIngress",
       "p": "White-Caves-Frontend/src/utils/subdomainIngressResolver.ts",
-      "h": "ee2f02641cd7",
+      "h": "23ef450fd6a9",
       "s": 1
     },
     {
@@ -46664,6 +46765,16 @@
       "n": "toPairingAccount",
       "p": "White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts",
       "h": "bf46e6187bdd",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-05-216",
+      "r": "FE",
+      "k": "FP",
+      "f": 5,
+      "n": "renderOntologyRoutes",
+      "p": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
+      "h": "c9a5e40a4118",
       "s": 1
     },
     {
@@ -51143,7 +51254,7 @@
       "f": 7,
       "n": "useREPropertyManager",
       "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.logic.ts",
-      "h": "5fbde6dfba11",
+      "h": "a3826beaa951",
       "s": 1
     },
     {
@@ -57003,7 +57114,7 @@
       "f": 11,
       "n": "finalizeAuthenticatedSession",
       "p": "White-Caves-Frontend/src/utils/authSession.ts",
-      "h": "dba89efcb4d9",
+      "h": "ba0831c18979",
       "s": 1
     },
     {
@@ -57163,7 +57274,7 @@
       "f": 11,
       "n": "buildAuthGatewayUrl",
       "p": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "h": "71005aee1c22",
+      "h": "5b691768ac43",
       "s": 1
     },
     {
@@ -58833,7 +58944,7 @@
       "f": 12,
       "n": "resolveRoleDashboardUrl",
       "p": "White-Caves-Frontend/src/utils/authRedirect.fp.ts",
-      "h": "e444ab5bdeb1",
+      "h": "d7c396f31165",
       "s": 1
     },
     {
@@ -59633,7 +59744,7 @@
       "f": 0,
       "n": "FRONTEND_ROUTES",
       "p": "White-Caves-Frontend/shared/contracts/ports.constants.ts",
-      "h": "fbc88b69dd65",
+      "h": "e21370f2104d",
       "s": 1
     },
     {
@@ -66843,7 +66954,7 @@
       "f": 0,
       "n": "PORTAL_REGISTRY",
       "p": "White-Caves-Frontend/src/config/portalRegistry.ts",
-      "h": "f65940cf196d",
+      "h": "e4e8aef18c81",
       "s": 1
     },
     {
@@ -71973,7 +72084,7 @@
       "f": 0,
       "n": "ServerStatusActiveTab",
       "p": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "h": "143556516128",
+      "h": "fc3959dc583f",
       "s": 1
     },
     {
@@ -77633,7 +77744,7 @@
       "f": 0,
       "n": "CAPTAIN_ORIGIN",
       "p": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "h": "6e1d66ce44bd",
+      "h": "a93c931cb57a",
       "s": 1
     },
     {
@@ -77743,7 +77854,7 @@
       "f": 0,
       "n": "SubdomainResolution",
       "p": "White-Caves-Frontend/src/utils/subdomainIngressResolver.ts",
-      "h": "ac1b9d1fb158",
+      "h": "099af5708017",
       "s": 1
     },
     {
@@ -79064,6 +79175,26 @@
       "n": "IdentifiableEntity",
       "p": "White-Caves-Frontend/src/utils/masterDetailSelection.fp.ts",
       "h": "6fe82d31faf5",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2706",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ResponsiveLazyViewProps",
+      "p": "White-Caves-Frontend/src/components/common/ResponsiveLazyView.tsx",
+      "h": "ee680077a240",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2707",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "MdSubdomainAccessDecision",
+      "p": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "h": "12792f5c5a36",
       "s": 1
     },
     {
@@ -88757,6 +88888,16 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-03-075",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 3,
+      "n": "EMPLOYEE_ORIGIN",
+      "p": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
+      "h": "ceedbe35346c",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-04-001",
       "r": "FE",
       "k": "OBJ",
@@ -95213,7 +95354,7 @@
       "f": 5,
       "n": "SUBDOMAIN_MATRIX",
       "p": "White-Caves-Frontend/src/routing/subdomainOntology.constants.ts",
-      "h": "39fdda1ff865",
+      "h": "4f8794fc34f1",
       "s": 1
     },
     {
@@ -95223,7 +95364,7 @@
       "f": 5,
       "n": "LEGACY_FLAT_ROUTE_MAP",
       "p": "White-Caves-Frontend/src/routing/subdomainOntology.constants.ts",
-      "h": "3ef9f02e0605",
+      "h": "855058d4e63b",
       "s": 1
     },
     {
@@ -95233,7 +95374,7 @@
       "f": 5,
       "n": "RoleSubdomain",
       "p": "White-Caves-Frontend/src/routing/subdomainOntology.types.ts",
-      "h": "ab9ce726ed6e",
+      "h": "579d4a37e7d8",
       "s": 1
     },
     {
@@ -95253,7 +95394,7 @@
       "f": 5,
       "n": "SubdomainRole",
       "p": "White-Caves-Frontend/src/routing/subdomainOntology.types.ts",
-      "h": "e46f5a9465f0",
+      "h": "c1985523ae51",
       "s": 1
     },
     {
@@ -95384,6 +95525,16 @@
       "n": "TuiWhatsAppPairingModalProps",
       "p": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppPairingModal.tsx",
       "h": "7229087f1356",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-05-621",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 5,
+      "n": "EmployeeSubType",
+      "p": "White-Caves-Frontend/src/routing/subdomainOntology.types.ts",
+      "h": "8c4c59098668",
       "s": 1
     },
     {
@@ -111077,6 +111228,36 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-06-2336",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "NurtureStage",
+      "p": "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/SocialLeadNurturePanel.tsx",
+      "h": "1718b4f2fcb2",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2337",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "SocialNurtureItem",
+      "p": "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/SocialLeadNurturePanel.tsx",
+      "h": "7d00f6c4e842",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2338",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "SocialLeadNurturePanelProps",
+      "p": "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/SocialLeadNurturePanel.tsx",
+      "h": "5fab286937c3",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-06-234",
       "r": "FE",
       "k": "OBJ",
@@ -120963,7 +121144,7 @@
       "f": 7,
       "n": "REPropertyType",
       "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.types.ts",
-      "h": "c532d9838fb4",
+      "h": "3c255eaa4082",
       "s": 1
     },
     {
@@ -120993,7 +121174,7 @@
       "f": 7,
       "n": "REPropertyNode",
       "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.types.ts",
-      "h": "397825283459",
+      "h": "5aaf32b3cd12",
       "s": 1
     },
     {
@@ -121003,7 +121184,7 @@
       "f": 7,
       "n": "REPropertyFilterState",
       "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.types.ts",
-      "h": "f4ef4d99aa8f",
+      "h": "c33e6fc4e6ea",
       "s": 1
     },
     {
@@ -126817,6 +126998,26 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-07-809",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 7,
+      "n": "PropertyUsageCategory",
+      "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.types.ts",
+      "h": "fda4eebfcdb9",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-07-810",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 7,
+      "n": "ConstructionStatus",
+      "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.types.ts",
+      "h": "3dd1939936d3",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-08-001",
       "r": "FE",
       "k": "OBJ",
@@ -131024,6 +131225,26 @@
       "n": "CaptainMarketSegment",
       "p": "White-Caves-Frontend/src/features/captain/captain.types.ts",
       "h": "d0569d65045c",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-09-362",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SaleMarketType",
+      "p": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.types.ts",
+      "h": "9f7f7bee842c",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-09-363",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialRoiAttributionCardProps",
+      "p": "White-Caves-Frontend/src/components/marketing/social/SocialRoiAttributionCard.tsx",
+      "h": "7c2cebeab4fa",
       "s": 1
     },
     {
@@ -154317,13 +154538,33 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-13-175",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 13,
+      "n": "MD_LOCKED_PATHS",
+      "p": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "h": "2b20071ecda9",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-13-176",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 13,
+      "n": "MD_SUBDOMAIN_HOST",
+      "p": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "h": "90d50b173e70",
+      "s": 1
+    },
+    {
       "i": "FE-OOP-00-001",
       "r": "FE",
       "k": "OOP",
       "f": 0,
       "n": "BasePortalAdapter",
       "p": "White-Caves-Frontend/src/adapters/BasePortalAdapter.ts",
-      "h": "8fcf07c6bbb5",
+      "h": "63f62037889b",
       "s": 1
     },
     {
@@ -155053,7 +155294,7 @@
       "f": 0,
       "n": "createLimiter",
       "p": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "h": "36c940b08d54",
+      "h": "ce0053be3eb8",
       "s": 1
     },
     {
@@ -158743,7 +158984,7 @@
       "f": 0,
       "n": "createHrOffersRouter",
       "p": "White-Caves-Server/server/routes/hrOffers.routes.ts",
-      "h": "4e73594f862d",
+      "h": "a64f4833b3a8",
       "s": 1
     },
     {
@@ -158923,7 +159164,7 @@
       "f": 0,
       "n": "mountDomainRoutes",
       "p": "White-Caves-Server/server/routes/registry.ts",
-      "h": "737493887ad4",
+      "h": "d6ba85ea8572",
       "s": 1
     },
     {
@@ -158933,7 +159174,7 @@
       "f": 0,
       "n": "mountSovereignRoutes",
       "p": "White-Caves-Server/server/routes/sovereignRoutesRegistry.ts",
-      "h": "e67abaf99a86",
+      "h": "4cef4d42dc6c",
       "s": 1
     },
     {
@@ -159094,6 +159335,16 @@
       "n": "getMetaClient",
       "p": "White-Caves-Server/server/controllers/metaWebhook/metaWebhookCommon.ts",
       "h": "f2bc8b38db95",
+      "s": 1
+    },
+    {
+      "i": "SRV-API-02-001",
+      "r": "SRV",
+      "k": "API",
+      "f": 2,
+      "n": "createConciergeSocialRouter",
+      "p": "White-Caves-Server/server/routes/conciergeSocial.routes.ts",
+      "h": "2a05b509ff74",
       "s": 1
     },
     {
@@ -161503,7 +161754,7 @@
       "f": 6,
       "n": "listLeads",
       "p": "White-Caves-Server/server/controllers/leads/leadQueryController.ts",
-      "h": "e22154a58b58",
+      "h": "428ad6f282fa",
       "s": 1
     },
     {
@@ -162333,7 +162584,7 @@
       "f": 7,
       "n": "listProperties",
       "p": "White-Caves-Server/server/controllers/properties/propertyQueryController.ts",
-      "h": "2f2adf5eb71e",
+      "h": "59cdb6392651",
       "s": 1
     },
     {
@@ -164663,7 +164914,7 @@
       "f": 0,
       "n": "seedUsers",
       "p": "White-Caves-Server/prisma/seed_chunks/seedUsers.ts",
-      "h": "0a2c14e240da",
+      "h": "564441102a59",
       "s": 1
     },
     {
@@ -168853,7 +169104,97 @@
       "f": 0,
       "n": "requireDataClassification",
       "p": "White-Caves-Server/src/middleware/dataClassification.ts",
-      "h": "f698bc0a153f",
+      "h": "b0b3cd8d5312",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-422",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "resolveDataClassification",
+      "p": "White-Caves-Server/src/middleware/dataClassification.fp.ts",
+      "h": "606ac75ef142",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-423",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "projectByClassification",
+      "p": "White-Caves-Server/src/middleware/dataClassification.fp.ts",
+      "h": "591dffa6af1e",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-424",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "enforceDataClassificationMatrix",
+      "p": "White-Caves-Server/src/middleware/dataClassification.ts",
+      "h": "f5a4eb7264a7",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-425",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "resolveClearanceTier",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "d020fd3e7df7",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-426",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "projectByClearance",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "3db78b60bf7f",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-427",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "buildOwnershipWhereClause",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "43b0222ebacc",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-428",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "isRecordOwnedByActor",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "cbfc09adfefd",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-429",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "scopeRecordsToActor",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "bca99aa2e9d2",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-430",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "stripAeg043pFields",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "a9155d668182",
       "s": 1
     },
     {
@@ -182393,7 +182734,37 @@
       "f": 6,
       "n": "listCaptainLeads",
       "p": "White-Caves-Server/src/captain/captain.controller.ts",
-      "h": "6c427d477aae",
+      "h": "bf4e5cc64c66",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-06-227",
+      "r": "SRV",
+      "k": "FP",
+      "f": 6,
+      "n": "sanitizeOutboundWhatsAppText",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "1d1dbf643431",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-06-228",
+      "r": "SRV",
+      "k": "FP",
+      "f": 6,
+      "n": "computeQualificationScore",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "ee06a13a465d",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-06-229",
+      "r": "SRV",
+      "k": "FP",
+      "f": 6,
+      "n": "buildQualificationReply",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "0aad9127a5df",
       "s": 1
     },
     {
@@ -183813,7 +184184,7 @@
       "f": 7,
       "n": "listCaptainInventory",
       "p": "White-Caves-Server/src/captain/captain.controller.ts",
-      "h": "109cb4a7e75e",
+      "h": "5563be312e45",
       "s": 1
     },
     {
@@ -185484,6 +185855,36 @@
       "n": "maskPiiValue",
       "p": "White-Caves-Server/server/services/sales/pdfVault.fp.ts",
       "h": "e8d1276c72a6",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-09-157",
+      "r": "SRV",
+      "k": "FP",
+      "f": 9,
+      "n": "generateShortVideoScript",
+      "p": "White-Caves-Server/server/services/marketing/shortVideoScript.fp.ts",
+      "h": "cf64f1db0044",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-09-158",
+      "r": "SRV",
+      "k": "FP",
+      "f": 9,
+      "n": "calculateSocialRoas",
+      "p": "White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts",
+      "h": "87c27171874f",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-09-159",
+      "r": "SRV",
+      "k": "FP",
+      "f": 9,
+      "n": "aggregateSocialRoas",
+      "p": "White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts",
+      "h": "4451de83bf01",
       "s": 1
     },
     {
@@ -189477,6 +189878,66 @@
       "s": 1
     },
     {
+      "i": "SRV-FP-11-315",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "getMdFounderEmail",
+      "p": "White-Caves-Server/server/middleware/mdFounderGuard.fp.ts",
+      "h": "51910412fdd1",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-11-316",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "isMdFounderUser",
+      "p": "White-Caves-Server/server/middleware/mdFounderGuard.fp.ts",
+      "h": "7bc0b581c729",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-11-317",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "requireMdFounder",
+      "p": "White-Caves-Server/server/middleware/mdFounderGuard.ts",
+      "h": "29375ab99938",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-11-318",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "flattenVideoScriptText",
+      "p": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "h": "c940bdcc6472",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-11-319",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "validateSocialPostGuard",
+      "p": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "h": "5d57fe5501eb",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-11-320",
+      "r": "SRV",
+      "k": "FP",
+      "f": 11,
+      "n": "buildDeterministicUtmCampaign",
+      "p": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "h": "e25029c819c5",
+      "s": 1
+    },
+    {
       "i": "SRV-FP-12-001",
       "r": "SRV",
       "k": "FP",
@@ -190054,6 +190515,16 @@
       "n": "getCaptainDashboard",
       "p": "White-Caves-Server/src/captain/captain.controller.ts",
       "h": "6d73156b8387",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-12-059",
+      "r": "SRV",
+      "k": "FP",
+      "f": 12,
+      "n": "isVerifiedManagingDirector",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "4b860cbc916c",
       "s": 1
     },
     {
@@ -196404,6 +196875,196 @@
       "n": "DATA_CLASSIFICATION_HEADER",
       "p": "White-Caves-Server/src/middleware/dataClassification.ts",
       "h": "e2c753e6a522",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-614",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "RealEstateSupervisorSeed",
+      "p": "White-Caves-Server/prisma/seed_chunks/seedRealEstateSupervisors.ts",
+      "h": "9403ed98b9ae",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-615",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DataClassificationRule",
+      "p": "White-Caves-Server/src/middleware/dataClassification.data.ts",
+      "h": "af72425d6bef",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-616",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DEFAULT_UNREGISTERED_CLASSIFICATION",
+      "p": "White-Caves-Server/src/middleware/dataClassification.data.ts",
+      "h": "9ac4a50b5a61",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-617",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "DATA_CLASSIFICATION_MATRIX",
+      "p": "White-Caves-Server/src/middleware/dataClassification.data.ts",
+      "h": "9b3237ce1c65",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-618",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ClassificationAllowlist",
+      "p": "White-Caves-Server/src/middleware/dataClassification.fp.ts",
+      "h": "14bbc13d8380",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-619",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ClearanceTier",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "133ece6b46ea",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-620",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ScopedRole",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "75b3b1902da5",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-621",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "CallerContext",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "3924fb73a233",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-622",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "TIER_1_PUBLIC_FIELDS",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "408404d298a9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-623",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "TIER_2_FORBIDDEN_PUBLIC_FIELDS",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "05f41a467029",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-624",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "TIER_2_SCOPED_FIELDS",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "8ed385de68d6",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-625",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "TIER_3_CONFIDENTIAL_FIELDS",
+      "p": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "h": "9e6cb16b5879",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-626",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "SCOPED_INTERNAL_ROLES",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "d7106a25dafb",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-627",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ScopedInternalRole",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "a83c237a988e",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-628",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "AEG_043_P_STRIPPED_FIELDS",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "057abac3732c",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-629",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "Aeg043pStrippedField",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "a7813c1e8693",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-630",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "OwnershipActor",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "0828c7a45fb4",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-631",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "OwnableRecord",
+      "p": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "h": "f8072a169bbf",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-632",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "servicesRouter",
+      "p": "White-Caves-Server/src/routes/services.routes.ts",
+      "h": "c9ad663081ee",
       "s": 1
     },
     {
@@ -203914,6 +204575,36 @@
       "n": "FallbackPairingParams",
       "p": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts",
       "h": "4bc7a5cf12af",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1492",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "NurtureSession",
+      "p": "White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts",
+      "h": "999c4688a9b9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1493",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "ServiceResult",
+      "p": "White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts",
+      "h": "36cfb96e5c87",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1494",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "NurturePrismaPort",
+      "p": "White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts",
+      "h": "fb3f24bb006e",
       "s": 1
     },
     {
@@ -217137,6 +217828,36 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-06-473",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 6,
+      "n": "QualificationStage",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "df07d92d1ac3",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-06-474",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 6,
+      "n": "SocialLeadContext",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "5e3f7a898eb7",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-06-475",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 6,
+      "n": "QualificationReply",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "405e6d86c8f3",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-07-001",
       "r": "SRV",
       "k": "OBJ",
@@ -218917,6 +219638,16 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-08-007",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 8,
+      "n": "adminUsersRouter",
+      "p": "White-Caves-Server/server/routes/adminUsers.ts",
+      "h": "75439ef4912c",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-09-001",
       "r": "SRV",
       "k": "OBJ",
@@ -220064,6 +220795,226 @@
       "n": "EbitdaReport",
       "p": "White-Caves-Server/shared/contracts/ebitda.types.ts",
       "h": "8db684e67630",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-116",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "socialMarketingRouter",
+      "p": "White-Caves-Server/server/routes/socialMarketing.routes.ts",
+      "h": "6942aab5b15f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-117",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "GenerateShortVideoScriptInput",
+      "p": "White-Caves-Server/server/services/marketing/shortVideoScript.fp.ts",
+      "h": "1a646b1ca57a",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-118",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialAttributionStore",
+      "p": "White-Caves-Server/server/services/marketing/socialAttribution.service.ts",
+      "h": "219a2cac30e8",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-119",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "AttributeLeadResult",
+      "p": "White-Caves-Server/server/services/marketing/socialAttribution.service.ts",
+      "h": "ed994145cc08",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-120",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "PublishSocialPostRequest",
+      "p": "White-Caves-Server/server/services/marketing/socialPublisher.service.ts",
+      "h": "a98d6a2df6cf",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-121",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "PublishSocialPostResult",
+      "p": "White-Caves-Server/server/services/marketing/socialPublisher.service.ts",
+      "h": "02756930e7f1",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-122",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "socialPublisherService",
+      "p": "White-Caves-Server/server/services/marketing/socialPublisher.service.ts",
+      "h": "df670c45db10",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-123",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialRoasInput",
+      "p": "White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts",
+      "h": "a07569fba50b",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-124",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialPlatform",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "c39d6d8153e0",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-125",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialPostFormat",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "9f60b65bf62e",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-126",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialPostStatus",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "45ee6a94231f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-127",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "VideoDurationSeconds",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "6a55636d2d4c",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-128",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "VideoScriptSegment",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "63f79fab11cd",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-129",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "ShortVideoScript",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "aa3fc17ee7b8",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-130",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialRoasMetrics",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "87155b83531c",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-131",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "BatchVideoScriptRequestItem",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "e4d6661b5e28",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-132",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "BatchVideoScriptResultItem",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "ce2240e00626",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-133",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "VideoScriptDTO",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "3c7e8145dac0",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-134",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "GenerateVideoScriptRequest",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "e0860fb4a1c9",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-135",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialAccountDTO",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "d674bec2ebfb",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-136",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialPostDTO",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "dc664daf183f",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-09-137",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SocialCampaignMetricDTO",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "ea36f58d8fff",
       "s": 1
     },
     {
@@ -221604,6 +222555,16 @@
       "n": "UAE_STANDARD_VAT_RATE",
       "p": "White-Caves-Server/shared/contracts/ebitda.types.ts",
       "h": "f0ae173ac3b3",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-10-155",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 10,
+      "n": "PaymentMethod",
+      "p": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "h": "ae295035bf6f",
       "s": 1
     },
     {
@@ -225844,6 +226805,66 @@
       "n": "WaWebAuthProbe",
       "p": "White-Caves-Server/server/services/whatsapp/vault/sessionVaultArchive.fp.ts",
       "h": "1bfd179c8aed",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-11-425",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 11,
+      "n": "MdFounderPrincipal",
+      "p": "White-Caves-Server/server/middleware/mdFounderGuard.fp.ts",
+      "h": "a1e2b7c9a80b",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-11-426",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 11,
+      "n": "MdFounderDecision",
+      "p": "White-Caves-Server/server/middleware/mdFounderGuard.fp.ts",
+      "h": "cf22b4070a9d",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-11-427",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 11,
+      "n": "SocialPostValidationInput",
+      "p": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "h": "acd97f7f8429",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-11-428",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 11,
+      "n": "evaluateSocialPostGuard",
+      "p": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "h": "0973f4dd3de4",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-11-429",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 11,
+      "n": "SocialGuardViolation",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "dd379403fc1c",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-11-430",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 11,
+      "n": "SocialGuardResult",
+      "p": "White-Caves-Server/shared/contracts/socialMarketing.contracts.ts",
+      "h": "b54031f3beb4",
       "s": 1
     },
     {
@@ -231257,6 +232278,16 @@
       "s": 1
     },
     {
+      "i": "SRV-OOP-05-392",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 5,
+      "n": "LindaSocialNurtureService",
+      "p": "White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts",
+      "h": "af7df44c3b77",
+      "s": 1
+    },
+    {
       "i": "SRV-OOP-06-001",
       "r": "SRV",
       "k": "OOP",
@@ -233217,6 +234248,26 @@
       "s": 1
     },
     {
+      "i": "SRV-OOP-09-102",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 9,
+      "n": "SocialAttributionService",
+      "p": "White-Caves-Server/server/services/marketing/socialAttribution.service.ts",
+      "h": "9825cd21a0ed",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-09-103",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 9,
+      "n": "SocialPublisherService",
+      "p": "White-Caves-Server/server/services/marketing/socialPublisher.service.ts",
+      "h": "1dadd789a08c",
+      "s": 1
+    },
+    {
       "i": "SRV-OOP-10-001",
       "r": "SRV",
       "k": "OOP",
@@ -234553,7 +235604,7 @@
       "f": 6,
       "n": "POST",
       "p": "White-Caves-Web/src/app/api/webhooks/leads/route.ts",
-      "h": "56a020fd6651",
+      "h": "424692d20d8d",
       "s": 1
     },
     {
@@ -234583,7 +235634,7 @@
       "f": 0,
       "n": "RootLayout",
       "p": "White-Caves-Web/src/app/layout.tsx",
-      "h": "d78a6fd8bd64",
+      "h": "e9ba47355b8f",
       "s": 1
     },
     {
@@ -235037,6 +236088,46 @@
       "s": 1
     },
     {
+      "i": "WEB-CMP-00-049",
+      "r": "WEB",
+      "k": "CMP",
+      "f": 0,
+      "n": "GlobalError",
+      "p": "White-Caves-Web/src/app/error.tsx",
+      "h": "0204c085415a",
+      "s": 1
+    },
+    {
+      "i": "WEB-CMP-00-050",
+      "r": "WEB",
+      "k": "CMP",
+      "f": 0,
+      "n": "NotFound",
+      "p": "White-Caves-Web/src/app/not-found.tsx",
+      "h": "05ed5a5c9671",
+      "s": 1
+    },
+    {
+      "i": "WEB-CMP-00-051",
+      "r": "WEB",
+      "k": "CMP",
+      "f": 0,
+      "n": "ServiceDetailPage",
+      "p": "White-Caves-Web/src/app/services/[slug]/page.tsx",
+      "h": "6812081f37e6",
+      "s": 1
+    },
+    {
+      "i": "WEB-CMP-00-052",
+      "r": "WEB",
+      "k": "CMP",
+      "f": 0,
+      "n": "MaskedInternalGate",
+      "p": "White-Caves-Web/src/components/MaskedInternalGate.tsx",
+      "h": "d38453336c2a",
+      "s": 1
+    },
+    {
       "i": "WEB-CMP-01-001",
       "r": "WEB",
       "k": "CMP",
@@ -235243,7 +236334,7 @@
       "f": 7,
       "n": "PropertiesPage",
       "p": "White-Caves-Web/src/app/properties/page.tsx",
-      "h": "9d49f91ae024",
+      "h": "158131c27f94",
       "s": 1
     },
     {
@@ -235383,7 +236474,7 @@
       "f": 7,
       "n": "CurrencyProvider",
       "p": "White-Caves-Web/src/components/CurrencyUnitBar/CurrencyContext.tsx",
-      "h": "f35b4adc4242",
+      "h": "9acdb0861935",
       "s": 1
     },
     {
@@ -235437,6 +236528,16 @@
       "s": 1
     },
     {
+      "i": "WEB-CMP-07-028",
+      "r": "WEB",
+      "k": "CMP",
+      "f": 7,
+      "n": "PropertyOntologyPage",
+      "p": "White-Caves-Web/src/app/property-ontology/page.tsx",
+      "h": "c1ea21fe7e13",
+      "s": 1
+    },
+    {
       "i": "WEB-CMP-09-001",
       "r": "WEB",
       "k": "CMP",
@@ -235483,7 +236584,7 @@
       "f": 9,
       "n": "MarketReportPage",
       "p": "White-Caves-Web/src/app/market-report/page.tsx",
-      "h": "1843f4c29144",
+      "h": "0e5f15a603d1",
       "s": 1
     },
     {
@@ -235543,7 +236644,7 @@
       "f": 12,
       "n": "PropertyDirectory",
       "p": "White-Caves-Web/src/components/Directory/PropertyDirectory.tsx",
-      "h": "3f31043a2c2d",
+      "h": "cf401a24efd8",
       "s": 1
     },
     {
@@ -236047,6 +237148,26 @@
       "s": 1
     },
     {
+      "i": "WEB-FP-00-049",
+      "r": "WEB",
+      "k": "FP",
+      "f": 0,
+      "n": "generateStaticParams",
+      "p": "White-Caves-Web/src/app/services/[slug]/page.tsx",
+      "h": "2e1b069a0885",
+      "s": 1
+    },
+    {
+      "i": "WEB-FP-00-050",
+      "r": "WEB",
+      "k": "FP",
+      "f": 0,
+      "n": "generateMetadata",
+      "p": "White-Caves-Web/src/app/services/[slug]/page.tsx",
+      "h": "f4d571258d49",
+      "s": 1
+    },
+    {
       "i": "WEB-FP-01-001",
       "r": "WEB",
       "k": "FP",
@@ -236064,6 +237185,26 @@
       "n": "resolvePublicCampaignRoute",
       "p": "White-Caves-Web/src/utils/campaignRouting.fp.ts",
       "h": "b10ef26c6374",
+      "s": 1
+    },
+    {
+      "i": "WEB-FP-02-002",
+      "r": "WEB",
+      "k": "FP",
+      "f": 2,
+      "n": "extractUtmCampaign",
+      "p": "White-Caves-Web/src/lib/utmAttribution.fp.ts",
+      "h": "2dbf29574c20",
+      "s": 1
+    },
+    {
+      "i": "WEB-FP-02-003",
+      "r": "WEB",
+      "k": "FP",
+      "f": 2,
+      "n": "extractUtmCampaign",
+      "p": "White-Caves-Web/src/lib/utmCapture.fp.ts",
+      "h": "b5aea8ba6b86",
       "s": 1
     },
     {
@@ -236137,6 +237278,26 @@
       "s": 1
     },
     {
+      "i": "WEB-FP-05-008",
+      "r": "WEB",
+      "k": "FP",
+      "f": 5,
+      "n": "buildWhatsAppLindaHref",
+      "p": "White-Caves-Web/src/lib/utmAttribution.fp.ts",
+      "h": "da5351772a38",
+      "s": 1
+    },
+    {
+      "i": "WEB-FP-05-009",
+      "r": "WEB",
+      "k": "FP",
+      "f": 5,
+      "n": "appendUtmToWhatsAppUrl",
+      "p": "White-Caves-Web/src/lib/utmCapture.fp.ts",
+      "h": "b96200a9a791",
+      "s": 1
+    },
+    {
       "i": "WEB-FP-06-001",
       "r": "WEB",
       "k": "FP",
@@ -236203,7 +237364,27 @@
       "f": 6,
       "n": "proxyLeadRequest",
       "p": "White-Caves-Web/src/lib/leadProxy.ts",
-      "h": "0c262eb38067",
+      "h": "3211a7e49e6e",
+      "s": 1
+    },
+    {
+      "i": "WEB-FP-06-008",
+      "r": "WEB",
+      "k": "FP",
+      "f": 6,
+      "n": "normalizeUaePhone",
+      "p": "White-Caves-Web/src/lib/leadProxy.ts",
+      "h": "546ac3feb60e",
+      "s": 1
+    },
+    {
+      "i": "WEB-FP-06-009",
+      "r": "WEB",
+      "k": "FP",
+      "f": 6,
+      "n": "validateLeadPayload",
+      "p": "White-Caves-Web/src/lib/leadSchema.fp.ts",
+      "h": "56f2dd438ffb",
       "s": 1
     },
     {
@@ -236687,6 +237868,16 @@
       "s": 1
     },
     {
+      "i": "WEB-FP-11-006",
+      "r": "WEB",
+      "k": "FP",
+      "f": 11,
+      "n": "buildAuthTeaserRedirect",
+      "p": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "h": "b0f37bc4bfc0",
+      "s": 1
+    },
+    {
       "i": "WEB-OBJ-00-001",
       "r": "WEB",
       "k": "OBJ",
@@ -237093,7 +238284,7 @@
       "f": 0,
       "n": "metadata",
       "p": "White-Caves-Web/src/app/layout.tsx",
-      "h": "ead8e49144af",
+      "h": "5bb4c9cac366",
       "s": 1
     },
     {
@@ -237837,6 +239028,36 @@
       "s": 1
     },
     {
+      "i": "WEB-OBJ-00-116",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WhiteCavesServiceItem",
+      "p": "White-Caves-Web/shared/contracts/servicesCatalog.constants.ts",
+      "h": "cffbae7c2d48",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-00-117",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WHITE_CAVES_SERVICES_CATALOG",
+      "p": "White-Caves-Web/shared/contracts/servicesCatalog.constants.ts",
+      "h": "8062caa692da",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-00-118",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 0,
+      "n": "MaskedInternalGateProps",
+      "p": "White-Caves-Web/src/components/MaskedInternalGate.tsx",
+      "h": "abdd55a44fe8",
+      "s": 1
+    },
+    {
       "i": "WEB-OBJ-01-001",
       "r": "WEB",
       "k": "OBJ",
@@ -238263,7 +239484,7 @@
       "f": 6,
       "n": "LeadProxyPayload",
       "p": "White-Caves-Web/src/lib/leadProxy.ts",
-      "h": "bd821d59d157",
+      "h": "5596e22b3003",
       "s": 1
     },
     {
@@ -238294,6 +239515,36 @@
       "n": "VIEWINGS_RATE_LIMIT",
       "p": "White-Caves-Web/src/lib/rateLimiter.constants.ts",
       "h": "30f80c84a072",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-06-014",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 6,
+      "n": "ValidationSuccess",
+      "p": "White-Caves-Web/src/lib/leadSchema.fp.ts",
+      "h": "8b1a5c6c3b39",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-06-015",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 6,
+      "n": "ValidationFailure",
+      "p": "White-Caves-Web/src/lib/leadSchema.fp.ts",
+      "h": "807d6dfb7765",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-06-016",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 6,
+      "n": "ValidationResult",
+      "p": "White-Caves-Web/src/lib/leadSchema.fp.ts",
+      "h": "2f5b2dd6de26",
       "s": 1
     },
     {
@@ -238803,7 +240054,7 @@
       "f": 7,
       "n": "Property",
       "p": "White-Caves-Web/src/types/property.types.ts",
-      "h": "6532f9734a3e",
+      "h": "cdeb3fc83c3b",
       "s": 1
     },
     {
@@ -238824,6 +240075,96 @@
       "n": "DubaiAreaDto",
       "p": "White-Caves-Web/src/lib/inventoryApi.ts",
       "h": "0b91c4bc9b82",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-054",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "TRANSACTION_PURPOSES",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "5befdc1a4fea",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-055",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "TransactionPurpose",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "c7128e3b269d",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-056",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "PROPERTY_USAGE_CATEGORIES",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "d195eb0df168",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-057",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "PropertyUsageCategory",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "71b3f73a0c98",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-058",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "CONSTRUCTION_STATUSES",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "78c4b094f49a",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-059",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "ConstructionStatus",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "0697d9341478",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-060",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "metadata",
+      "p": "White-Caves-Web/src/app/property-ontology/page.tsx",
+      "h": "5c49904590cd",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-061",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "OntologyCombinationCase",
+      "p": "White-Caves-Web/src/data/propertyOntology.data.ts",
+      "h": "970d0e5ac558",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-07-062",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 7,
+      "n": "ONTOLOGY_COMBINATION_CASES",
+      "p": "White-Caves-Web/src/data/propertyOntology.data.ts",
+      "h": "162cd26611d6",
       "s": 1
     },
     {
@@ -239024,6 +240365,26 @@
       "n": "metadata",
       "p": "White-Caves-Web/src/app/market-report/page.tsx",
       "h": "e6a05ad4f444",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-09-008",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SALE_MARKET_TYPES",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "c37654f93450",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-09-009",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 9,
+      "n": "SaleMarketType",
+      "p": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "h": "039fa178d6fa",
       "s": 1
     },
     {
@@ -239264,6 +240625,46 @@
       "n": "PdcEjariBreakdown",
       "p": "White-Caves-Web/src/utils/currencyConversion.fp.ts",
       "h": "28f0fb579021",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-11-019",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 11,
+      "n": "TeaserRoleIntent",
+      "p": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "h": "7c30b8ad5b60",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-11-020",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 11,
+      "n": "TEASER_ROLE_OPTIONS",
+      "p": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "h": "b32bf4b49366",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-11-021",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 11,
+      "n": "MASKED_TEASER_PLACEHOLDER",
+      "p": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "h": "3caca5324b1c",
+      "s": 1
+    },
+    {
+      "i": "WEB-OBJ-11-022",
+      "r": "WEB",
+      "k": "OBJ",
+      "f": 11,
+      "n": "TeaserRedirectParams",
+      "p": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "h": "9110e50a9486",
       "s": 1
     },
     {

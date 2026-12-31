@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-30T11:13:34.692Z",
+  "generatedAt": "2026-12-31T15:44:46.459Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 17254,
+  "totalSymbols": 17332,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -9412,7 +9412,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/leads/leadQueryController.ts",
-      "line": 20,
+      "line": 24,
       "hash": "c620b14c7490",
       "signature": "listLeads(req: RouteRequest,res: Response)"
     },
@@ -9422,7 +9422,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/leads/leadQueryController.ts",
-      "line": 132,
+      "line": 145,
       "hash": "d1a7b1087b38",
       "signature": "getLeadById(req: Request,res: Response)"
     },
@@ -12112,7 +12112,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/properties/propertyQueryController.ts",
-      "line": 14,
+      "line": 18,
       "hash": "16586d71fea9",
       "signature": "listProperties(req: Request,res: Response)"
     },
@@ -12122,7 +12122,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/controllers/properties/propertyQueryController.ts",
-      "line": 219,
+      "line": 241,
       "hash": "63ee3090e12f",
       "signature": "getFacets(_req: Request,res: Response)"
     },
@@ -14580,6 +14580,36 @@
       "signature": "requireVerifiedKyc(clientIdExtractor?: (req: Request) => string | undefined)"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/middleware/mdFounderGuard.fp.ts#getMdFounderEmail",
+      "name": "getMdFounderEmail",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/middleware/mdFounderGuard.fp.ts",
+      "line": 18,
+      "hash": "7004ff836fcf",
+      "signature": "getMdFounderEmail()"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/middleware/mdFounderGuard.fp.ts#isMdFounderUser",
+      "name": "isMdFounderUser",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/middleware/mdFounderGuard.fp.ts",
+      "line": 27,
+      "hash": "fe3adfa52973",
+      "signature": "isMdFounderUser(user?: MdFounderPrincipal | null)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/middleware/mdFounderGuard.ts#requireMdFounder",
+      "name": "requireMdFounder",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/middleware/mdFounderGuard.ts",
+      "line": 10,
+      "hash": "10454176f2e0",
+      "signature": "requireMdFounder(req: Request,res: Response,next: NextFunction)"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/middleware/piiLogScrubber.ts#scrubPiiString",
       "name": "scrubPiiString",
       "kind": "export",
@@ -14706,7 +14736,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 36,
+      "line": 41,
       "hash": "7895e1e48891",
       "signature": "export strictLimiter"
     },
@@ -14716,7 +14746,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 37,
+      "line": 42,
       "hash": "6b8878f36ac3",
       "signature": "export apiLimiter"
     },
@@ -14726,7 +14756,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 38,
+      "line": 43,
       "hash": "2d7f4f2d77ae",
       "signature": "export authLimiter"
     },
@@ -14736,7 +14766,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 39,
+      "line": 44,
       "hash": "004b0c4d3eb3",
       "signature": "export firebaseSyncLimiter"
     },
@@ -14746,7 +14776,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 40,
+      "line": 45,
       "hash": "c5b7dc7dabd0",
       "signature": "export registerLimiter"
     },
@@ -14756,7 +14786,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 41,
+      "line": 46,
       "hash": "ecf51d52a047",
       "signature": "export passwordLimiter"
     },
@@ -14766,7 +14796,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/middleware/rateLimiter.ts",
-      "line": 42,
+      "line": 47,
       "hash": "ce41c8fbfe84",
       "signature": "export contactLimiter"
     },
@@ -15293,6 +15323,16 @@
       "signature": "class MessageQueueService{tasks,workers,processingTasks,deadLetterQueue,taskId,registerWorker,addTask,processNextTask,getTaskStatus,getStats,getMetrics,getDeadLetterQueue,retryFromDLQ,clearCompleted,setupCleanup,pause,resume,shutdown}"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/routes/adminUsers.ts#adminUsersRouter",
+      "name": "adminUsersRouter",
+      "kind": "api-route",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/routes/adminUsers.ts",
+      "line": 5,
+      "hash": "96f19088bcc7",
+      "signature": "api-route adminUsersRouter"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/routes/aegis.constants.ts#DEPARTMENTS_12",
       "name": "DEPARTMENTS_12",
       "kind": "api-route",
@@ -15371,6 +15411,16 @@
       "line": 36,
       "hash": "1d8ca0a18dbe",
       "signature": "api-route dh2LeadLifecycleService"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/routes/conciergeSocial.routes.ts#createConciergeSocialRouter",
+      "name": "createConciergeSocialRouter",
+      "kind": "api-route",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/routes/conciergeSocial.routes.ts",
+      "line": 7,
+      "hash": "c7f5dc3c214a",
+      "signature": "createConciergeSocialRouter(nurtureService: LindaSocialNurtureService)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/routes/corporateDepartments.ts#invalidateCorporateDepartmentsCache",
@@ -17658,7 +17708,7 @@
       "kind": "api-route",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/routes/registry.ts",
-      "line": 136,
+      "line": 137,
       "hash": "97312abf55d6",
       "signature": "mountDomainRoutes(app: Express)"
     },
@@ -17703,12 +17753,22 @@
       "signature": "api-route secondarySalesDealsRouter"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/routes/socialMarketing.routes.ts#socialMarketingRouter",
+      "name": "socialMarketingRouter",
+      "kind": "api-route",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/routes/socialMarketing.routes.ts",
+      "line": 19,
+      "hash": "2ac543d4057b",
+      "signature": "api-route socialMarketingRouter"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/routes/sovereignRoutesRegistry.ts#mountSovereignRoutes",
       "name": "mountSovereignRoutes",
       "kind": "api-route",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/routes/sovereignRoutesRegistry.ts",
-      "line": 25,
+      "line": 27,
       "hash": "fb9e9949a5eb",
       "signature": "mountSovereignRoutes(app: Express)"
     },
@@ -22738,6 +22798,46 @@
       "line": 125,
       "hash": "4ca2dc838b92",
       "signature": "buildPaymentReceiptPayload(input: {\n  sequence: number;\n  invoiceNumber: string;\n  companyTrnNumber: string;\n  payerName: string;\n  calc: VatInvoiceCalculation;\n  paymentMethod: PaymentMethodType;\n  paymentReference: string;\n  issuedAtIso?: string;\n})"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts#LindaSocialNurtureService",
+      "name": "LindaSocialNurtureService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts",
+      "line": 67,
+      "hash": "454f74d457b8",
+      "signature": "class LindaSocialNurtureService{sessions,advanceSession,confirmViewingSlot,handoffToAgent,listActiveSessions}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts#sanitizeOutboundWhatsAppText",
+      "name": "sanitizeOutboundWhatsAppText",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "line": 45,
+      "hash": "af270d712c6f",
+      "signature": "sanitizeOutboundWhatsAppText(rawText: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts#computeQualificationScore",
+      "name": "computeQualificationScore",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "line": 66,
+      "hash": "43e1a80c03e7",
+      "signature": "computeQualificationScore(ctx: SocialLeadContext)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts#buildQualificationReply",
+      "name": "buildQualificationReply",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/concierge/socialLeadQualifier.fp.ts",
+      "line": 78,
+      "hash": "34d766ac09a0",
+      "signature": "buildQualificationReply(currentStage: QualificationStage,ctx: SocialLeadContext)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/contracts/contractHtmlStyles.ts#CONTRACT_HTML_STYLES",
@@ -28370,6 +28470,106 @@
       "line": 76,
       "hash": "69b69aa1e2e7",
       "signature": "export maintenanceSLACron"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/shortVideoScript.fp.ts#generateShortVideoScript",
+      "name": "generateShortVideoScript",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/shortVideoScript.fp.ts",
+      "line": 48,
+      "hash": "2ada4213a1bf",
+      "signature": "generateShortVideoScript(input: GenerateShortVideoScriptInput)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialAttribution.service.ts#SocialAttributionService",
+      "name": "SocialAttributionService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialAttribution.service.ts",
+      "line": 29,
+      "hash": "57c101a06535",
+      "signature": "class SocialAttributionService{attributeInboundLead}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts#flattenVideoScriptText",
+      "name": "flattenVideoScriptText",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "line": 96,
+      "hash": "7a47b38b1bb1",
+      "signature": "flattenVideoScriptText(script: VideoScriptDTO | null | undefined)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts#validateSocialPostGuard",
+      "name": "validateSocialPostGuard",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "line": 104,
+      "hash": "81352c2c888f",
+      "signature": "validateSocialPostGuard(input: SocialPostValidationInput)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts#evaluateSocialPostGuard",
+      "name": "evaluateSocialPostGuard",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "line": 141,
+      "hash": "4c409c3989ac",
+      "signature": "fp-function evaluateSocialPostGuard"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts#buildDeterministicUtmCampaign",
+      "name": "buildDeterministicUtmCampaign",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialPostGuard.fp.ts",
+      "line": 143,
+      "hash": "e5815e6ca65b",
+      "signature": "buildDeterministicUtmCampaign(params: {\n  readonly platform: SocialPlatform;\n  readonly format: SocialPostFormat;\n  readonly cluster?: string;\n  readonly seed: string;\n})"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialPublisher.service.ts#SocialPublisherService",
+      "name": "SocialPublisherService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialPublisher.service.ts",
+      "line": 40,
+      "hash": "f94a9189c9a9",
+      "signature": "class SocialPublisherService{publishedKeys,publish}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialPublisher.service.ts#socialPublisherService",
+      "name": "socialPublisherService",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialPublisher.service.ts",
+      "line": 103,
+      "hash": "8f7134f70998",
+      "signature": "export socialPublisherService"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts#calculateSocialRoas",
+      "name": "calculateSocialRoas",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts",
+      "line": 25,
+      "hash": "951e52f3949f",
+      "signature": "calculateSocialRoas(input: SocialRoasInput)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts#aggregateSocialRoas",
+      "name": "aggregateSocialRoas",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/marketing/socialRoasMath.fp.ts",
+      "line": 57,
+      "hash": "3b2387fe734a",
+      "signature": "aggregateSocialRoas(items: ReadonlyArray<SocialRoasInput>)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/mary/aiValuation.ts#valuateProperty",
@@ -52426,7 +52626,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/LindaMultiSimPoolService.ts",
-      "line": 269,
+      "line": 293,
       "hash": "bce5e2c18e41",
       "signature": "export lindaMultiSimPool"
     },
@@ -60855,7 +61055,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 29,
+      "line": 33,
       "hash": "da7d0ed6ac38",
       "signature": "getCaptainDashboard(_req: Request,res: Response)"
     },
@@ -60865,7 +61065,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 69,
+      "line": 73,
       "hash": "e18285728c49",
       "signature": "verifyCaptainFiveKeyUnlock(req: Request,res: Response)"
     },
@@ -60875,7 +61075,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 112,
+      "line": 116,
       "hash": "e384d9c3cd7b",
       "signature": "updateCaptainLeadAvailability(req: Request,res: Response)",
       "rupId": "ACT-06-099"
@@ -60886,7 +61086,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 156,
+      "line": 160,
       "hash": "cd6076673deb",
       "signature": "updateCaptainProfile(req: Request,res: Response)",
       "rupId": "ACT-00-136"
@@ -60897,7 +61097,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 173,
+      "line": 177,
       "hash": "36970b86f02d",
       "signature": "lookupCaptainOwner(req: Request,res: Response)"
     },
@@ -60907,7 +61107,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 193,
+      "line": 197,
       "hash": "1f97b102db24",
       "signature": "claimCaptainLead(req: Request,res: Response)"
     },
@@ -60917,7 +61117,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 207,
+      "line": 211,
       "hash": "0a93a5fb3574",
       "signature": "listCaptainLeads(req: Request,res: Response)"
     },
@@ -60927,7 +61127,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 220,
+      "line": 234,
       "hash": "0e3c16d72c12",
       "signature": "updateCaptainLeadStatus(req: Request,res: Response)",
       "rupId": "ACT-06-100"
@@ -60938,7 +61138,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 238,
+      "line": 252,
       "hash": "d0bb0060366c",
       "signature": "listCaptainInventory(req: Request,res: Response)"
     },
@@ -61014,12 +61214,52 @@
       "signature": "class CaptainPortalService{lookupOwner,claimLead,getMyLeads,updateLeadStatus,getInventory}"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/dataClassification.data.ts#DEFAULT_UNREGISTERED_CLASSIFICATION",
+      "name": "DEFAULT_UNREGISTERED_CLASSIFICATION",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/dataClassification.data.ts",
+      "line": 10,
+      "hash": "baa0fcc61119",
+      "signature": "export DEFAULT_UNREGISTERED_CLASSIFICATION"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/dataClassification.data.ts#DATA_CLASSIFICATION_MATRIX",
+      "name": "DATA_CLASSIFICATION_MATRIX",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/dataClassification.data.ts",
+      "line": 16,
+      "hash": "ff9a63b75adb",
+      "signature": "export DATA_CLASSIFICATION_MATRIX"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/dataClassification.fp.ts#resolveDataClassification",
+      "name": "resolveDataClassification",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/dataClassification.fp.ts",
+      "line": 11,
+      "hash": "a6b0e6683d0d",
+      "signature": "resolveDataClassification(method: string,path: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/dataClassification.fp.ts#projectByClassification",
+      "name": "projectByClassification",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/dataClassification.fp.ts",
+      "line": 39,
+      "hash": "6fc7a19ae069",
+      "signature": "projectByClassification(entity: T,classification: ServerDataClassification,allowlist: ClassificationAllowlist<T>)"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/src/middleware/dataClassification.ts#DATA_CLASSIFICATION_HEADER",
       "name": "DATA_CLASSIFICATION_HEADER",
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/middleware/dataClassification.ts",
-      "line": 5,
+      "line": 7,
       "hash": "789904f7196c",
       "signature": "export DATA_CLASSIFICATION_HEADER"
     },
@@ -61029,7 +61269,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/middleware/dataClassification.ts",
-      "line": 6,
+      "line": 8,
       "hash": "5828db09c81e",
       "signature": "export MD_APEX_ROLE"
     },
@@ -61039,9 +61279,159 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/middleware/dataClassification.ts",
-      "line": 8,
+      "line": 10,
       "hash": "5eb5c5c41dce",
       "signature": "requireDataClassification(classification: ServerDataClassification)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/dataClassification.ts#enforceDataClassificationMatrix",
+      "name": "enforceDataClassificationMatrix",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/dataClassification.ts",
+      "line": 47,
+      "hash": "8f229cfb18a0",
+      "signature": "enforceDataClassificationMatrix()"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#TIER_1_PUBLIC_FIELDS",
+      "name": "TIER_1_PUBLIC_FIELDS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 24,
+      "hash": "e00f42a36239",
+      "signature": "fp-function TIER_1_PUBLIC_FIELDS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#TIER_2_FORBIDDEN_PUBLIC_FIELDS",
+      "name": "TIER_2_FORBIDDEN_PUBLIC_FIELDS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 36,
+      "hash": "a42dea7ffb74",
+      "signature": "fp-function TIER_2_FORBIDDEN_PUBLIC_FIELDS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#TIER_2_SCOPED_FIELDS",
+      "name": "TIER_2_SCOPED_FIELDS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 48,
+      "hash": "0626fa0b41c5",
+      "signature": "fp-function TIER_2_SCOPED_FIELDS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#TIER_3_CONFIDENTIAL_FIELDS",
+      "name": "TIER_3_CONFIDENTIAL_FIELDS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 60,
+      "hash": "b3d0c7173d21",
+      "signature": "fp-function TIER_3_CONFIDENTIAL_FIELDS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#isVerifiedManagingDirector",
+      "name": "isVerifiedManagingDirector",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 79,
+      "hash": "8085ffc76a78",
+      "signature": "isVerifiedManagingDirector(caller?: CallerContext | null)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#resolveClearanceTier",
+      "name": "resolveClearanceTier",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 90,
+      "hash": "ce83307fb49e",
+      "signature": "resolveClearanceTier(caller?: CallerContext | null,isRecordOwner = false)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#projectByClearance",
+      "name": "projectByClearance",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 110,
+      "hash": "75b818088e1f",
+      "signature": "projectByClearance(entity: T,tier: ClearanceTier)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/projectByClearance.fp.ts#buildOwnershipWhereClause",
+      "name": "buildOwnershipWhereClause",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/projectByClearance.fp.ts",
+      "line": 140,
+      "hash": "001a66360cc4",
+      "signature": "buildOwnershipWhereClause(caller?: CallerContext | null)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts#SCOPED_INTERNAL_ROLES",
+      "name": "SCOPED_INTERNAL_ROLES",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "line": 5,
+      "hash": "ca6ffa565dca",
+      "signature": "fp-function SCOPED_INTERNAL_ROLES"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts#AEG_043_P_STRIPPED_FIELDS",
+      "name": "AEG_043_P_STRIPPED_FIELDS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "line": 20,
+      "hash": "189ffccb111e",
+      "signature": "fp-function AEG_043_P_STRIPPED_FIELDS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts#isRecordOwnedByActor",
+      "name": "isRecordOwnedByActor",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "line": 64,
+      "hash": "3a214e8e04fd",
+      "signature": "isRecordOwnedByActor(actor: OwnershipActor,record: OwnableRecord)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts#scopeRecordsToActor",
+      "name": "scopeRecordsToActor",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "line": 77,
+      "hash": "768295fa89f3",
+      "signature": "scopeRecordsToActor(actor: OwnershipActor,records: readonly T[])"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts#stripAeg043pFields",
+      "name": "stripAeg043pFields",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/middleware/recordOwnershipScope.fp.ts",
+      "line": 87,
+      "hash": "023b32a13154",
+      "signature": "stripAeg043pFields(actor: OwnershipActor,payload: T)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/src/routes/services.routes.ts#servicesRouter",
+      "name": "servicesRouter",
+      "kind": "api-route",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/src/routes/services.routes.ts",
+      "line": 9,
+      "hash": "477045b558a9",
+      "signature": "api-route servicesRouter"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/e2e/fixtures/subdomainSso.fixture.ts#FRONTEND_URL",
@@ -61109,7 +61499,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/e2e/fixtures/subdomainSso.fixture.ts",
-      "line": 67,
+      "line": 66,
       "hash": "5c3f8669dc0d",
       "signature": "logoutViaApi(page: Page)"
     },
@@ -65448,16 +65838,6 @@
       "signature": "react-component DepartmentsOverviewPage"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/AppRouter.tsx#AppRouter",
-      "name": "AppRouter",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/AppRouter.tsx",
-      "line": 30,
-      "hash": "fba7c0fc2f3a",
-      "signature": "react-component AppRouter"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/assets/flowcharts/flowchartsData.ts#WORKFLOW_FLOWCHARTS",
       "name": "WORKFLOW_FLOWCHARTS",
       "kind": "export",
@@ -67594,7 +67974,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "line": 50,
+      "line": 51,
       "hash": "19e00449aa9f",
       "signature": "AppView()"
     },
@@ -70482,6 +70862,16 @@
       "line": 53,
       "hash": "2f293c435735",
       "signature": "react-component PropertyCard"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/common/ResponsiveLazyView.tsx#ResponsiveLazyView",
+      "name": "ResponsiveLazyView",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/common/ResponsiveLazyView.tsx",
+      "line": 20,
+      "hash": "3afb32a1f939",
+      "signature": "ResponsiveLazyView({\n  desktopLoader,\n  mobileLoader,\n  componentProps,\n  breakpointPx = DEFAULT_BREAKPOINT_PX,\n  fallback = null,\n}: ResponsiveLazyViewProps<P>)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/common/SEOMeta/SEOMeta.tsx#SEOMeta",
@@ -89205,6 +89595,16 @@
       "signature": "react-component Part7ConversionCard"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/SocialLeadNurturePanel.tsx#SocialLeadNurturePanel",
+      "name": "SocialLeadNurturePanel",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/SocialLeadNurturePanel.tsx",
+      "line": 38,
+      "hash": "43c04347db2a",
+      "signature": "react-component SocialLeadNurturePanel"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/LindaWhatsAppCRM/useLindaAccountAutoload.ts#BASE_ACCOUNT_FILTERS",
       "name": "BASE_ACCOUNT_FILTERS",
       "kind": "export",
@@ -93035,7 +93435,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/REPropertyManager/REPropertyManager.logic.ts",
-      "line": 17,
+      "line": 20,
       "hash": "81de7b77c7e2",
       "signature": "useREPropertyManager(initialProperties: REPropertyNode[] = CANONICAL_RE_PROPERTIES)"
     },
@@ -97745,7 +98145,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/views/MarketingView.tsx",
-      "line": 31,
+      "line": 32,
       "hash": "0aae3fd43f53",
       "signature": "MarketingView({\n  activeSubItem,\n  subItemConfig,\n  assistantContext,\n}: {\n  activeSubItem?: any;\n  subItemConfig?: any;\n  assistantContext?: any;\n})"
     },
@@ -112584,6 +112984,66 @@
       "line": 19,
       "hash": "3b4cc9bd3d2e",
       "signature": "react-component SMSBroadcastComposer"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/social/ReelsBatchStudio.tsx#ReelsBatchStudio",
+      "name": "ReelsBatchStudio",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/marketing/social/ReelsBatchStudio.tsx",
+      "line": 15,
+      "hash": "d369b130f0e9",
+      "signature": "react-component ReelsBatchStudio"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/social/SocialApprovalQueue.tsx#SocialApprovalQueue",
+      "name": "SocialApprovalQueue",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/marketing/social/SocialApprovalQueue.tsx",
+      "line": 4,
+      "hash": "bd025f35bcd1",
+      "signature": "react-component SocialApprovalQueue"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/social/SocialCommandCenter.tsx#SocialCommandCenter",
+      "name": "SocialCommandCenter",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/marketing/social/SocialCommandCenter.tsx",
+      "line": 11,
+      "hash": "073dbccd8c98",
+      "signature": "react-component SocialCommandCenter"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/social/SocialContentCalendar.tsx#SocialContentCalendar",
+      "name": "SocialContentCalendar",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/marketing/social/SocialContentCalendar.tsx",
+      "line": 4,
+      "hash": "cbe6ea0dd28a",
+      "signature": "react-component SocialContentCalendar"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/social/SocialPostComposer.tsx#SocialPostComposer",
+      "name": "SocialPostComposer",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/marketing/social/SocialPostComposer.tsx",
+      "line": 4,
+      "hash": "11f8f5506a31",
+      "signature": "react-component SocialPostComposer"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/social/SocialRoiAttributionCard.tsx#SocialRoiAttributionCard",
+      "name": "SocialRoiAttributionCard",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/marketing/social/SocialRoiAttributionCard.tsx",
+      "line": 11,
+      "hash": "8e49920cb09d",
+      "signature": "react-component SocialRoiAttributionCard"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/marketing/SocialMediaPostScheduler/SocialMediaPostScheduler.tsx#SocialMediaPostScheduler",
@@ -140198,7 +140658,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/hooks/useSubdomainIngress.ts",
-      "line": 64,
+      "line": 65,
       "hash": "06eedfcdcd8f",
       "signature": "useSubdomainIngress()"
     },
@@ -144093,7 +144553,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/crm/profile/ProfilePreferencesTab.tsx",
-      "line": 54,
+      "line": 55,
       "hash": "c19035984d16",
       "signature": "react-component ProfilePreferencesTab"
     },
@@ -147475,7 +147935,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "line": 13,
+      "line": 12,
       "hash": "549152093bc0",
       "signature": "resolveServerStatusTab(section: string)"
     },
@@ -147485,7 +147945,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "line": 25,
+      "line": 23,
       "hash": "9c948cf338cc",
       "signature": "resolveServerStatusRoute(id: string)"
     },
@@ -147495,7 +147955,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "line": 51,
+      "line": 48,
       "hash": "b9520f23722a",
       "signature": "resolveActivePublicItemId(activeTab: ServerStatusActiveTab,selectedServiceId: string | null,subId: string | null,selectedMetricId: string | null)"
     },
@@ -150723,6 +151183,36 @@
       "signature": "export fetchContextualData"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts#MD_LOCKED_PATHS",
+      "name": "MD_LOCKED_PATHS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "line": 4,
+      "hash": "95ff4551ceff",
+      "signature": "fp-function MD_LOCKED_PATHS"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts#MD_SUBDOMAIN_HOST",
+      "name": "MD_SUBDOMAIN_HOST",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "line": 5,
+      "hash": "34826453f907",
+      "signature": "fp-function MD_SUBDOMAIN_HOST"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts#evaluateMdSubdomainAccess",
+      "name": "evaluateMdSubdomainAccess",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
+      "line": 18,
+      "hash": "73dd3e51d1b3",
+      "signature": "evaluateMdSubdomainAccess(role: string | null | undefined,pathname: string)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/OntologyBreadcrumbBar.tsx#OntologyBreadcrumbBar",
       "name": "OntologyBreadcrumbBar",
       "kind": "react-component",
@@ -150733,14 +151223,34 @@
       "signature": "react-component OntologyBreadcrumbBar"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/OntologyRouter.tsx#BranchWorkspace",
+      "name": "BranchWorkspace",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
+      "line": 33,
+      "hash": "766112b7b088",
+      "signature": "react-component BranchWorkspace"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/OntologyRouter.tsx#LegacyOntologyRedirect",
       "name": "LegacyOntologyRedirect",
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
-      "line": 83,
+      "line": 96,
       "hash": "b8af96743de1",
       "signature": "react-component LegacyOntologyRedirect"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/OntologyRouter.tsx#renderOntologyRoutes",
+      "name": "renderOntologyRoutes",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
+      "line": 111,
+      "hash": "11ef02bca7fb",
+      "signature": "export renderOntologyRoutes"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/routing/OntologyRouter.tsx#OntologyRouter",
@@ -150748,7 +151258,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
-      "line": 98,
+      "line": 124,
       "hash": "d11dfb5850e6",
       "signature": "react-component OntologyRouter"
     },
@@ -150908,7 +151418,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/routing/subdomainOntology.constants.ts",
-      "line": 52,
+      "line": 88,
       "hash": "695898b2c1a8",
       "signature": "export LEGACY_FLAT_ROUTE_MAP"
     },
@@ -163479,7 +163989,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authRedirect.fp.ts",
-      "line": 27,
+      "line": 28,
       "hash": "daf346c1156e",
       "signature": "isAuthGatewayHost(hostname: string = typeof window !== 'undefined' ? window.location.hostname : '',pathname: string = typeof window !== 'undefined' ? window.location.pathname : '')"
     },
@@ -163489,7 +163999,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authRedirect.fp.ts",
-      "line": 42,
+      "line": 43,
       "hash": "3618136d8ecf",
       "signature": "validateReturnToUrl(returnTo: string | null | undefined,isProd: boolean = process.env.NODE_ENV === 'production')"
     },
@@ -163499,7 +164009,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authRedirect.fp.ts",
-      "line": 77,
+      "line": 78,
       "hash": "bb53d21d2609",
       "signature": "resolveRoleDashboardUrl(role: string | null | undefined,returnTo?: string | null,isProd: boolean = process.env.NODE_ENV === 'production')"
     },
@@ -163509,7 +164019,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authRedirect.fp.ts",
-      "line": 105,
+      "line": 106,
       "hash": "2573ec841bf8",
       "signature": "buildAuthGatewayRedirectUrl(currentHref: string)"
     },
@@ -163559,7 +164069,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authSession.ts",
-      "line": 158,
+      "line": 165,
       "hash": "aef485853239",
       "signature": "export completeClientLogout"
     },
@@ -163569,7 +164079,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authSession.ts",
-      "line": 171,
+      "line": 178,
       "hash": "23b0f6cf1dee",
       "signature": "export navigateToPostLoginDestination"
     },
@@ -163579,7 +164089,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authSession.ts",
-      "line": 186,
+      "line": 193,
       "hash": "4580ae3f6298",
       "signature": "export getReturnToFromLocationState"
     },
@@ -163589,7 +164099,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/authSession.ts",
-      "line": 215,
+      "line": 222,
       "hash": "e29531e7d7e6",
       "signature": "export getPrivilegedRoleFromUser"
     },
@@ -166269,12 +166779,22 @@
       "signature": "fp-function HUB_ORIGIN"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts#EMPLOYEE_ORIGIN",
+      "name": "EMPLOYEE_ORIGIN",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
+      "line": 23,
+      "hash": "d98aa4457ed7",
+      "signature": "fp-function EMPLOYEE_ORIGIN"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts#CAPTAIN_ORIGIN",
       "name": "CAPTAIN_ORIGIN",
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 23,
+      "line": 24,
       "hash": "1f231c324964",
       "signature": "fp-function CAPTAIN_ORIGIN"
     },
@@ -166284,7 +166804,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 24,
+      "line": 25,
       "hash": "5023bcc6f090",
       "signature": "fp-function PUBLIC_SITE_ORIGIN"
     },
@@ -166294,7 +166814,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 26,
+      "line": 27,
       "hash": "26a2580d4082",
       "signature": "fp-function ROLE_PUBLIC_CATEGORY_MAP"
     },
@@ -166304,7 +166824,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 38,
+      "line": 39,
       "hash": "3074cf451396",
       "signature": "resolvePublicCategoryUrl(role: PortalRole)"
     },
@@ -166314,7 +166834,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 88,
+      "line": 89,
       "hash": "3c7f746fcaed",
       "signature": "isCaptainRole(role?: string | null,roles?: readonly string[])"
     },
@@ -166324,7 +166844,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 95,
+      "line": 96,
       "hash": "9b0845af2622",
       "signature": "isLocalDevHost(hostname: string)"
     },
@@ -166334,7 +166854,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 104,
+      "line": 105,
       "hash": "5587ae4da32f",
       "signature": "resolvePortalFromHost(hostname: string = typeof window !== 'undefined' ? window.location.hostname : '',search: string = typeof window !== 'undefined' ? window.location.search : '')"
     },
@@ -166344,7 +166864,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 147,
+      "line": 148,
       "hash": "4282700905b5",
       "signature": "isTrustedWhiteCavesOrigin(candidateUrl: string | null | undefined,isProd: boolean = process.env.NODE_ENV === 'production')"
     },
@@ -166354,7 +166874,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 171,
+      "line": 172,
       "hash": "0773488c4f9b",
       "signature": "getOriginForRole(role: string | null | undefined)"
     },
@@ -166364,7 +166884,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 183,
+      "line": 203,
       "hash": "732c3546c05c",
       "signature": "buildAuthGatewayUrl(targetRoleOrOrigin: string,isProd: boolean = process.env.NODE_ENV === 'production')"
     },
@@ -166374,7 +166894,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 223,
+      "line": 246,
       "hash": "873c37c01c65",
       "signature": "sanitizeRedirectUrl(raw?: string | null,isProd = process.env.NODE_ENV === 'production')"
     },
@@ -166384,7 +166904,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 253,
+      "line": 276,
       "hash": "77aa4c635235",
       "signature": "resolvePostLoginDestination({\n  userRoles = [],\n  defaultRole = null,\n  redirectParam = null,\n  isProd = process.env.NODE_ENV === 'production',\n}: PostLoginResolutionInput)"
     },
@@ -166394,7 +166914,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 294,
+      "line": 321,
       "hash": "fe03d42b9175",
       "signature": "getPortalPathForRole(role: ClientPortalRole)"
     },
@@ -166745,7 +167265,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/subdomainIngressResolver.ts",
-      "line": 48,
+      "line": 57,
       "hash": "482272ef60bc",
       "signature": "resolveSubdomainIngress(host?: string)"
     },
@@ -168526,6 +169046,46 @@
       "signature": "export FRONTEND_ROUTES"
     },
     {
+      "id": "White-Caves-Web:White-Caves-Web/shared/contracts/propertyOntology.constants.ts#TRANSACTION_PURPOSES",
+      "name": "TRANSACTION_PURPOSES",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "line": 11,
+      "hash": "6e3e7978540d",
+      "signature": "export TRANSACTION_PURPOSES"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/shared/contracts/propertyOntology.constants.ts#PROPERTY_USAGE_CATEGORIES",
+      "name": "PROPERTY_USAGE_CATEGORIES",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "line": 20,
+      "hash": "134603e68cce",
+      "signature": "export PROPERTY_USAGE_CATEGORIES"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/shared/contracts/propertyOntology.constants.ts#CONSTRUCTION_STATUSES",
+      "name": "CONSTRUCTION_STATUSES",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "line": 29,
+      "hash": "75848739385c",
+      "signature": "export CONSTRUCTION_STATUSES"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/shared/contracts/propertyOntology.constants.ts#SALE_MARKET_TYPES",
+      "name": "SALE_MARKET_TYPES",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/shared/contracts/propertyOntology.constants.ts",
+      "line": 38,
+      "hash": "0a29e95bd9fc",
+      "signature": "export SALE_MARKET_TYPES"
+    },
+    {
       "id": "White-Caves-Web:White-Caves-Web/shared/contracts/rbacPermissions.constants.ts#RBAC_ROLES",
       "name": "RBAC_ROLES",
       "kind": "export",
@@ -168584,6 +169144,16 @@
       "line": 22,
       "hash": "b3677b0fc79d",
       "signature": "hasMinimumRbacRole(actorRole: RbacRole,requiredRole: RbacRole)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/shared/contracts/servicesCatalog.constants.ts#WHITE_CAVES_SERVICES_CATALOG",
+      "name": "WHITE_CAVES_SERVICES_CATALOG",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/shared/contracts/servicesCatalog.constants.ts",
+      "line": 30,
+      "hash": "5b916d8b5168",
+      "signature": "export WHITE_CAVES_SERVICES_CATALOG"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/shared/domain/dubaiRealEstate.fp.ts#UAE_FTA_VAT_RATE",
@@ -169065,7 +169635,7 @@
       "kind": "api-route",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/api/webhooks/leads/route.ts",
-      "line": 25,
+      "line": 33,
       "hash": "589d4dc41c14",
       "signature": "POST(request: NextRequest)"
     },
@@ -169230,6 +169800,16 @@
       "signature": "Dh2ClusterLayoutPage({ params }: PageProps)"
     },
     {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/error.tsx#GlobalError",
+      "name": "GlobalError",
+      "kind": "react-component",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/error.tsx",
+      "line": 7,
+      "hash": "730a37d5268e",
+      "signature": "GlobalError({\n  error,\n  reset,\n}: {\n  error: Error & { digest?: string };\n  reset: () => void;\n})"
+    },
+    {
       "id": "White-Caves-Web:White-Caves-Web/src/app/family-office/page.tsx#metadata",
       "name": "metadata",
       "kind": "export",
@@ -169325,7 +169905,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/layout.tsx",
-      "line": 47,
+      "line": 56,
       "hash": "201df1fea67b",
       "signature": "RootLayout({\r\n  children,\r\n}: Readonly<{\r\n  children: React.ReactNode;\r\n}>)"
     },
@@ -169365,7 +169945,7 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/market-report/page.tsx",
-      "line": 7,
+      "line": 8,
       "hash": "56480ba8ccd0",
       "signature": "export metadata"
     },
@@ -169375,9 +169955,19 @@
       "kind": "react-component",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/market-report/page.tsx",
-      "line": 40,
+      "line": 41,
       "hash": "4d755c78a554",
       "signature": "MarketReportPage()"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/not-found.tsx#NotFound",
+      "name": "NotFound",
+      "kind": "react-component",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/not-found.tsx",
+      "line": 4,
+      "hash": "c37b977b421f",
+      "signature": "NotFound()"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/app/off-plan/page.tsx#metadata",
@@ -169405,7 +169995,7 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/page.tsx",
-      "line": 31,
+      "line": 33,
       "hash": "ed39363f262d",
       "signature": "export instant"
     },
@@ -169415,7 +170005,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/page.tsx",
-      "line": 33,
+      "line": 35,
       "hash": "cb6b13a913ac",
       "signature": "Home()"
     },
@@ -169485,9 +170075,9 @@
       "kind": "react-component",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/properties/page.tsx",
-      "line": 27,
-      "hash": "489b021304ad",
-      "signature": "PropertiesPage({\r\n  searchParams,\r\n}: {\r\n  searchParams?: Promise<{ areaId?: string }>;\r\n})"
+      "line": 58,
+      "hash": "e915c634fdee",
+      "signature": "PropertiesPage({\r\n  searchParams,\r\n}: {\r\n  searchParams?: Promise<PropertiesSearchParams>;\r\n})"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/app/properties/[id]/page.tsx#generateStaticParams",
@@ -169518,6 +170108,26 @@
       "line": 283,
       "hash": "f60920eebbb5",
       "signature": "PropertyDetailPage({ params }: PropertyDetailPageProps)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/property-ontology/page.tsx#metadata",
+      "name": "metadata",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/property-ontology/page.tsx",
+      "line": 7,
+      "hash": "56480ba8ccd0",
+      "signature": "export metadata"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/property-ontology/page.tsx#PropertyOntologyPage",
+      "name": "PropertyOntologyPage",
+      "kind": "react-component",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/property-ontology/page.tsx",
+      "line": 13,
+      "hash": "0a9058db50e4",
+      "signature": "PropertyOntologyPage()"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/app/referral/page.tsx#metadata",
@@ -169625,7 +170235,7 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/rent/[slug]/page.tsx",
-      "line": 31,
+      "line": 30,
       "hash": "ed39363f262d",
       "signature": "export instant"
     },
@@ -169635,7 +170245,7 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/rent/[slug]/page.tsx",
-      "line": 37,
+      "line": 36,
       "hash": "d3f27837d58d",
       "signature": "generateStaticParams()"
     },
@@ -169645,7 +170255,7 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/rent/[slug]/page.tsx",
-      "line": 41,
+      "line": 40,
       "hash": "a2747adb5a04",
       "signature": "generateMetadata({ params }: RentalDetailPageProps)"
     },
@@ -169655,7 +170265,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/rent/[slug]/page.tsx",
-      "line": 60,
+      "line": 59,
       "hash": "70d8e084ac6c",
       "signature": "RentalDetailPage({ params }: RentalDetailPageProps)"
     },
@@ -169708,6 +170318,36 @@
       "line": 21,
       "hash": "0c940a7b73fc",
       "signature": "ServicesPage()"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/services/[slug]/page.tsx#generateStaticParams",
+      "name": "generateStaticParams",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/services/[slug]/page.tsx",
+      "line": 12,
+      "hash": "d3f27837d58d",
+      "signature": "generateStaticParams()"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/services/[slug]/page.tsx#generateMetadata",
+      "name": "generateMetadata",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/services/[slug]/page.tsx",
+      "line": 16,
+      "hash": "eac89f5965de",
+      "signature": "generateMetadata({ params }: ServiceDetailPageProps)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/app/services/[slug]/page.tsx#ServiceDetailPage",
+      "name": "ServiceDetailPage",
+      "kind": "react-component",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/app/services/[slug]/page.tsx",
+      "line": 26,
+      "hash": "0165b0462571",
+      "signature": "ServiceDetailPage({ params }: ServiceDetailPageProps)"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/app/sitemap-images.xml/route.ts#GET",
@@ -169885,7 +170525,7 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/components/CurrencyUnitBar/CurrencyContext.tsx",
-      "line": 78,
+      "line": 80,
       "hash": "d285fbed5ae8",
       "signature": "useCurrency()"
     },
@@ -170328,6 +170968,16 @@
       "line": 9,
       "hash": "cfdbcdbd1426",
       "signature": "react-component StatsBanner"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/components/MaskedInternalGate.tsx#MaskedInternalGate",
+      "name": "MaskedInternalGate",
+      "kind": "react-component",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/components/MaskedInternalGate.tsx",
+      "line": 24,
+      "hash": "a55bd4117794",
+      "signature": "MaskedInternalGate({\n  title,\n  maskedSummary = MASKED_TEASER_PLACEHOLDER,\n  propertyId = 'general',\n  targetPath = DEFAULT_INTERNAL_PORTAL_PATH,\n}: MaskedInternalGateProps)"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/components/MobileAppBanner/mobileApp.data.ts#APP_FEATURES",
@@ -170990,6 +171640,16 @@
       "signature": "export FEATURED_PROPERTIES"
     },
     {
+      "id": "White-Caves-Web:White-Caves-Web/src/data/propertyOntology.data.ts#ONTOLOGY_COMBINATION_CASES",
+      "name": "ONTOLOGY_COMBINATION_CASES",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/data/propertyOntology.data.ts",
+      "line": 26,
+      "hash": "eb38bf77ffce",
+      "signature": "export ONTOLOGY_COMBINATION_CASES"
+    },
+    {
       "id": "White-Caves-Web:White-Caves-Web/src/data/publicRentals.data.ts#FALLBACK_WEB_RENTALS",
       "name": "FALLBACK_WEB_RENTALS",
       "kind": "export",
@@ -171068,6 +171728,36 @@
       "line": 46,
       "hash": "d1c3ed5cc75b",
       "signature": "useLocale()"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts#TEASER_ROLE_OPTIONS",
+      "name": "TEASER_ROLE_OPTIONS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "line": 4,
+      "hash": "6ae88692d442",
+      "signature": "fp-function TEASER_ROLE_OPTIONS"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts#MASKED_TEASER_PLACEHOLDER",
+      "name": "MASKED_TEASER_PLACEHOLDER",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "line": 15,
+      "hash": "cc67811480a1",
+      "signature": "fp-function MASKED_TEASER_PLACEHOLDER"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts#buildAuthTeaserRedirect",
+      "name": "buildAuthTeaserRedirect",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/buildAuthTeaserRedirect.fp.ts",
+      "line": 28,
+      "hash": "f988ce29553c",
+      "signature": "buildAuthTeaserRedirect(params: TeaserRedirectParams)"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/lib/codecs/meshTopologyMatrix.fp.ts#MESH_TOPOLOGY_LIMITS",
@@ -171305,9 +171995,19 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/lib/leadProxy.ts",
-      "line": 35,
+      "line": 33,
       "hash": "fb73635fc14b",
       "signature": "maskPhone(phone: string)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/leadProxy.ts#normalizeUaePhone",
+      "name": "normalizeUaePhone",
+      "kind": "export",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/leadProxy.ts",
+      "line": 40,
+      "hash": "35a4620d20d3",
+      "signature": "normalizeUaePhone(phone: string)"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/lib/leadProxy.ts#proxyLeadRequest",
@@ -171315,9 +172015,19 @@
       "kind": "export",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/lib/leadProxy.ts",
-      "line": 41,
+      "line": 48,
       "hash": "864c59aab49f",
       "signature": "proxyLeadRequest(request: NextRequest,backendPath: '/api/leads' | '/api/viewings',defaultSource: string)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/leadSchema.fp.ts#validateLeadPayload",
+      "name": "validateLeadPayload",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/leadSchema.fp.ts",
+      "line": 30,
+      "hash": "0678f034704f",
+      "signature": "validateLeadPayload(body: unknown,defaultSource: string)"
     },
     {
       "id": "White-Caves-Web:White-Caves-Web/src/lib/lighthouseBudget.ts#passesLighthouseGate",
@@ -171521,6 +172231,46 @@
       "signature": "hasValidBotToken(token: string | undefined | null)"
     },
     {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/utmAttribution.fp.ts#extractUtmCampaign",
+      "name": "extractUtmCampaign",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/utmAttribution.fp.ts",
+      "line": 9,
+      "hash": "e9f8d6adb7ca",
+      "signature": "extractUtmCampaign(search: string)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/utmAttribution.fp.ts#buildWhatsAppLindaHref",
+      "name": "buildWhatsAppLindaHref",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/utmAttribution.fp.ts",
+      "line": 16,
+      "hash": "22225c425f54",
+      "signature": "buildWhatsAppLindaHref(params: {\n  readonly phoneNumber: string;\n  readonly cluster?: string;\n  readonly utmCampaign?: string | null;\n})"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/utmCapture.fp.ts#extractUtmCampaign",
+      "name": "extractUtmCampaign",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/utmCapture.fp.ts",
+      "line": 10,
+      "hash": "e9f8d6adb7ca",
+      "signature": "extractUtmCampaign(search: string)"
+    },
+    {
+      "id": "White-Caves-Web:White-Caves-Web/src/lib/utmCapture.fp.ts#appendUtmToWhatsAppUrl",
+      "name": "appendUtmToWhatsAppUrl",
+      "kind": "fp-function",
+      "repo": "White-Caves-Web",
+      "file": "White-Caves-Web/src/lib/utmCapture.fp.ts",
+      "line": 22,
+      "hash": "c71aeb8455bc",
+      "signature": "appendUtmToWhatsAppUrl(baseUrl: string,utmCampaign: string | null)"
+    },
+    {
       "id": "White-Caves-Web:White-Caves-Web/src/lib/whatsappLindaLink.fp.ts#buildWhatsAppLindaDeepLink",
       "name": "buildWhatsAppLindaDeepLink",
       "kind": "fp-function",
@@ -171666,7 +172416,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 395,
+      "line": 399,
       "hash": "e29c94029269",
       "signature": "model Lead"
     },
@@ -171676,7 +172426,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 490,
+      "line": 496,
       "hash": "9fa3a455b2c7",
       "signature": "model SyncState"
     },
@@ -171686,7 +172436,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 501,
+      "line": 507,
       "hash": "cfe88e9b5586",
       "signature": "model LeadScoreHistory"
     },
@@ -171696,7 +172446,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 519,
+      "line": 525,
       "hash": "666e8e9dbd8d",
       "signature": "model Activity"
     },
@@ -171706,7 +172456,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 543,
+      "line": 549,
       "hash": "55f7354a2fef",
       "signature": "model Transaction"
     },
@@ -171716,7 +172466,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 573,
+      "line": 579,
       "hash": "fafef67a3c8b",
       "signature": "model Tenant"
     },
@@ -171726,7 +172476,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 606,
+      "line": 612,
       "hash": "a27e773b236f",
       "signature": "model AIConversation"
     },
@@ -171736,7 +172486,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 617,
+      "line": 623,
       "hash": "da360dcabeef",
       "signature": "model NadiaConversation"
     },
@@ -171746,7 +172496,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 655,
+      "line": 661,
       "hash": "b65587274c58",
       "signature": "model NadiaMessage"
     },
@@ -171756,7 +172506,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 676,
+      "line": 682,
       "hash": "fafff51dc5f8",
       "signature": "model NadiaConversationQueue"
     },
@@ -171766,7 +172516,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 698,
+      "line": 704,
       "hash": "63fe6b9133c5",
       "signature": "model Favorite"
     },
@@ -171776,7 +172526,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 716,
+      "line": 722,
       "hash": "405e7d671673",
       "signature": "model SavedSearch"
     },
@@ -171786,7 +172536,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 737,
+      "line": 743,
       "hash": "c3be5f611524",
       "signature": "model Viewing"
     },
@@ -171796,7 +172546,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 780,
+      "line": 786,
       "hash": "e6d5541279c0",
       "signature": "model AgentAvailability"
     },
@@ -171806,7 +172556,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 803,
+      "line": 809,
       "hash": "e54629586311",
       "signature": "model Offer"
     },
@@ -171816,7 +172566,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 843,
+      "line": 849,
       "hash": "87a7ba73719f",
       "signature": "model Lease"
     },
@@ -171826,7 +172576,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 896,
+      "line": 902,
       "hash": "efa0a628d574",
       "signature": "model RentPayment"
     },
@@ -171836,7 +172586,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 920,
+      "line": 926,
       "hash": "472c05604bc7",
       "signature": "model Maintenance"
     },
@@ -171846,7 +172596,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 962,
+      "line": 968,
       "hash": "f1bbf080b384",
       "signature": "model JobPosting"
     },
@@ -171856,7 +172606,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 976,
+      "line": 982,
       "hash": "4bca93ed1bf7",
       "signature": "model JobApplication"
     },
@@ -171866,7 +172616,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1005,
+      "line": 1011,
       "hash": "e3fab0967da4",
       "signature": "model PortalSyncLog"
     },
@@ -171876,7 +172626,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1025,
+      "line": 1031,
       "hash": "862d4a4cf10f",
       "signature": "model Client"
     },
@@ -171886,7 +172636,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1060,
+      "line": 1066,
       "hash": "e6f11e316536",
       "signature": "model ClientProperty"
     },
@@ -171896,7 +172646,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1077,
+      "line": 1083,
       "hash": "fed3e4b61735",
       "signature": "model Communication"
     },
@@ -171906,7 +172656,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1100,
+      "line": 1106,
       "hash": "2eee132f06d0",
       "signature": "model Invoice"
     },
@@ -171916,7 +172666,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1141,
+      "line": 1147,
       "hash": "455706f7e727",
       "signature": "model InvoiceLineItem"
     },
@@ -171926,7 +172676,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1155,
+      "line": 1161,
       "hash": "948cb5d8e171",
       "signature": "model Expense"
     },
@@ -171936,7 +172686,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1182,
+      "line": 1188,
       "hash": "9fcccb5e4968",
       "signature": "model FollowUpSequence"
     },
@@ -171946,7 +172696,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1209,
+      "line": 1215,
       "hash": "6e5d053374a0",
       "signature": "model FollowUpStep"
     },
@@ -171956,7 +172706,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1237,
+      "line": 1243,
       "hash": "f1bfd4aac41f",
       "signature": "model FollowUpQueue"
     },
@@ -171966,7 +172716,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1258,
+      "line": 1264,
       "hash": "847b4775e7f5",
       "signature": "model WebAuthnCredential"
     },
@@ -171976,7 +172726,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1274,
+      "line": 1280,
       "hash": "6701fd662774",
       "signature": "model Document"
     },
@@ -171986,7 +172736,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1302,
+      "line": 1308,
       "hash": "e7ac5776f607",
       "signature": "model Contract"
     },
@@ -171996,7 +172746,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1341,
+      "line": 1347,
       "hash": "9b3cdc97356b",
       "signature": "model Appointment"
     },
@@ -172006,7 +172756,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1378,
+      "line": 1384,
       "hash": "f49d0574b88e",
       "signature": "model RoleRequest"
     },
@@ -172016,7 +172766,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1400,
+      "line": 1406,
       "hash": "ce67f52eee12",
       "signature": "model SystemSetting"
     },
@@ -172026,7 +172776,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1413,
+      "line": 1419,
       "hash": "84c831d1bd5e",
       "signature": "model LeaseAddendum"
     },
@@ -172036,7 +172786,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1432,
+      "line": 1438,
       "hash": "31fa9cb2cb9d",
       "signature": "model PDCSchedule"
     },
@@ -172046,7 +172796,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1464,
+      "line": 1470,
       "hash": "7ce12f5db800",
       "signature": "model LindaSession"
     },
@@ -172056,7 +172806,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1484,
+      "line": 1490,
       "hash": "357b7e25517c",
       "signature": "model LindaBroadcastCampaign"
     },
@@ -172066,7 +172816,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1514,
+      "line": 1520,
       "hash": "1ecd71f5debf",
       "signature": "model WhatsAppConsent"
     },
@@ -172076,7 +172826,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1536,
+      "line": 1542,
       "hash": "6e9a6545ecf0",
       "signature": "model WhatsAppFleetSim"
     },
@@ -172086,7 +172836,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1572,
+      "line": 1578,
       "hash": "0732c1dc2902",
       "signature": "model FleetSimPolicy"
     },
@@ -172096,7 +172846,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1595,
+      "line": 1601,
       "hash": "3c07cb3e1bd2",
       "signature": "model WhatsAppFleetRolePreset"
     },
@@ -172106,7 +172856,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1636,
+      "line": 1642,
       "hash": "90e9c28f830d",
       "signature": "model WhatsAppFleetSession"
     },
@@ -172116,7 +172866,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1660,
+      "line": 1666,
       "hash": "28f756b27563",
       "signature": "model WhatsAppSessionEventLog"
     },
@@ -172126,7 +172876,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1679,
+      "line": 1685,
       "hash": "b2ca08d6c049",
       "signature": "model BroadcastStat"
     },
@@ -172136,7 +172886,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1693,
+      "line": 1699,
       "hash": "45af614ca1b6",
       "signature": "model Campaign"
     },
@@ -172146,7 +172896,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1722,
+      "line": 1728,
       "hash": "59c758e5c4af",
       "signature": "model CampaignPart"
     },
@@ -172156,7 +172906,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1742,
+      "line": 1748,
       "hash": "59aa8f4c4056",
       "signature": "model CampaignPartAuditLog"
     },
@@ -172166,7 +172916,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1756,
+      "line": 1762,
       "hash": "7b8d1afcf710",
       "signature": "model CampaignRecipient"
     },
@@ -172176,7 +172926,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1780,
+      "line": 1786,
       "hash": "39da08c3f181",
       "signature": "model CommissionRule"
     },
@@ -172186,7 +172936,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1806,
+      "line": 1812,
       "hash": "f2e4aba7871a",
       "signature": "model CommissionRecord"
     },
@@ -172196,7 +172946,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1836,
+      "line": 1842,
       "hash": "bc90c4144cd7",
       "signature": "model CommunicationTemplate"
     },
@@ -172206,7 +172956,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1861,
+      "line": 1867,
       "hash": "3963b80b6d8a",
       "signature": "model NotificationSchedule"
     },
@@ -172216,7 +172966,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1891,
+      "line": 1897,
       "hash": "5a4c41177202",
       "signature": "model Notification"
     },
@@ -172226,7 +172976,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1912,
+      "line": 1918,
       "hash": "eb4f1e44979f",
       "signature": "model HenryScannedDocument"
     },
@@ -172236,7 +172986,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1943,
+      "line": 1949,
       "hash": "d16503d61b8d",
       "signature": "model HenryDriveConnection"
     },
@@ -172246,7 +172996,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1950,
+      "line": 1956,
       "hash": "6b5113b3e0fc",
       "signature": "model HenryDriveOAuthState"
     },
@@ -172256,7 +173006,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1963,
+      "line": 1969,
       "hash": "0aba09b6d253",
       "signature": "model HenryDriveSource"
     },
@@ -172266,7 +173016,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1984,
+      "line": 1990,
       "hash": "244bbab6b02c",
       "signature": "model HenryDocumentAudit"
     },
@@ -172276,7 +173026,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 1994,
+      "line": 2000,
       "hash": "d3441ffe467a",
       "signature": "model ActorMobilityAudit"
     },
@@ -172286,7 +173036,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2010,
+      "line": 2016,
       "hash": "cb460e782bf3",
       "signature": "model HenryExpiryReminder"
     },
@@ -172296,7 +173046,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2018,
+      "line": 2024,
       "hash": "c0315fcc4e6e",
       "signature": "model HenryRecord"
     },
@@ -172306,7 +173056,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2056,
+      "line": 2062,
       "hash": "155f74a1e7bd",
       "signature": "model Job"
     },
@@ -172316,7 +173066,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2082,
+      "line": 2088,
       "hash": "c92d5499173d",
       "signature": "model Candidate"
     },
@@ -172326,7 +173076,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2118,
+      "line": 2124,
       "hash": "3ffc3c27888f",
       "signature": "model Application"
     },
@@ -172336,7 +173086,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2150,
+      "line": 2156,
       "hash": "6ef3cc70e7cd",
       "signature": "model CandidateScore"
     },
@@ -172346,7 +173096,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2169,
+      "line": 2175,
       "hash": "a378a68619e8",
       "signature": "model Interview"
     },
@@ -172356,7 +173106,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2190,
+      "line": 2196,
       "hash": "dd0271a5d5e7",
       "signature": "model InterviewSchedule"
     },
@@ -172366,7 +173116,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2222,
+      "line": 2228,
       "hash": "766b6d6d06b9",
       "signature": "model LeadScore"
     },
@@ -172376,7 +173126,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2249,
+      "line": 2255,
       "hash": "e04d22e9ab04",
       "signature": "model ConversationMetric"
     },
@@ -172386,7 +173136,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2272,
+      "line": 2278,
       "hash": "c8a899dd73fa",
       "signature": "model RecruitmentMetric"
     },
@@ -172396,7 +173146,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2290,
+      "line": 2296,
       "hash": "665bda807404",
       "signature": "model PropertyValuation"
     },
@@ -172406,7 +173156,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2324,
+      "line": 2330,
       "hash": "cf9bc5cedb81",
       "signature": "model MarketSnapshot"
     },
@@ -172416,7 +173166,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2349,
+      "line": 2355,
       "hash": "a7f8f25bc1a8",
       "signature": "model CadenceRule"
     },
@@ -172426,7 +173176,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2381,
+      "line": 2387,
       "hash": "8d72ade69a26",
       "signature": "model RememberMeToken"
     },
@@ -172436,7 +173186,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2396,
+      "line": 2402,
       "hash": "c8a6a8f6949f",
       "signature": "model TwoFASetup"
     },
@@ -172446,7 +173196,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2410,
+      "line": 2416,
       "hash": "074360ab3a5d",
       "signature": "model UserDashboardPreference"
     },
@@ -172456,7 +173206,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2426,
+      "line": 2432,
       "hash": "eab54594b7fa",
       "signature": "model NotificationPreference"
     },
@@ -172466,7 +173216,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2440,
+      "line": 2446,
       "hash": "e6727c62daca",
       "signature": "model UserPushToken"
     },
@@ -172476,7 +173226,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2451,
+      "line": 2457,
       "hash": "2ef6e1455897",
       "signature": "model CommunityAnnouncement"
     },
@@ -172486,7 +173236,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2463,
+      "line": 2469,
       "hash": "ce30e921a6b0",
       "signature": "model Facility"
     },
@@ -172496,7 +173246,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2475,
+      "line": 2481,
       "hash": "5c140ccfdf35",
       "signature": "model FacilityBooking"
     },
@@ -172506,7 +173256,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2489,
+      "line": 2495,
       "hash": "8b159216b5e1",
       "signature": "model ServiceCharge"
     },
@@ -172516,7 +173266,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2501,
+      "line": 2507,
       "hash": "749add700dcf",
       "signature": "model CommunityEvent"
     },
@@ -172526,7 +173276,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2516,
+      "line": 2522,
       "hash": "4cd89d20f633",
       "signature": "model EventRSVP"
     },
@@ -172536,7 +173286,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2528,
+      "line": 2534,
       "hash": "9111d5a00a79",
       "signature": "model KycRecord"
     },
@@ -172546,7 +173296,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2550,
+      "line": 2556,
       "hash": "6f2ef318e887",
       "signature": "model ClientProfile"
     },
@@ -172556,7 +173306,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2566,
+      "line": 2572,
       "hash": "f1679a9ad851",
       "signature": "model DealPipeline"
     },
@@ -172566,7 +173316,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2597,
+      "line": 2603,
       "hash": "b08e7c18cc63",
       "signature": "model LeaseLedger"
     },
@@ -172576,7 +173326,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2616,
+      "line": 2622,
       "hash": "5af99923d120",
       "signature": "model Cheque"
     },
@@ -172586,7 +173336,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2635,
+      "line": 2641,
       "hash": "d298f61f629a",
       "signature": "model TaxInvoice"
     },
@@ -172596,7 +173346,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2656,
+      "line": 2662,
       "hash": "cf674cc26828",
       "signature": "model Landlord"
     },
@@ -172606,7 +173356,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2670,
+      "line": 2676,
       "hash": "ed0372ee034b",
       "signature": "model TenancyContract"
     },
@@ -172616,7 +173366,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2712,
+      "line": 2718,
       "hash": "cebd72594407",
       "signature": "model ViewingAppointment"
     },
@@ -172626,7 +173376,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2733,
+      "line": 2739,
       "hash": "550bf292dfec",
       "signature": "model FinancialReceiptLog"
     },
@@ -172636,7 +173386,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2748,
+      "line": 2754,
       "hash": "4054922eda13",
       "signature": "model TaskNodeRecord"
     },
@@ -172646,7 +173396,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2791,
+      "line": 2797,
       "hash": "beaaf5cd1c6d",
       "signature": "model StaffProfile"
     },
@@ -172656,7 +173406,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2814,
+      "line": 2820,
       "hash": "01fa9a76f860",
       "signature": "model MeritLeaderboardLedger"
     },
@@ -172666,7 +173416,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2834,
+      "line": 2840,
       "hash": "1a6db898de16",
       "signature": "model RoleAssignment"
     },
@@ -172676,7 +173426,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2861,
+      "line": 2867,
       "hash": "7c2ce5b1b24a",
       "signature": "model AiAssistantAgent"
     },
@@ -172686,7 +173436,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2894,
+      "line": 2900,
       "hash": "865b0ed6ef3a",
       "signature": "model Organization"
     },
@@ -172696,7 +173446,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2924,
+      "line": 2930,
       "hash": "54ea71dd5dd5",
       "signature": "model OrganizationDivision"
     },
@@ -172706,7 +173456,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2938,
+      "line": 2944,
       "hash": "76186931e5e1",
       "signature": "model SubDepartment"
     },
@@ -172716,7 +173466,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2954,
+      "line": 2960,
       "hash": "9cf08d4ab9b3",
       "signature": "model Director"
     },
@@ -172726,7 +173476,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2972,
+      "line": 2978,
       "hash": "b292452d025e",
       "signature": "model Manager"
     },
@@ -172736,7 +173486,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 2993,
+      "line": 2999,
       "hash": "a15bbb4f1b37",
       "signature": "model AssistantManager"
     },
@@ -172746,7 +173496,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3011,
+      "line": 3017,
       "hash": "786a076076a6",
       "signature": "model Supervisor"
     },
@@ -172756,7 +173506,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3027,
+      "line": 3033,
       "hash": "24373bb9e4c8",
       "signature": "model Department"
     },
@@ -172766,7 +173516,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3049,
+      "line": 3055,
       "hash": "bcb4c06b36b1",
       "signature": "model Floor"
     },
@@ -172776,7 +173526,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3076,
+      "line": 3082,
       "hash": "db3ffcf2b463",
       "signature": "model Office"
     },
@@ -172786,7 +173536,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3105,
+      "line": 3111,
       "hash": "540dd0e85e16",
       "signature": "model OrgMember"
     },
@@ -172796,7 +173546,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3131,
+      "line": 3137,
       "hash": "47521ae01149",
       "signature": "model EmployeeProfile"
     },
@@ -172806,7 +173556,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3148,
+      "line": 3154,
       "hash": "fe425d2c5ca4",
       "signature": "model LandlordProfile"
     },
@@ -172816,7 +173566,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3166,
+      "line": 3172,
       "hash": "842b6a563a20",
       "signature": "model TenantProfile"
     },
@@ -172826,7 +173576,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3175,
+      "line": 3181,
       "hash": "c28e6ec19cbf",
       "signature": "model BuyerProfile"
     },
@@ -172836,7 +173586,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3184,
+      "line": 3190,
       "hash": "4f6fdc4a89d7",
       "signature": "model SellerProfile"
     },
@@ -172846,7 +173596,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3194,
+      "line": 3200,
       "hash": "2214e26b4fae",
       "signature": "model PartnerAgent"
     },
@@ -172856,7 +173606,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3217,
+      "line": 3223,
       "hash": "a6d629a47e9f",
       "signature": "model CoBrokeThread"
     },
@@ -172866,7 +173616,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3249,
+      "line": 3255,
       "hash": "ef44dc45eae0",
       "signature": "model CoBrokeIntentLog"
     },
@@ -172876,7 +173626,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3308,
+      "line": 3314,
       "hash": "ba97e72022b8",
       "signature": "model RupTaskTemplate"
     },
@@ -172886,7 +173636,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3328,
+      "line": 3334,
       "hash": "af15fcdd8f85",
       "signature": "model WorkPackage"
     },
@@ -172896,7 +173646,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3346,
+      "line": 3352,
       "hash": "2dfa41aec0f9",
       "signature": "model RupTaskExecution"
     },
@@ -172906,7 +173656,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3366,
+      "line": 3372,
       "hash": "b6025efe3e7d",
       "signature": "model DealLifecycle"
     },
@@ -172916,7 +173666,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3393,
+      "line": 3399,
       "hash": "42e5af128e69",
       "signature": "model CampaignSpend"
     },
@@ -172926,7 +173676,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3433,
+      "line": 3439,
       "hash": "18a8a216c502",
       "signature": "model SanctumAgentNode"
     },
@@ -172936,7 +173686,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3463,
+      "line": 3469,
       "hash": "7dbc3466a438",
       "signature": "model SanctumTaskTicket"
     },
@@ -172946,7 +173696,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3484,
+      "line": 3490,
       "hash": "45eb8b867f42",
       "signature": "model NinaPlaybookTemplate"
     },
@@ -172956,7 +173706,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3502,
+      "line": 3508,
       "hash": "1ea2a11eee9a",
       "signature": "model NinaKnowledgeWeightSnapshot"
     },
@@ -172966,7 +173716,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3512,
+      "line": 3518,
       "hash": "739baa7ef0cc",
       "signature": "model NinaScrubbedTrainingLog"
     },
@@ -172976,7 +173726,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3524,
+      "line": 3530,
       "hash": "1efe74bcd25f",
       "signature": "model SimRateLimitState"
     },
@@ -172986,7 +173736,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3566,
+      "line": 3572,
       "hash": "b1ecf9bcd0c6",
       "signature": "model Stakeholder"
     },
@@ -172996,7 +173746,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3616,
+      "line": 3622,
       "hash": "2a97be157137",
       "signature": "model JobOffer"
     },
@@ -173006,7 +173756,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3676,
+      "line": 3682,
       "hash": "260fa8df5002",
       "signature": "model SocialPostQueue"
     },
@@ -173016,7 +173766,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3698,
+      "line": 3704,
       "hash": "c8063c0ee06a",
       "signature": "model SecondarySaleDeal"
     },
@@ -173026,7 +173776,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3771,
+      "line": 3777,
       "hash": "76036744011a",
       "signature": "model Employee"
     },
@@ -173036,7 +173786,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3787,
+      "line": 3793,
       "hash": "11fb13fcb69d",
       "signature": "model Country"
     },
@@ -173046,7 +173796,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3803,
+      "line": 3809,
       "hash": "78a0a4aa612b",
       "signature": "model Emirate"
     },
@@ -173056,7 +173806,7 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3820,
+      "line": 3826,
       "hash": "1c8f78740c46",
       "signature": "model DubaiArea"
     },
@@ -173066,9 +173816,39 @@
       "kind": "prisma-model",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/prisma/schema.prisma",
-      "line": 3841,
+      "line": 3847,
       "hash": "bd80f9c9612d",
       "signature": "model PrivacyOverrideAuditLog"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/prisma/schema.prisma#SocialAccount",
+      "name": "SocialAccount",
+      "kind": "prisma-model",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/prisma/schema.prisma",
+      "line": 3862,
+      "hash": "e0af1acd7f41",
+      "signature": "model SocialAccount"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/prisma/schema.prisma#SocialPost",
+      "name": "SocialPost",
+      "kind": "prisma-model",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/prisma/schema.prisma",
+      "line": 3876,
+      "hash": "f0aa5b139bb7",
+      "signature": "model SocialPost"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/prisma/schema.prisma#SocialCampaignMetric",
+      "name": "SocialCampaignMetric",
+      "kind": "prisma-model",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/prisma/schema.prisma",
+      "line": 3902,
+      "hash": "4fccdb2fad4a",
+      "signature": "model SocialCampaignMetric"
     }
   ],
   "collisions": [
