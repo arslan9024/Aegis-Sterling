@@ -1,19 +1,19 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-31T15:44:04.370Z",
-    "totalIndexed": 22600,
+    "generatedAt": "2026-12-31T15:57:59.521Z",
+    "totalIndexed": 22601,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
       "SRV": 7760,
-      "FE": 14345,
+      "FE": 14346,
       "WEB": 495,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 13004,
+      "OBJ": 13005,
       "ACT": 521,
       "CMP": 2415,
       "API": 719,
@@ -62,7 +62,7 @@
       "FE-FP-11": 254,
       "FE-FP-12": 155,
       "FE-FP-13": 46,
-      "FE-OBJ-00": 2708,
+      "FE-OBJ-00": 2711,
       "FE-OBJ-01": 76,
       "FE-OBJ-02": 92,
       "FE-OBJ-03": 76,
@@ -265,18 +265,18 @@
         "hash": "9515c5b2c4c7",
         "kind": "OBJ",
         "ids": [
-          "FE-OBJ-11-111",
+          "FE-OBJ-00-2709",
           "FE-OBJ-11-152",
           "FE-OBJ-11-201",
           "FE-OBJ-11-238",
           "FE-OBJ-11-262"
         ],
         "files": [
-          "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/GoAMLRegistrationWidget/GoAMLRegistrationWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/OqoodRegistrationWidget/OqoodRegistrationWidget.style.ts",
           "White-Caves-Frontend/src/components/compliance/SPAComplianceWidget/SPAComplianceWidget.style.ts",
-          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts"
+          "White-Caves-Frontend/src/components/compliance/TitleDeedVerificationWidget/TitleDeedVerificationWidget.style.ts",
+          "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts"
         ]
       },
       {
@@ -10464,7 +10464,7 @@
       "f": 0,
       "n": "AppView",
       "p": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "h": "20f870e9017b",
+      "h": "e5c8931872a2",
       "s": 1
     },
     {
@@ -79198,6 +79198,26 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-00-2708",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "FLEET_ALLOWED_ROLES",
+      "p": "White-Caves-Frontend/src/components/App/App.pages.tsx",
+      "h": "e36ba0a46006",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2709",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "WidgetHeader",
+      "p": "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts",
+      "h": "9515c5b2c4c7",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-00-271",
       "r": "FE",
       "k": "OBJ",
@@ -79205,6 +79225,16 @@
       "n": "ResultsMeta",
       "p": "White-Caves-Frontend/src/components/InteractiveMap.styles.ts",
       "h": "c07a60a847d1",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-00-2710",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 0,
+      "n": "SectionTitle",
+      "p": "White-Caves-Frontend/src/components/shared/WidgetContainer.shared.style.ts",
+      "h": "b8d240fe7bfb",
       "s": 1
     },
     {
@@ -137765,7 +137795,7 @@
       "n": "WidgetHeader",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
       "h": "9515c5b2c4c7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-112",
@@ -137775,7 +137805,7 @@
       "n": "SectionTitle",
       "p": "White-Caves-Frontend/src/components/compliance/AMLPolicyScreeningWidget/AMLPolicyScreeningWidget.style.ts",
       "h": "b8d240fe7bfb",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-11-113",
@@ -235794,7 +235824,7 @@
       "f": 0,
       "n": "HeroBackground",
       "p": "White-Caves-Web/src/components/Hero/HeroBackground.tsx",
-      "h": "bb9ead088980",
+      "h": "79215c5bb57a",
       "s": 1
     },
     {
@@ -236224,7 +236254,7 @@
       "f": 6,
       "n": "OffPlanShowcase",
       "p": "White-Caves-Web/src/components/OffPlan/OffPlanShowcase.tsx",
-      "h": "9127735fc809",
+      "h": "d00b89ffe89a",
       "s": 1
     },
     {
@@ -236424,7 +236454,7 @@
       "f": 7,
       "n": "PropertyCard",
       "p": "White-Caves-Web/src/components/Properties/PropertyCard.tsx",
-      "h": "d7624a37d7c5",
+      "h": "a027c25e3cbf",
       "s": 1
     },
     {
