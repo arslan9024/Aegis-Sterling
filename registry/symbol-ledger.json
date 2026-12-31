@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-29T22:16:04.411Z",
+  "generatedAt": "2026-12-30T11:13:34.692Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 17288,
+  "totalSymbols": 17254,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -9735,6 +9735,16 @@
       "line": 227,
       "hash": "0ab007bc1e95",
       "signature": "notifyOverdueCollection(req: AuthRequest,res: Response)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/controllers/leases/leasePendingTasksController.ts#getPendingLeaseTasks",
+      "name": "getPendingLeaseTasks",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/controllers/leases/leasePendingTasksController.ts",
+      "line": 37,
+      "hash": "6e3280a9e84a",
+      "signature": "getPendingLeaseTasks(req: AuthRequest,res: Response)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/controllers/leases/leaseQueryController.ts#listLeases",
@@ -21034,8 +21044,8 @@
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/campaigns/campaignSimGuard.fp.ts",
       "line": 35,
-      "hash": "d643b6499140",
-      "signature": "selectHealthySimForCampaign(sims: SimCandidate[])"
+      "hash": "cebb2ff82f66",
+      "signature": "selectHealthySimForCampaign(sims: SimCandidate[],startIndex = 0)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/campaigns/campaignSimGuard.fp.ts#partitionTransientFailures",
@@ -21043,7 +21053,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/campaigns/campaignSimGuard.fp.ts",
-      "line": 47,
+      "line": 51,
       "hash": "23c06480d5fb",
       "signature": "partitionTransientFailures(items: T[])"
     },
@@ -34384,9 +34394,9 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/adapters/BaileysSupervisor.ts",
-      "line": 42,
-      "hash": "90dce26af2e5",
-      "signature": "class BaileysSupervisor{transportType,supervisorName,sessions,authRootDir,initialize,disconnect,sendMessage,requestPairingCode,checkHeartbeat,getHealth}"
+      "line": 43,
+      "hash": "65e03ecbb1bf",
+      "signature": "class BaileysSupervisor{transportType,supervisorName,sessions,reconnectTimers,statusListeners,authRootDir,onStatusChange,notifyStatus,initialize,disconnect,sendMessage,requestPairingCode,checkHeartbeat,getHealth}"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/adapters/MetaCloudSupervisor.stub.ts#MetaCloudSupervisorStub",
@@ -37295,7 +37305,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/engine/whatsAppLifecycleManager.ts",
-      "line": 244,
+      "line": 259,
       "hash": "4e62c6dbe5fd",
       "signature": "calculateReconnectDelay(baseDelay: number,attempt: number)"
     },
@@ -39311,6 +39321,36 @@
       "signature": "summarizeFleetHealth(records: SimHealthRecord[],dailyLimit = DEFAULT_SIM_DAILY_CAP)"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleet/simWakeRotation.fp.ts#HUNTER_SYNC_INTERVAL_MS",
+      "name": "HUNTER_SYNC_INTERVAL_MS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleet/simWakeRotation.fp.ts",
+      "line": 8,
+      "hash": "1d26a2b358ad",
+      "signature": "fp-function HUNTER_SYNC_INTERVAL_MS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleet/simWakeRotation.fp.ts#HUNTER_SYNC_WINDOW_MS",
+      "name": "HUNTER_SYNC_WINDOW_MS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleet/simWakeRotation.fp.ts",
+      "line": 9,
+      "hash": "84c4a3747c8e",
+      "signature": "fp-function HUNTER_SYNC_WINDOW_MS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleet/simWakeRotation.fp.ts#evaluateSimWakeRotation",
+      "name": "evaluateSimWakeRotation",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/fleet/simWakeRotation.fp.ts",
+      "line": 28,
+      "hash": "87a9f1760c04",
+      "signature": "evaluateSimWakeRotation(input: SimRotationInput)"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/fleet/whatsappFleet.constants.ts#WHATSAPP_FLEET_CONSTANTS",
       "name": "WHATSAPP_FLEET_CONSTANTS",
       "kind": "export",
@@ -39577,7 +39617,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/FleetAutoHealWatchdog.ts",
-      "line": 28,
+      "line": 29,
       "hash": "a8d22d1db71c",
       "signature": "class FleetAutoHealWatchdog{state,consecutiveProbeFailures,pausedSessions,isProbing,timer,isTicking,pauseSession,resumeSession,isSessionPaused,probeFleetWithMutex,start,stop,getOrInitState,tick,tickInternal,triggerBackupFirstReconnect,saveRotatingSnapshot,recoverMasterNow}"
     },
@@ -39697,7 +39737,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/FleetBootOrchestrator.service.ts",
-      "line": 61,
+      "line": 62,
       "hash": "d0e1b441c297",
       "signature": "class FleetBootOrchestratorService{deps,isBooting,emitProgress,persistSessionSnapshot,bootSingleSim,bootAllFleetSimsOnStartup}"
     },
@@ -41391,7 +41431,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 44,
+      "line": 45,
       "hash": "153722cdd6cf",
       "signature": "export PRIMARY_MASTER_PHONE"
     },
@@ -41401,7 +41441,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 46,
+      "line": 47,
       "hash": "e13f36cf42e1",
       "signature": "export CANONICAL_5_SIM_FLEET"
     },
@@ -41411,7 +41451,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 78,
+      "line": 79,
       "hash": "cdc0d7187d06",
       "signature": "export CANONICAL_10_SIM_FLEET"
     },
@@ -41421,7 +41461,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 87,
+      "line": 88,
       "hash": "0a6014213195",
       "signature": "getAllSimLines()"
     },
@@ -41431,7 +41471,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 91,
+      "line": 92,
       "hash": "ec0ed949b49b",
       "signature": "getHunterOutreachSims(agentUserId?: string)"
     },
@@ -41441,7 +41481,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 97,
+      "line": 98,
       "hash": "2a90d69338be",
       "signature": "getPrimaryMasterCloserSim()"
     },
@@ -41451,7 +41491,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 105,
+      "line": 106,
       "hash": "116d23b0f9a8",
       "signature": "registerEmployeeHunterSim(input: {\n  phoneNumber: string;\n  displayName: string;\n  assignedUserId: string;\n  actorRole: OrgJobRole;\n})"
     },
@@ -41461,7 +41501,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 140,
+      "line": 141,
       "hash": "179eb68067bf",
       "signature": "enforceSimDispatchPolicy(input: {\n  simPhone: string;\n  mission: WhatsAppMessageMission;\n  actorRole: OrgJobRole;\n})",
       "rupId": "ACT-06-092"
@@ -41472,7 +41512,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/leasingSimOutreachFormula.ts",
-      "line": 173,
+      "line": 174,
       "hash": "280137542b7e",
       "signature": "createHunterToPrimaryMasterHandoff(input: {\n  hunterSimPhone: string;\n  discoveredByUserId: string;\n  discoveredByRole: OrgJobRole;\n  landlordName: string;\n  landlordPhone: string;\n  area: string;\n  project: string;\n  unitNumber: string;\n  askingRentAed?: number;\n  notes?: string;\n})",
       "rupId": "ACT-07-025"
@@ -41584,7 +41624,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/lifecycle/puppeteerLaunchConfig.fp.ts",
-      "line": 44,
+      "line": 52,
       "hash": "20339164eb7f",
       "signature": "buildHardenedPuppeteerOptions(options: HardenedPuppeteerInput = {})"
     },
@@ -54478,7 +54518,7 @@
       "kind": "oop-class",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlow.service.ts",
-      "line": 67,
+      "line": 53,
       "hash": "ca4c217412a9",
       "signature": "class SimReconnectFlowService{reconnectFromVault}"
     },
@@ -54488,9 +54528,39 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlow.service.ts",
-      "line": 325,
+      "line": 344,
       "hash": "bfd097bf9fed",
       "signature": "export simReconnectFlowService"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts#normalizeDigits",
+      "name": "normalizeDigits",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts",
+      "line": 5,
+      "hash": "ff6e941a24ea",
+      "signature": "normalizeDigits(phone: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts#maskLast4",
+      "name": "maskLast4",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts",
+      "line": 9,
+      "hash": "bda3fa2aa6e2",
+      "signature": "maskLast4(phone: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts#emitFallbackPairingOutcome",
+      "name": "emitFallbackPairingOutcome",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts",
+      "line": 25,
+      "hash": "eccdbecdf6b7",
+      "signature": "emitFallbackPairingOutcome(params: FallbackPairingParams)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/recovery/vaultAliasResolver.fp.ts#resolveVaultKeyForSim",
@@ -58019,7 +58089,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/utils/sanitize.ts",
-      "line": 25,
+      "line": 37,
       "hash": "8f9eef63f505",
       "signature": "sanitizeString(input: string,maxLength?: number)"
     },
@@ -58029,7 +58099,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/utils/sanitize.ts",
-      "line": 39,
+      "line": 53,
       "hash": "3afd4e74bf97",
       "signature": "sanitizeObject(obj: T)"
     },
@@ -58039,7 +58109,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/utils/sanitize.ts",
-      "line": 64,
+      "line": 78,
       "hash": "1334874d5c11",
       "signature": "sanitizeDeep(value: T)"
     },
@@ -58049,7 +58119,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/utils/sanitize.ts",
-      "line": 85,
+      "line": 99,
       "hash": "b2bcb4f043e4",
       "signature": "truncateString(input: string,maxLength: number)"
     },
@@ -67514,7 +67584,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.sovereignRoutes.tsx",
-      "line": 31,
+      "line": 35,
       "hash": "6fb6963fc400",
       "signature": "renderMdSovereignRoutes()"
     },
@@ -73679,7 +73749,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/ContractBuilder/ContractBuilder.panels.tsx",
-      "line": 9,
+      "line": 10,
       "hash": "421fb39effcf",
       "signature": "react-component TemplateSelectPanel"
     },
@@ -73689,7 +73759,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/ContractBuilder/ContractBuilder.panels.tsx",
-      "line": 41,
+      "line": 42,
       "hash": "a9d1538559e2",
       "signature": "react-component ContractFormPanel"
     },
@@ -73699,7 +73769,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/ContractBuilder/ContractBuilder.panels.tsx",
-      "line": 231,
+      "line": 232,
       "hash": "b430776282af",
       "signature": "react-component ContractReviewPanel"
     },
@@ -73979,7 +74049,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/AdaArchitectureHub.tsx",
-      "line": 38,
+      "line": 39,
       "hash": "bb6939e25e3c",
       "signature": "react-component AdaArchitectureHub"
     },
@@ -74009,7 +74079,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 11,
+      "line": 22,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -74019,7 +74089,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 19,
+      "line": 30,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
     },
@@ -74029,7 +74099,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 33,
+      "line": 44,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
     },
@@ -74039,7 +74109,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 50,
+      "line": 61,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -74049,7 +74119,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 66,
+      "line": 77,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -74059,7 +74129,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 72,
+      "line": 83,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -74069,7 +74139,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 90,
+      "line": 101,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
     },
@@ -74079,7 +74149,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 101,
+      "line": 112,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
     },
@@ -74089,7 +74159,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 118,
+      "line": 129,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
     },
@@ -74099,7 +74169,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 139,
+      "line": 150,
       "hash": "1fbfd66d4e71",
       "signature": "export ViewerOverlay"
     },
@@ -74109,7 +74179,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 215,
+      "line": 229,
       "hash": "6dea9cb03a7c",
       "signature": "export ViewerHeader"
     },
@@ -74119,7 +74189,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-      "line": 224,
+      "line": 238,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -74129,7 +74199,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/AegisAutopilotHub.tsx",
-      "line": 38,
+      "line": 39,
       "hash": "76a6c3123f94",
       "signature": "react-component AegisAutopilotHub"
     },
@@ -74159,7 +74229,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 11,
+      "line": 22,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -74169,7 +74239,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 19,
+      "line": 35,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
     },
@@ -74179,7 +74249,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 33,
+      "line": 49,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
     },
@@ -74189,7 +74259,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 50,
+      "line": 66,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -74199,7 +74269,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 66,
+      "line": 82,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -74209,7 +74279,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 72,
+      "line": 88,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -74219,7 +74289,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 90,
+      "line": 106,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
     },
@@ -74229,7 +74299,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 101,
+      "line": 117,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
     },
@@ -74239,7 +74309,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 118,
+      "line": 134,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
     },
@@ -74249,7 +74319,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 139,
+      "line": 155,
       "hash": "1fbfd66d4e71",
       "signature": "export ViewerOverlay"
     },
@@ -74259,7 +74329,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 231,
+      "line": 250,
       "hash": "6dea9cb03a7c",
       "signature": "export ViewerHeader"
     },
@@ -74269,7 +74339,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-      "line": 240,
+      "line": 259,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -75772,7 +75842,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/AuroraSoftwareHub.tsx",
-      "line": 38,
+      "line": 39,
       "hash": "f9c91e1a2712",
       "signature": "react-component AuroraSoftwareHub"
     },
@@ -75802,7 +75872,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 11,
+      "line": 22,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -75812,7 +75882,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 19,
+      "line": 30,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
     },
@@ -75822,7 +75892,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 33,
+      "line": 44,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
     },
@@ -75832,7 +75902,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 50,
+      "line": 61,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -75842,7 +75912,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 66,
+      "line": 77,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -75852,7 +75922,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 72,
+      "line": 83,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -75862,7 +75932,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 90,
+      "line": 101,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
     },
@@ -75872,7 +75942,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 101,
+      "line": 112,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
     },
@@ -75882,7 +75952,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 118,
+      "line": 129,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
     },
@@ -75892,7 +75962,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 139,
+      "line": 150,
       "hash": "1fbfd66d4e71",
       "signature": "export ViewerOverlay"
     },
@@ -75902,7 +75972,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 241,
+      "line": 256,
       "hash": "6dea9cb03a7c",
       "signature": "export ViewerHeader"
     },
@@ -75912,7 +75982,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/AuroraSoftwareHub/styles/AuroraSoftwareHub.style.ts",
-      "line": 250,
+      "line": 265,
       "hash": "30d1fe7d7224",
       "signature": "export ActionButton"
     },
@@ -89270,7 +89340,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 13,
+      "line": 24,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -89280,7 +89350,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 21,
+      "line": 32,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
     },
@@ -89290,7 +89360,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 35,
+      "line": 46,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
     },
@@ -89300,7 +89370,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 52,
+      "line": 63,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -89310,7 +89380,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 68,
+      "line": 79,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -89320,7 +89390,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 74,
+      "line": 85,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -89330,7 +89400,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 92,
+      "line": 103,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
     },
@@ -89340,7 +89410,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 103,
+      "line": 114,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
     },
@@ -89350,7 +89420,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
-      "line": 120,
+      "line": 131,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
     },
@@ -98065,7 +98135,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 11,
+      "line": 21,
       "hash": "9d7cfcdb54b4",
       "signature": "export HeaderBanner"
     },
@@ -98075,7 +98145,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 19,
+      "line": 29,
       "hash": "2ead765e7d42",
       "signature": "export Badge"
     },
@@ -98085,7 +98155,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 33,
+      "line": 43,
       "hash": "7ba0518e3886",
       "signature": "export SearchInput"
     },
@@ -98095,7 +98165,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 50,
+      "line": 60,
       "hash": "5ddf5d785cd8",
       "signature": "export CategoryPill"
     },
@@ -98105,7 +98175,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 66,
+      "line": 76,
       "hash": "b698b1a43b07",
       "signature": "export DocsGrid"
     },
@@ -98115,7 +98185,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 72,
+      "line": 82,
       "hash": "88f05d22e71c",
       "signature": "export DocCard"
     },
@@ -98125,7 +98195,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 90,
+      "line": 100,
       "hash": "5e590a266c6b",
       "signature": "export DocCodeBadge"
     },
@@ -98135,7 +98205,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 101,
+      "line": 111,
       "hash": "6193ef1d8a3b",
       "signature": "export DocSubItemChip"
     },
@@ -98145,7 +98215,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
-      "line": 118,
+      "line": 128,
       "hash": "d9f5ac30c7c1",
       "signature": "export ViewerSubItemPill"
     },
@@ -100961,6 +101031,16 @@
       "line": 12,
       "hash": "e19e7319b5f5",
       "signature": "react-component OwnerDashboardView"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/dashboard/PendingLeaseTasksWidget.tsx#PendingLeaseTasksWidget",
+      "name": "PendingLeaseTasksWidget",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/dashboard/PendingLeaseTasksWidget.tsx",
+      "line": 46,
+      "hash": "6ee6ee1c9f9c",
+      "signature": "react-component PendingLeaseTasksWidget"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/dashboard/QuickActionFabPanel/QuickActionFabPanel.tsx#QuickActionFabPanel",
@@ -108595,36 +108675,6 @@
       "signature": "react-component KYCVerificationStep"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/AppLayout/styles.ts#AppLayoutContainer",
-      "name": "AppLayoutContainer",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/AppLayout/styles.ts",
-      "line": 16,
-      "hash": "158724873f32",
-      "signature": "export AppLayoutContainer"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/AppLayout/styles.ts#AppBody",
-      "name": "AppBody",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/AppLayout/styles.ts",
-      "line": 27,
-      "hash": "974ddda12724",
-      "signature": "export AppBody"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/AppLayout/styles.ts#AppMain",
-      "name": "AppMain",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/AppLayout/styles.ts",
-      "line": 33,
-      "hash": "3f5a64bef00a",
-      "signature": "export AppMain"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/BackendStatusPill.tsx#BackendStatusPill",
       "name": "BackendStatusPill",
       "kind": "react-component",
@@ -109633,486 +109683,6 @@
       "line": 32,
       "hash": "0a3ce2d0023b",
       "signature": "TopNavigation({ onMenuToggle, onAssistantToggle }: { onMenuToggle?: () => void; onAssistantToggle?: () => void; mobileMenuOpen?: boolean })"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#NavBarContainer",
-      "name": "NavBarContainer",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 9,
-      "hash": "4850e5739692",
-      "signature": "export NavBarContainer"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#NavLeftSection",
-      "name": "NavLeftSection",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 41,
-      "hash": "ec771fb0d9a3",
-      "signature": "export NavLeftSection"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#LogoButton",
-      "name": "LogoButton",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 48,
-      "hash": "f6cddca00942",
-      "signature": "export LogoButton"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#LogoIcon",
-      "name": "LogoIcon",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 65,
-      "hash": "f255ea4b840b",
-      "signature": "export LogoIcon"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#LogoLetter",
-      "name": "LogoLetter",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 76,
-      "hash": "d4cc0ed06329",
-      "signature": "export LogoLetter"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#LogoText",
-      "name": "LogoText",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 83,
-      "hash": "5c8279620dcb",
-      "signature": "export LogoText"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#LogoTitle",
-      "name": "LogoTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 93,
-      "hash": "96be4e8cf352",
-      "signature": "export LogoTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#LogoSubtitle",
-      "name": "LogoSubtitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 105,
-      "hash": "bb5418caa252",
-      "signature": "export LogoSubtitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#NavCenterSection",
-      "name": "NavCenterSection",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 119,
-      "hash": "2c5887b2dbcc",
-      "signature": "export NavCenterSection"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts#NavRightSection",
-      "name": "NavRightSection",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/layout.ts",
-      "line": 139,
-      "hash": "b3d15d0c1027",
-      "signature": "export NavRightSection"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NavIconButton",
-      "name": "NavIconButton",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 8,
-      "hash": "f802f85ff1f7",
-      "signature": "export NavIconButton"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#SidebarToggleButton",
-      "name": "SidebarToggleButton",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 48,
-      "hash": "bea5ea55738c",
-      "signature": "export SidebarToggleButton"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NotificationBadge",
-      "name": "NotificationBadge",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 55,
-      "hash": "917affb2f843",
-      "signature": "export NotificationBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#DropdownContainer",
-      "name": "DropdownContainer",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 77,
-      "hash": "5e6632c80cfd",
-      "signature": "export DropdownContainer"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#DropdownMenu",
-      "name": "DropdownMenu",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 81,
-      "hash": "5412509a1bc1",
-      "signature": "export DropdownMenu"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#DropdownHeader",
-      "name": "DropdownHeader",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 115,
-      "hash": "a11a3eec8d75",
-      "signature": "export DropdownHeader"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#MarkAllReadButton",
-      "name": "MarkAllReadButton",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 130,
-      "hash": "b89e2b379d04",
-      "signature": "export MarkAllReadButton"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#DropdownContent",
-      "name": "DropdownContent",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 143,
-      "hash": "7ef4e56868fe",
-      "signature": "export DropdownContent"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#EmptyState",
-      "name": "EmptyState",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 165,
-      "hash": "4aeed4dffada",
-      "signature": "export EmptyState"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NotificationItem",
-      "name": "NotificationItem",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 180,
-      "hash": "d10f60484d37",
-      "signature": "export NotificationItem"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NotifIcon",
-      "name": "NotifIcon",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 204,
-      "hash": "ef6a8344fab4",
-      "signature": "export NotifIcon"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NotifContent",
-      "name": "NotifContent",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 216,
-      "hash": "ee4ac62a771a",
-      "signature": "export NotifContent"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NotifTitle",
-      "name": "NotifTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 221,
-      "hash": "6219435f5e82",
-      "signature": "export NotifTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts#NotifTime",
-      "name": "NotifTime",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/notifications.ts",
-      "line": 228,
-      "hash": "54c6281c1547",
-      "signature": "export NotifTime"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ProfileTrigger",
-      "name": "ProfileTrigger",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 9,
-      "hash": "5ef3c028b370",
-      "signature": "export ProfileTrigger"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#UserAvatar",
-      "name": "UserAvatar",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 33,
-      "hash": "170abd99a5b7",
-      "signature": "export UserAvatar"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#SuperUserBadge",
-      "name": "SuperUserBadge",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 55,
-      "hash": "86dd7bdb2af0",
-      "signature": "export SuperUserBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#UserInfo",
-      "name": "UserInfo",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 70,
-      "hash": "db3e869676bd",
-      "signature": "export UserInfo"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#UserName",
-      "name": "UserName",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 81,
-      "hash": "1b76c15d2d22",
-      "signature": "export UserName"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#UserRole",
-      "name": "UserRole",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 88,
-      "hash": "8e37ece1d77d",
-      "signature": "export UserRole"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ChevronIcon",
-      "name": "ChevronIcon",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 94,
-      "hash": "ad4afbe6fce5",
-      "signature": "export ChevronIcon"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#DropdownDivider",
-      "name": "DropdownDivider",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 110,
-      "hash": "1ec13aff66d9",
-      "signature": "export DropdownDivider"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#DropdownItem",
-      "name": "DropdownItem",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 120,
-      "hash": "1fdd7c45833b",
-      "signature": "export DropdownItem"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ProfileHeader",
-      "name": "ProfileHeader",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 150,
-      "hash": "85e3861352cf",
-      "signature": "export ProfileHeader"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ProfileAvatar",
-      "name": "ProfileAvatar",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 162,
-      "hash": "f0a7812ab339",
-      "signature": "export ProfileAvatar"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ProfileInfo",
-      "name": "ProfileInfo",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 183,
-      "hash": "3d91283882f1",
-      "signature": "export ProfileInfo"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ProfileName",
-      "name": "ProfileName",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 188,
-      "hash": "2ac9a59a0ef9",
-      "signature": "export ProfileName"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#ProfileEmail",
-      "name": "ProfileEmail",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 194,
-      "hash": "dcd5efb9f3e0",
-      "signature": "export ProfileEmail"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts#DropdownFooter",
-      "name": "DropdownFooter",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/profile.ts",
-      "line": 199,
-      "hash": "f670ced6e6e8",
-      "signature": "export DropdownFooter"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#QuickStatsBar",
-      "name": "QuickStatsBar",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 9,
-      "hash": "df89aaac4b83",
-      "signature": "export QuickStatsBar"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#StatItem",
-      "name": "StatItem",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 23,
-      "hash": "6e54e9b685b2",
-      "signature": "export StatItem"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#StatLabel",
-      "name": "StatLabel",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 37,
-      "hash": "a3403507e5ae",
-      "signature": "export StatLabel"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#StatValue",
-      "name": "StatValue",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 42,
-      "hash": "9666cc81f235",
-      "signature": "export StatValue"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#SearchContainer",
-      "name": "SearchContainer",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 62,
-      "hash": "4889b004950c",
-      "signature": "export SearchContainer"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#SearchIcon",
-      "name": "SearchIcon",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 91,
-      "hash": "118908b64898",
-      "signature": "export SearchIcon"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#SearchInput",
-      "name": "SearchInput",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 98,
-      "hash": "7ba0518e3886",
-      "signature": "export SearchInput"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#SearchShortcut",
-      "name": "SearchShortcut",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 120,
-      "hash": "a95179330e92",
-      "signature": "export SearchShortcut"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts#ShortcutKey",
-      "name": "ShortcutKey",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/layout/MainNavBar/navStyles/searchAndStats.ts",
-      "line": 129,
-      "hash": "7251aab91521",
-      "signature": "export ShortcutKey"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/layout/MobileBottomNav/styles.ts#BottomNavContainer",
@@ -114922,7 +114492,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/navigation/PortalRoleSwitcherPill.tsx",
-      "line": 36,
+      "line": 37,
       "hash": "3860980be9fa",
       "signature": "react-component PortalRoleSwitcherPill"
     },
@@ -121760,16 +121330,6 @@
       "signature": "react-component CavesTooltip"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/shared/CavesTopNavbar.tsx#CavesTopNavbar",
-      "name": "CavesTopNavbar",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/shared/CavesTopNavbar.tsx",
-      "line": 112,
-      "hash": "a5c96f706c54",
-      "signature": "react-component CavesTopNavbar"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/shared/crmPalette.constants.ts#RED",
       "name": "RED",
       "kind": "export",
@@ -125456,7 +125016,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/WhatsApp/pairing/PairingOnboardingView.tsx",
-      "line": 44,
+      "line": 41,
       "hash": "42a1afc04509",
       "signature": "react-component PairingOnboardingView"
     },
@@ -125516,7 +125076,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/WhatsApp/PairingCodePanel.tsx",
-      "line": 24,
+      "line": 28,
       "hash": "c9b76cce1dfd",
       "signature": "react-component PairingCodePanel"
     },
@@ -135901,7 +135461,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/hr-offers/hrOffers.api.ts",
-      "line": 76,
+      "line": 80,
       "hash": "978f47712c4a",
       "signature": "evaluateCandidateTrack(body: EvaluateTrackPayload)"
     },
@@ -137322,16 +136882,6 @@
       "signature": "computeAvatarGradient(name: string)"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/profile/ProfileMenu/ProfileActionDropdown.tsx#ProfileActionDropdown",
-      "name": "ProfileActionDropdown",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/profile/ProfileMenu/ProfileActionDropdown.tsx",
-      "line": 34,
-      "hash": "2583e2ec9401",
-      "signature": "react-component ProfileActionDropdown"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/profile/ProfileMenu/profileDisplay.fp.ts#getProfileInitials",
       "name": "getProfileInitials",
       "kind": "fp-function",
@@ -137733,19 +137283,29 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetCommandHeader.tsx",
-      "line": 18,
+      "line": 44,
       "hash": "13eb206fa358",
       "signature": "react-component FleetCommandHeader"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetControlToolbar.tsx#FleetControlToolbar",
-      "name": "FleetControlToolbar",
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetDeleteConfirmModal.tsx#FleetDeleteConfirmModal",
+      "name": "FleetDeleteConfirmModal",
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetControlToolbar.tsx",
-      "line": 36,
-      "hash": "393164a964c3",
-      "signature": "react-component FleetControlToolbar"
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetDeleteConfirmModal.tsx",
+      "line": 15,
+      "hash": "0f8ce1773e30",
+      "signature": "react-component FleetDeleteConfirmModal"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetMasterDetailInspector.tsx#FleetMasterDetailInspector",
+      "name": "FleetMasterDetailInspector",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetMasterDetailInspector.tsx",
+      "line": 24,
+      "hash": "a90e6386bf8e",
+      "signature": "react-component FleetMasterDetailInspector"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetReconnectModal.tsx#FleetReconnectModal",
@@ -137753,7 +137313,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetReconnectModal.tsx",
-      "line": 45,
+      "line": 69,
       "hash": "a8cb032bb60c",
       "signature": "react-component FleetReconnectModal"
     },
@@ -137766,6 +137326,16 @@
       "line": 18,
       "hash": "592858f79832",
       "signature": "react-component FleetRecoveryErrorBanner"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetSimConnectionModal.tsx#FleetSimConnectionModal",
+      "name": "FleetSimConnectionModal",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimConnectionModal.tsx",
+      "line": 29,
+      "hash": "e6ea43d15e2b",
+      "signature": "react-component FleetSimConnectionModal"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/components/FleetSimCrudModal.tsx#FleetSimCrudModal",
@@ -137793,7 +137363,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetSimRow.tsx",
-      "line": 38,
+      "line": 40,
       "hash": "937dd9eff2e4",
       "signature": "react-component FleetSimRow"
     },
@@ -137803,7 +137373,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/components/FleetUnifiedTable.tsx",
-      "line": 21,
+      "line": 23,
       "hash": "a6e92519fd1b",
       "signature": "react-component FleetUnifiedTable"
     },
@@ -137936,6 +137506,46 @@
       "line": 6,
       "hash": "4d2ea99c74b6",
       "signature": "export FLEET_MASTER_SESSION_ID"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts#resolveSelectedSimPhoneDigits",
+      "name": "resolveSelectedSimPhoneDigits",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts",
+      "line": 18,
+      "hash": "a2bd947c66f7",
+      "signature": "resolveSelectedSimPhoneDigits(sims: readonly FleetSim[],currentSelectedDigits: string | null)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts#selectActiveInspectorSim",
+      "name": "selectActiveInspectorSim",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts",
+      "line": 35,
+      "hash": "9bf27b2fefa4",
+      "signature": "selectActiveInspectorSim(sims: readonly FleetSim[],selectedDigits: string | null)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts#isSimAttentionStatus",
+      "name": "isSimAttentionStatus",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts",
+      "line": 50,
+      "hash": "9966022c98fd",
+      "signature": "isSimAttentionStatus(status: FleetSimStatus)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts#toPairingAccount",
+      "name": "toPairingAccount",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/features/whatsapp/fleetSelection.fp.ts",
+      "line": 63,
+      "hash": "d2c62be9902c",
+      "signature": "toPairingAccount(sim: FleetSim | null)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/features/whatsapp/fleetSelectors.fp.ts#selectSortedFleetRows",
@@ -138424,7 +138034,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/features/whatsapp/WhatsAppFleetPage.tsx",
-      "line": 38,
+      "line": 42,
       "hash": "8ca09b1c01e1",
       "signature": "react-component WhatsAppFleetPage"
     },
@@ -143152,7 +142762,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/crm/components/ClientTable.tsx",
-      "line": 50,
+      "line": 44,
       "hash": "90cbc64cbe30",
       "signature": "react-component ClientTable"
     },
@@ -144123,7 +143733,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/crm/leadManagement/LeadDesktopTable.tsx",
-      "line": 19,
+      "line": 21,
       "hash": "e0896d1178dc",
       "signature": "react-component LeadDesktopTable"
     },
@@ -145163,7 +144773,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/dashboard/DashboardContentRouter.tsx",
-      "line": 56,
+      "line": 57,
       "hash": "b6c9205ad800",
       "signature": "react-component DashboardContentRouter"
     },
@@ -146818,26 +146428,6 @@
       "signature": "MarketIntelligencePage()"
     },
     {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/md/AiccSanctumPage.tsx#AiccSanctumPage",
-      "name": "AiccSanctumPage",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/md/AiccSanctumPage.tsx",
-      "line": 13,
-      "hash": "bda085314ee7",
-      "signature": "react-component AiccSanctumPage"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/md/WhiteCavesHqPage.tsx#WhiteCavesHqPage",
-      "name": "WhiteCavesHqPage",
-      "kind": "react-component",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/pages/md/WhiteCavesHqPage.tsx",
-      "line": 12,
-      "hash": "73c08c7f69ba",
-      "signature": "react-component WhiteCavesHqPage"
-    },
-    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/owner/loginSecurity/ActiveLockoutsSection.tsx#ActiveLockoutsSection",
       "name": "ActiveLockoutsSection",
       "kind": "react-component",
@@ -147359,6 +146949,56 @@
       "signature": "computeLeadFunnelSummary(parts: Dh2CampaignPart[],queueCount: number)"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/leads/LeadMasterDetailInspector.tsx#LeadMasterDetailInspector",
+      "name": "LeadMasterDetailInspector",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/leads/LeadMasterDetailInspector.tsx",
+      "line": 23,
+      "hash": "d1117ed6161c",
+      "signature": "react-component LeadMasterDetailInspector"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts#LEAD_TYPE_TABS",
+      "name": "LEAD_TYPE_TABS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts",
+      "line": 6,
+      "hash": "d70cc3e5c5a1",
+      "signature": "fp-function LEAD_TYPE_TABS"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts#deduplicateLeads",
+      "name": "deduplicateLeads",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts",
+      "line": 17,
+      "hash": "03df65a4e7c3",
+      "signature": "deduplicateLeads(leads: readonly Lead[])"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts#filterLeadsByType",
+      "name": "filterLeadsByType",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/leads/leadTypeFilter.fp.ts",
+      "line": 44,
+      "hash": "9a893713d845",
+      "signature": "filterLeadsByType(leads: readonly Lead[],leadType: LeadTypeFilter)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/leads/ServerStatusLeadsView.tsx#ServerStatusLeadsView",
+      "name": "ServerStatusLeadsView",
+      "kind": "react-component",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/leads/ServerStatusLeadsView.tsx",
+      "line": 20,
+      "hash": "e1f813af50fb",
+      "signature": "react-component ServerStatusLeadsView"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/LindaNinaSection.tsx#LINDA_NINA_DRAWER_ITEM",
       "name": "LINDA_NINA_DRAWER_ITEM",
       "kind": "react-component",
@@ -147564,7 +147204,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "line": 7,
+      "line": 8,
       "hash": "b98f5e532caa",
       "signature": "react-component PairingReadyView"
     },
@@ -147574,7 +147214,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "line": 14,
+      "line": 15,
       "hash": "18f95777e1d5",
       "signature": "react-component PairingAuthenticatingView"
     },
@@ -147584,7 +147224,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "line": 57,
+      "line": 58,
       "hash": "18bc92993d33",
       "signature": "react-component PairingLoadingView"
     },
@@ -147594,7 +147234,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "line": 123,
+      "line": 124,
       "hash": "a815b6a2a611",
       "signature": "react-component PairingErrorView"
     },
@@ -147604,7 +147244,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "line": 163,
+      "line": 164,
       "hash": "91c7bf13b49f",
       "signature": "react-component PairingCodeView"
     },
@@ -147614,7 +147254,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/PairingStepViews.tsx",
-      "line": 187,
+      "line": 188,
       "hash": "1da8c17d7e6e",
       "signature": "react-component PairingQrView"
     },
@@ -147835,7 +147475,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "line": 12,
+      "line": 13,
       "hash": "549152093bc0",
       "signature": "resolveServerStatusTab(section: string)"
     },
@@ -147845,7 +147485,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "line": 23,
+      "line": 25,
       "hash": "9c948cf338cc",
       "signature": "resolveServerStatusRoute(id: string)"
     },
@@ -147855,7 +147495,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/serverStatusNav.fp.ts",
-      "line": 48,
+      "line": 51,
       "hash": "b9520f23722a",
       "signature": "resolveActivePublicItemId(activeTab: ServerStatusActiveTab,selectedServiceId: string | null,subId: string | null,selectedMetricId: string | null)"
     },
@@ -148185,7 +147825,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppPairingModal.tsx",
-      "line": 20,
+      "line": 21,
       "hash": "3679ccecd887",
       "signature": "react-component TuiWhatsAppPairingModal"
     },
@@ -148195,7 +147835,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/TuiWhatsAppPairingModalView.tsx",
-      "line": 44,
+      "line": 45,
       "hash": "2369ef43faaa",
       "signature": "react-component TuiWhatsAppPairingModalView"
     },
@@ -148239,6 +147879,17 @@
       "hash": "3df8af2fd581",
       "signature": "usePairingModalActions({\n  account,\n  activeStage,\n  setMode,\n  retry,\n  handleClose,\n  onPaired,\n  onSimUpdated,\n}: UsePairingModalActionsParams)",
       "rupId": "ACT-00-135"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/usePairingStageHandler.ts#usePairingStageHandler",
+      "name": "usePairingStageHandler",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/pages/serverStatus/usePairingStageHandler.ts",
+      "line": 30,
+      "hash": "a682d510dcf2",
+      "signature": "usePairingStageHandler({\n  phaseRef,\n  onPairedRef,\n  timeoutRef,\n  clearHandshakeTimeout,\n  abortActiveRequest,\n  dispatch,\n  setQrCountdown,\n  setStageInfo,\n}: UsePairingStageHandlerParams)",
+      "rupId": "ACT-00-138"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/useServerStatus.ts#useServerStatus",
@@ -148396,7 +148047,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairing.ts",
-      "line": 41,
+      "line": 39,
       "hash": "befbc463c787",
       "signature": "useWhatsAppPairing(account: WhatsAppFleetAccount | null,onClose: () => void,onPaired?: () => void,autoStart = true)"
     },
@@ -148406,9 +148057,9 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingPolling.ts",
-      "line": 22,
-      "hash": "5a22787f233d",
-      "signature": "useWhatsAppPairingPolling({\n  account,\n  phase,\n  clearHandshakeTimeout,\n  dispatch,\n  onPaired,\n}: UseWhatsAppPairingPollingParams)"
+      "line": 32,
+      "hash": "8c628c442c06",
+      "signature": "useWhatsAppPairingPolling({\n  account,\n  phase,\n  clearHandshakeTimeout,\n  dispatch,\n  onPaired,\n  onStageUpdate,\n}: UseWhatsAppPairingPollingParams)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingSocket.ts#useWhatsAppPairingSocket",
@@ -148416,7 +148067,7 @@
       "kind": "export",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/pages/serverStatus/useWhatsAppPairingSocket.ts",
-      "line": 30,
+      "line": 34,
       "hash": "8ed0a08ebc9a",
       "signature": "useWhatsAppPairingSocket({\n  account,\n  clearHandshakeTimeout,\n  dispatch,\n  setQrCountdown,\n  applyStageEvent,\n  onPaired,\n}: UseWhatsAppPairingSocketParams)"
     },
@@ -151087,7 +150738,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
-      "line": 79,
+      "line": 83,
       "hash": "b8af96743de1",
       "signature": "react-component LegacyOntologyRedirect"
     },
@@ -151097,7 +150748,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/routing/OntologyRouter.tsx",
-      "line": 94,
+      "line": 98,
       "hash": "d11dfb5850e6",
       "signature": "react-component OntologyRouter"
     },
@@ -165377,6 +165028,26 @@
       "signature": "maskEntities(entities: readonly T[],isAuthorized = false)"
     },
     {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/utils/masterDetailSelection.fp.ts#resolveSelectedEntityId",
+      "name": "resolveSelectedEntityId",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/utils/masterDetailSelection.fp.ts",
+      "line": 15,
+      "hash": "4231cd64f6fa",
+      "signature": "resolveSelectedEntityId(items: readonly T[],currentSelectedId: string | null,isPriority?: (item: T) => boolean)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/utils/masterDetailSelection.fp.ts#selectActiveEntity",
+      "name": "selectActiveEntity",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/utils/masterDetailSelection.fp.ts",
+      "line": 37,
+      "hash": "dd5bbd80eb58",
+      "signature": "selectActiveEntity(items: readonly T[],currentSelectedId: string | null,isPriority?: (item: T) => boolean)"
+    },
+    {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/utils/meshTopology.ts#MESH_TOPOLOGY_TIERS",
       "name": "MESH_TOPOLOGY_TIERS",
       "kind": "export",
@@ -166583,7 +166254,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 20,
+      "line": 21,
       "hash": "cf346ff78f20",
       "signature": "fp-function AUTH_GATEWAY_ORIGIN"
     },
@@ -166593,7 +166264,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 21,
+      "line": 22,
       "hash": "dd33eea21fcc",
       "signature": "fp-function HUB_ORIGIN"
     },
@@ -166603,7 +166274,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 22,
+      "line": 23,
       "hash": "1f231c324964",
       "signature": "fp-function CAPTAIN_ORIGIN"
     },
@@ -166613,7 +166284,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 23,
+      "line": 24,
       "hash": "5023bcc6f090",
       "signature": "fp-function PUBLIC_SITE_ORIGIN"
     },
@@ -166623,7 +166294,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 25,
+      "line": 26,
       "hash": "26a2580d4082",
       "signature": "fp-function ROLE_PUBLIC_CATEGORY_MAP"
     },
@@ -166633,7 +166304,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 36,
+      "line": 38,
       "hash": "3074cf451396",
       "signature": "resolvePublicCategoryUrl(role: PortalRole)"
     },
@@ -166643,7 +166314,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 83,
+      "line": 88,
       "hash": "3c7f746fcaed",
       "signature": "isCaptainRole(role?: string | null,roles?: readonly string[])"
     },
@@ -166653,7 +166324,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 90,
+      "line": 95,
       "hash": "9b0845af2622",
       "signature": "isLocalDevHost(hostname: string)"
     },
@@ -166663,7 +166334,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 99,
+      "line": 104,
       "hash": "5587ae4da32f",
       "signature": "resolvePortalFromHost(hostname: string = typeof window !== 'undefined' ? window.location.hostname : '',search: string = typeof window !== 'undefined' ? window.location.search : '')"
     },
@@ -166673,7 +166344,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 131,
+      "line": 147,
       "hash": "4282700905b5",
       "signature": "isTrustedWhiteCavesOrigin(candidateUrl: string | null | undefined,isProd: boolean = process.env.NODE_ENV === 'production')"
     },
@@ -166683,7 +166354,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 155,
+      "line": 171,
       "hash": "0773488c4f9b",
       "signature": "getOriginForRole(role: string | null | undefined)"
     },
@@ -166693,7 +166364,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 167,
+      "line": 183,
       "hash": "732c3546c05c",
       "signature": "buildAuthGatewayUrl(targetRoleOrOrigin: string,isProd: boolean = process.env.NODE_ENV === 'production')"
     },
@@ -166703,7 +166374,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 207,
+      "line": 223,
       "hash": "873c37c01c65",
       "signature": "sanitizeRedirectUrl(raw?: string | null,isProd = process.env.NODE_ENV === 'production')"
     },
@@ -166713,7 +166384,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 237,
+      "line": 253,
       "hash": "77aa4c635235",
       "signature": "resolvePostLoginDestination({\n  userRoles = [],\n  defaultRole = null,\n  redirectParam = null,\n  isProd = process.env.NODE_ENV === 'production',\n}: PostLoginResolutionInput)"
     },
@@ -166723,7 +166394,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/routing/subdomainRole.fp.ts",
-      "line": 278,
+      "line": 294,
       "hash": "fe03d42b9175",
       "signature": "getPortalPathForRole(role: ClientPortalRole)"
     },
@@ -167798,7 +167469,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/whatsapp/pairingState.fp.ts",
-      "line": 30,
+      "line": 47,
       "hash": "c52a600c84bc",
       "signature": "fp-function INITIAL_PAIRING_STATE"
     },
@@ -167808,7 +167479,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/whatsapp/pairingState.fp.ts",
-      "line": 41,
+      "line": 61,
       "hash": "0b4c5f4b212d",
       "signature": "transitionPairingState(state: PairingMachineState,event: PairingEvent)"
     },
@@ -167818,7 +167489,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/whatsapp/pairingState.fp.ts",
-      "line": 69,
+      "line": 111,
       "hash": "58951de03fff",
       "signature": "resolvePairingCta(status: SimLinkStatus)"
     },
@@ -167828,7 +167499,7 @@
       "kind": "fp-function",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/utils/whatsapp/pairingState.fp.ts",
-      "line": 79,
+      "line": 121,
       "hash": "026ee776ce3d",
       "signature": "maskWhatsAppPhone(phone: string)"
     },
@@ -169369,22 +169040,12 @@
       "signature": "POST(request: NextRequest)"
     },
     {
-      "id": "White-Caves-Web:White-Caves-Web/src/app/api/og/route.tsx#runtime",
-      "name": "runtime",
-      "kind": "api-route",
-      "repo": "White-Caves-Web",
-      "file": "White-Caves-Web/src/app/api/og/route.tsx",
-      "line": 4,
-      "hash": "ce0f31615a20",
-      "signature": "api-route runtime"
-    },
-    {
       "id": "White-Caves-Web:White-Caves-Web/src/app/api/og/route.tsx#GET",
       "name": "GET",
       "kind": "react-component",
       "repo": "White-Caves-Web",
       "file": "White-Caves-Web/src/app/api/og/route.tsx",
-      "line": 11,
+      "line": 9,
       "hash": "ac4342a548ce",
       "signature": "GET(request: NextRequest)"
     },
@@ -175482,6 +175143,7 @@
     "ACT-00-133": "cc9d7af69424",
     "ACT-00-134": "dc3568dd3b52",
     "ACT-00-135": "3df8af2fd581",
+    "ACT-00-138": "a682d510dcf2",
     "ACT-02-001": "09a137560d85",
     "ACT-03-001": "d4e1cb1b71fb",
     "ACT-03-002": "e0aee53aed6f",

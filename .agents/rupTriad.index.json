@@ -1,7 +1,7 @@
 {
   "version": "6.0.0",
-  "generatedAt": "2026-12-29T22:15:16.612Z",
-  "totalActions": 520,
+  "generatedAt": "2026-12-30T11:12:47.942Z",
+  "totalActions": 521,
   "orphanActions": 0,
   "triads": [
     {
@@ -898,6 +898,18 @@
       "o": "FE-OBJ-00-001",
       "m": [
         "FE-ACT-00-069",
+        "FE-API-00-001",
+        "FE-API-00-002"
+      ],
+      "s": 1
+    },
+    {
+      "a": "ACT-00-138",
+      "f": 0,
+      "u": "AEGIS-CORE-00",
+      "o": "FE-OBJ-00-001",
+      "m": [
+        "FE-ACT-00-070",
         "FE-API-00-001",
         "FE-API-00-002"
       ],
