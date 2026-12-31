@@ -1,24 +1,24 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-31T16:49:20.632Z",
-    "totalIndexed": 22606,
+    "generatedAt": "2026-12-31T18:36:34.122Z",
+    "totalIndexed": 22604,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 7761,
-      "FE": 14350,
+      "SRV": 7772,
+      "FE": 14337,
       "WEB": 495,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 13006,
+      "OBJ": 12998,
       "ACT": 522,
       "CMP": 2415,
       "API": 719,
       "OOP": 824,
-      "FP": 5120
+      "FP": 5126
     },
     "nextSeq": {
       "FE-ACT-00": 71,
@@ -48,13 +48,13 @@
       "FE-CMP-11": 193,
       "FE-CMP-12": 297,
       "FE-CMP-13": 39,
-      "FE-FP-00": 1034,
+      "FE-FP-00": 1035,
       "FE-FP-01": 5,
       "FE-FP-02": 34,
       "FE-FP-03": 17,
       "FE-FP-04": 7,
       "FE-FP-05": 217,
-      "FE-FP-06": 416,
+      "FE-FP-06": 417,
       "FE-FP-07": 154,
       "FE-FP-08": 15,
       "FE-FP-09": 74,
@@ -111,12 +111,12 @@
       "SRV-API-10": 22,
       "SRV-API-11": 120,
       "SRV-API-12": 12,
-      "SRV-FP-00": 431,
+      "SRV-FP-00": 433,
       "SRV-FP-01": 7,
       "SRV-FP-02": 18,
       "SRV-FP-03": 30,
       "SRV-FP-04": 3,
-      "SRV-FP-05": 1075,
+      "SRV-FP-05": 1077,
       "SRV-FP-06": 230,
       "SRV-FP-07": 145,
       "SRV-FP-08": 10,
@@ -125,20 +125,20 @@
       "SRV-FP-11": 321,
       "SRV-FP-12": 60,
       "SRV-FP-13": 23,
-      "SRV-OBJ-00": 633,
+      "SRV-OBJ-00": 634,
       "SRV-OBJ-01": 17,
       "SRV-OBJ-02": 21,
       "SRV-OBJ-03": 60,
       "SRV-OBJ-04": 16,
-      "SRV-OBJ-05": 1495,
+      "SRV-OBJ-05": 1498,
       "SRV-OBJ-06": 476,
-      "SRV-OBJ-07": 173,
+      "SRV-OBJ-07": 174,
       "SRV-OBJ-08": 8,
       "SRV-OBJ-09": 138,
       "SRV-OBJ-10": 156,
       "SRV-OBJ-11": 431,
       "SRV-OBJ-12": 38,
-      "SRV-OBJ-13": 51,
+      "SRV-OBJ-13": 53,
       "SRV-OOP-00": 57,
       "SRV-OOP-01": 2,
       "SRV-OOP-02": 2,
@@ -10458,7 +10458,7 @@
       "f": 0,
       "n": "AppView",
       "p": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "h": "5b2d8248e7bb",
+      "h": "b468044088f8",
       "s": 1
     },
     {
@@ -32818,7 +32818,7 @@
       "f": 12,
       "n": "MobileDashboardPage",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/MobileDashboardPage.tsx",
-      "h": "cd33e068b7c9",
+      "h": "235945ab16f8",
       "s": 1
     },
     {
@@ -35059,6 +35059,16 @@
       "n": "evaluateMdSubdomainAccess",
       "p": "White-Caves-Frontend/src/routing/mdSubdomainLock.fp.ts",
       "h": "34e7ab3e89ce",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-00-1034",
+      "r": "FE",
+      "k": "FP",
+      "f": 0,
+      "n": "renderServerStatusDevRoutes",
+      "p": "White-Caves-Frontend/src/components/App/AppServerStatusRoutes.tsx",
+      "h": "6da255dce64b",
       "s": 1
     },
     {
@@ -50919,6 +50929,16 @@
       "n": "resolveTmsSlaEscalationTarget",
       "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
       "h": "c0025e58cb65",
+      "s": 1
+    },
+    {
+      "i": "FE-FP-06-416",
+      "r": "FE",
+      "k": "FP",
+      "f": 6,
+      "n": "getPipelineChecklistForCategory",
+      "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "h": "dfdaf9a25328",
       "s": 1
     },
     {
@@ -150499,7 +150519,7 @@
       "n": "PageRoot",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "959ee4cf19fd",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-694",
@@ -150509,7 +150529,7 @@
       "n": "HeaderBar",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "d86c20e3715c",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-695",
@@ -150519,7 +150539,7 @@
       "n": "HeaderTop",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "3974b157a3ac",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-696",
@@ -150529,7 +150549,7 @@
       "n": "GreetingText",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "8360ad8e3835",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-697",
@@ -150539,7 +150559,7 @@
       "n": "DateText",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "0befcf8413e5",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-698",
@@ -150549,7 +150569,7 @@
       "n": "NotifBadge",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "4d5e8be67735",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-699",
@@ -150559,7 +150579,7 @@
       "n": "NotifDot",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "cab7cfea431a",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-700",
@@ -150569,7 +150589,7 @@
       "n": "SectionTitle",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "0879b7cb3b01",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-701",
@@ -150579,7 +150599,7 @@
       "n": "ActivityList",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "7e101d59a057",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-702",
@@ -150589,7 +150609,7 @@
       "n": "ActivityItem",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "7ce8f44662d5",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-703",
@@ -150599,7 +150619,7 @@
       "n": "ActivityIconBox",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "b7315afb9173",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-704",
@@ -150609,7 +150629,7 @@
       "n": "ActivityBody",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "7ed6895face2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-705",
@@ -150619,7 +150639,7 @@
       "n": "ActivityTitle",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "fb28c3d35011",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-706",
@@ -150629,7 +150649,7 @@
       "n": "ActivityDetail",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "c180b67552ba",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-707",
@@ -150639,7 +150659,7 @@
       "n": "ActivityTime",
       "p": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
       "h": "ff9d6ce970f7",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-12-708",
@@ -155858,7 +155878,7 @@
       "f": 0,
       "n": "dispatchCaptainTmsHandoff",
       "p": "White-Caves-Server/src/captain/captain.controller.ts",
-      "h": "0681a98ce72d",
+      "h": "189ca46e80bc",
       "s": 1
     },
     {
@@ -169302,6 +169322,26 @@
       "s": 1
     },
     {
+      "i": "SRV-FP-00-431",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "normalizeUaeOrIntlPhone",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "h": "43cf565bd2c7",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-00-432",
+      "r": "SRV",
+      "k": "FP",
+      "f": 0,
+      "n": "normalizePhoneList",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "h": "480a2b0c3931",
+      "s": 1
+    },
+    {
       "i": "SRV-FP-01-001",
       "r": "SRV",
       "k": "FP",
@@ -171659,6 +171699,26 @@
       "n": "emitFallbackPairingOutcome",
       "p": "White-Caves-Server/server/services/whatsapp/recovery/simReconnectFlowFallback.service.ts",
       "h": "7471d567980a",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-1075",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "isMasterDirectChatPhone",
+      "p": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "h": "1217655d453b",
+      "s": 1
+    },
+    {
+      "i": "SRV-FP-05-1076",
+      "r": "SRV",
+      "k": "FP",
+      "f": 5,
+      "n": "resolveMdDirectChatRoute",
+      "p": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "h": "bd062eff8351",
       "s": 1
     },
     {
@@ -197172,6 +197232,16 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-00-633",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "KEEP_STATUS_PMS",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "h": "6e63d0257be0",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-01-001",
       "r": "SRV",
       "k": "OBJ",
@@ -204709,6 +204779,36 @@
       "n": "NurturePrismaPort",
       "p": "White-Caves-Server/server/services/concierge/lindaSocialNurture.service.ts",
       "h": "fb3f24bb006e",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1495",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "MASTER_DIRECT_CHAT_SUFFIXES",
+      "p": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "h": "cce3cb5c5698",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1496",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "AiPersonaTarget",
+      "p": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "h": "48ab4357807e",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-05-1497",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 5,
+      "n": "MdDirectChatRoute",
+      "p": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "h": "5c158293e922",
       "s": 1
     },
     {
@@ -219682,6 +219782,16 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-07-173",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 7,
+      "n": "AKOYA_PMS_SHEET_ID",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "h": "8d0f9541aa66",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-08-001",
       "r": "SRV",
       "k": "OBJ",
@@ -227839,6 +227949,26 @@
       "n": "MD_APEX_ROLE",
       "p": "White-Caves-Server/src/middleware/dataClassification.ts",
       "h": "09c6ff597f04",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-13-051",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 13,
+      "n": "AKOYA_ARSLAN_SHEET_ID",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "h": "1da207f28e08",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-13-052",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 13,
+      "n": "KEEP_STATUS_ARSLAN",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "h": "255e4598472b",
       "s": 1
     },
     {
