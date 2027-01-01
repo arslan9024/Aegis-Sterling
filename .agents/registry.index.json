@@ -1,23 +1,23 @@
 {
   "ledger": {
     "version": "6.0.0",
-    "generatedAt": "2026-12-31T18:36:34.122Z",
-    "totalIndexed": 22604,
+    "generatedAt": "2027-01-01T12:19:09.942Z",
+    "totalIndexed": 22607,
     "unindexedOrphans": 0,
     "orphanActions": 0,
     "tombstoneViolations": 0,
     "countsByRepo": {
-      "SRV": 7772,
-      "FE": 14337,
+      "SRV": 7776,
+      "FE": 14336,
       "WEB": 495,
       "AEG": 0
     },
     "countsByKind": {
-      "OBJ": 12998,
+      "OBJ": 13000,
       "ACT": 522,
       "CMP": 2415,
       "API": 719,
-      "OOP": 824,
+      "OOP": 825,
       "FP": 5126
     },
     "nextSeq": {
@@ -68,7 +68,7 @@
       "FE-OBJ-03": 76,
       "FE-OBJ-04": 44,
       "FE-OBJ-05": 622,
-      "FE-OBJ-06": 2343,
+      "FE-OBJ-06": 2345,
       "FE-OBJ-07": 811,
       "FE-OBJ-08": 61,
       "FE-OBJ-09": 364,
@@ -125,7 +125,7 @@
       "SRV-FP-11": 321,
       "SRV-FP-12": 60,
       "SRV-FP-13": 23,
-      "SRV-OBJ-00": 634,
+      "SRV-OBJ-00": 637,
       "SRV-OBJ-01": 17,
       "SRV-OBJ-02": 21,
       "SRV-OBJ-03": 60,
@@ -139,7 +139,7 @@
       "SRV-OBJ-11": 431,
       "SRV-OBJ-12": 38,
       "SRV-OBJ-13": 53,
-      "SRV-OOP-00": 57,
+      "SRV-OOP-00": 58,
       "SRV-OOP-01": 2,
       "SRV-OOP-02": 2,
       "SRV-OOP-03": 4,
@@ -1486,20 +1486,6 @@
         ]
       },
       {
-        "hash": "97655f48c9fc",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-223",
-          "FE-OBJ-06-247",
-          "FE-OBJ-06-893"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
-          "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-          "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts"
-        ]
-      },
-      {
         "hash": "981e0e841d3d",
         "kind": "OBJ",
         "ids": [
@@ -1973,6 +1959,20 @@
           "White-Caves-Frontend/shared/phone/phoneNormalizer.fp.ts",
           "White-Caves-Server/shared/phone/phoneNormalizer.fp.ts",
           "White-Caves-Web/shared/phone/phoneNormalizer.fp.ts"
+        ]
+      },
+      {
+        "hash": "bd04ec51aafa",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-06-1240",
+          "FE-OBJ-06-2343",
+          "FE-OBJ-06-244"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
+          "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts",
+          "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts"
         ]
       },
       {
@@ -5230,18 +5230,6 @@
         ]
       },
       {
-        "hash": "8fce811858c2",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1252",
-          "FE-OBJ-06-2332"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHubCards.style.ts",
-          "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts"
-        ]
-      },
-      {
         "hash": "91165fa07f00",
         "kind": "OBJ",
         "ids": [
@@ -5443,6 +5431,18 @@
         "files": [
           "White-Caves-Frontend/src/components/crm/TaskManager/TaskManager.tasks.data.ts",
           "White-Caves-Server/server/components/crm/TaskManager/TaskManager.tasks.data.ts"
+        ]
+      },
+      {
+        "hash": "97655f48c9fc",
+        "kind": "OBJ",
+        "ids": [
+          "FE-OBJ-06-2344",
+          "FE-OBJ-06-893"
+        ],
+        "files": [
+          "White-Caves-Frontend/src/components/crm/MargaretPlansHub/styles/MargaretPlansHub.style.ts",
+          "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts"
         ]
       },
       {
@@ -6199,18 +6199,6 @@
         "files": [
           "White-Caves-Frontend/shared/contracts/phoneNumber.fp.ts",
           "White-Caves-Server/shared/contracts/phoneNumber.fp.ts"
-        ]
-      },
-      {
-        "hash": "bd04ec51aafa",
-        "kind": "OBJ",
-        "ids": [
-          "FE-OBJ-06-1240",
-          "FE-OBJ-06-244"
-        ],
-        "files": [
-          "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
-          "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHub.style.ts"
         ]
       },
       {
@@ -24288,7 +24276,7 @@
       "f": 6,
       "n": "DealPipelineKanban",
       "p": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/DealPipelineKanban.tsx",
-      "h": "0ba6f7efd8dd",
+      "h": "cf6a1f132044",
       "s": 1
     },
     {
@@ -99389,7 +99377,7 @@
       "n": "DocCardFooter",
       "p": "White-Caves-Frontend/src/components/crm/ZoeBusinessHub/styles/ZoeBusinessHubCards.style.ts",
       "h": "8fce811858c2",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-1253",
@@ -110139,7 +110127,7 @@
       "n": "DocsGrid",
       "p": "White-Caves-Frontend/src/components/crm/AdaArchitectureHub/styles/AdaArchitectureHub.style.ts",
       "h": "97655f48c9fc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-2230",
@@ -111382,6 +111370,26 @@
       "s": 1
     },
     {
+      "i": "FE-OBJ-06-2343",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "SearchInput",
+      "p": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "h": "bd04ec51aafa",
+      "s": 1
+    },
+    {
+      "i": "FE-OBJ-06-2344",
+      "r": "FE",
+      "k": "OBJ",
+      "f": 6,
+      "n": "DocsGrid",
+      "p": "White-Caves-Frontend/src/components/crm/shared/CrmHub.style.ts",
+      "h": "97655f48c9fc",
+      "s": 1
+    },
+    {
       "i": "FE-OBJ-06-235",
       "r": "FE",
       "k": "OBJ",
@@ -111509,7 +111517,7 @@
       "n": "DocsGrid",
       "p": "White-Caves-Frontend/src/components/crm/AegisAutopilotHub/styles/AegisAutopilotHub.style.ts",
       "h": "97655f48c9fc",
-      "s": 1
+      "s": 0
     },
     {
       "i": "FE-OBJ-06-248",
@@ -152948,7 +152956,7 @@
       "f": 13,
       "n": "FLOOR13_BENTO_KPIS",
       "p": "White-Caves-Frontend/src/components/crm/Floor13Hub/Floor13Hub.data.ts",
-      "h": "9a61a2b58733",
+      "h": "ca8682397c35",
       "s": 1
     },
     {
@@ -197242,6 +197250,36 @@
       "s": 1
     },
     {
+      "i": "SRV-OBJ-00-634",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ClusterSyncInput",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.service.ts",
+      "h": "c9d0bbdb8924",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-635",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "ClusterSyncResult",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.service.ts",
+      "h": "4cc2a34944d0",
+      "s": 1
+    },
+    {
+      "i": "SRV-OBJ-00-636",
+      "r": "SRV",
+      "k": "OBJ",
+      "f": 0,
+      "n": "marySheetSyncService",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.service.ts",
+      "h": "9b33319b242c",
+      "s": 1
+    },
+    {
       "i": "SRV-OBJ-01-001",
       "r": "SRV",
       "k": "OBJ",
@@ -228529,6 +228567,16 @@
       "n": "CaptainPortalService",
       "p": "White-Caves-Server/src/captain/captain.service.ts",
       "h": "85bb6ce3d884",
+      "s": 1
+    },
+    {
+      "i": "SRV-OOP-00-057",
+      "r": "SRV",
+      "k": "OOP",
+      "f": 0,
+      "n": "MarySheetSyncService",
+      "p": "White-Caves-Server/server/services/mary/marySheetSync.service.ts",
+      "h": "8a41552dfbf7",
       "s": 1
     },
     {

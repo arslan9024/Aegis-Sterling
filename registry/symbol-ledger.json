@@ -1,13 +1,13 @@
 {
   "version": "6.1.0",
-  "generatedAt": "2026-12-31T16:49:54.178Z",
+  "generatedAt": "2027-01-01T12:16:07.067Z",
   "repos": [
     "Aegis-Sterling",
     "White-Caves-Server",
     "White-Caves-Frontend",
     "White-Caves-Web"
   ],
-  "totalSymbols": 17335,
+  "totalSymbols": 17333,
   "symbols": [
     {
       "id": "Aegis-Sterling:Aegis-Sterling/.agents/aegis/core-loop/readPlans.ts#readPlans",
@@ -28582,6 +28582,86 @@
       "signature": "valuateProperty(input: ValuationInput,annualRentAED?: number)"
     },
     {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.fp.ts#AKOYA_ARSLAN_SHEET_ID",
+      "name": "AKOYA_ARSLAN_SHEET_ID",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "line": 4,
+      "hash": "c2ad8e2b4e7f",
+      "signature": "fp-function AKOYA_ARSLAN_SHEET_ID"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.fp.ts#AKOYA_PMS_SHEET_ID",
+      "name": "AKOYA_PMS_SHEET_ID",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "line": 5,
+      "hash": "b7d018b8a3af",
+      "signature": "fp-function AKOYA_PMS_SHEET_ID"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.fp.ts#KEEP_STATUS_ARSLAN",
+      "name": "KEEP_STATUS_ARSLAN",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "line": 7,
+      "hash": "bb4273386407",
+      "signature": "fp-function KEEP_STATUS_ARSLAN"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.fp.ts#KEEP_STATUS_PMS",
+      "name": "KEEP_STATUS_PMS",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "line": 14,
+      "hash": "4076afa606a7",
+      "signature": "fp-function KEEP_STATUS_PMS"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.fp.ts#normalizeUaeOrIntlPhone",
+      "name": "normalizeUaeOrIntlPhone",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "line": 16,
+      "hash": "029e82c25520",
+      "signature": "normalizeUaeOrIntlPhone(raw: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.fp.ts#normalizePhoneList",
+      "name": "normalizePhoneList",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.fp.ts",
+      "line": 26,
+      "hash": "6edf263cda66",
+      "signature": "normalizePhoneList(rawList: readonly string[])"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.service.ts#MarySheetSyncService",
+      "name": "MarySheetSyncService",
+      "kind": "oop-class",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.service.ts",
+      "line": 27,
+      "hash": "75404976a300",
+      "signature": "class MarySheetSyncService{getSheetsClient,syncClusterStatus}"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/mary/marySheetSync.service.ts#marySheetSyncService",
+      "name": "marySheetSyncService",
+      "kind": "export",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/mary/marySheetSync.service.ts",
+      "line": 157,
+      "hash": "8f269d90b0de",
+      "signature": "export marySheetSyncService"
+    },
+    {
       "id": "White-Caves-Server:White-Caves-Server/server/services/mary/roiOptimizer.ts#optimizePortfolioROI",
       "name": "optimizePortfolioROI",
       "kind": "export",
@@ -52626,7 +52706,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/server/services/whatsapp/LindaMultiSimPoolService.ts",
-      "line": 293,
+      "line": 294,
       "hash": "bce5e2c18e41",
       "signature": "export lindaMultiSimPool"
     },
@@ -53313,6 +53393,36 @@
       "hash": "0a8ef0289650",
       "signature": "handleCampaignCommand(text: string)",
       "rupId": "ACT-05-104"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts#MASTER_DIRECT_CHAT_SUFFIXES",
+      "name": "MASTER_DIRECT_CHAT_SUFFIXES",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "line": 6,
+      "hash": "51accd1d2d26",
+      "signature": "fp-function MASTER_DIRECT_CHAT_SUFFIXES"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts#isMasterDirectChatPhone",
+      "name": "isMasterDirectChatPhone",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "line": 16,
+      "hash": "e7d38e4ea2f5",
+      "signature": "isMasterDirectChatPhone(phoneOrJid: string)"
+    },
+    {
+      "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts#resolveMdDirectChatRoute",
+      "name": "resolveMdDirectChatRoute",
+      "kind": "fp-function",
+      "repo": "White-Caves-Server",
+      "file": "White-Caves-Server/server/services/whatsapp/mdDirectChat.fp.ts",
+      "line": 21,
+      "hash": "053358d495af",
+      "signature": "resolveMdDirectChatRoute(phoneOrJid: string,body: string,accountDisplayName: string)"
     },
     {
       "id": "White-Caves-Server:White-Caves-Server/server/services/whatsapp/mdWhatsAppAgentRouter.constants.ts#WHITE_CAVES_SERVER_STATUS_URL",
@@ -61075,7 +61185,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 125,
+      "line": 129,
       "hash": "b0df70f42de4",
       "signature": "dispatchCaptainTmsHandoff(req: Request,res: Response)",
       "rupId": "ACT-00-139"
@@ -61086,7 +61196,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 141,
+      "line": 162,
       "hash": "e384d9c3cd7b",
       "signature": "updateCaptainLeadAvailability(req: Request,res: Response)",
       "rupId": "ACT-06-099"
@@ -61097,7 +61207,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 188,
+      "line": 209,
       "hash": "cd6076673deb",
       "signature": "updateCaptainProfile(req: Request,res: Response)",
       "rupId": "ACT-00-136"
@@ -61108,7 +61218,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 205,
+      "line": 226,
       "hash": "36970b86f02d",
       "signature": "lookupCaptainOwner(req: Request,res: Response)"
     },
@@ -61118,7 +61228,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 225,
+      "line": 246,
       "hash": "1f97b102db24",
       "signature": "claimCaptainLead(req: Request,res: Response)"
     },
@@ -61128,7 +61238,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 239,
+      "line": 260,
       "hash": "0a93a5fb3574",
       "signature": "listCaptainLeads(req: Request,res: Response)"
     },
@@ -61138,7 +61248,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 262,
+      "line": 283,
       "hash": "0e3c16d72c12",
       "signature": "updateCaptainLeadStatus(req: Request,res: Response)",
       "rupId": "ACT-06-100"
@@ -61149,7 +61259,7 @@
       "kind": "export",
       "repo": "White-Caves-Server",
       "file": "White-Caves-Server/src/captain/captain.controller.ts",
-      "line": 280,
+      "line": 301,
       "hash": "d0bb0060366c",
       "signature": "listCaptainInventory(req: Request,res: Response)"
     },
@@ -67995,7 +68105,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/App/App.view.tsx",
-      "line": 51,
+      "line": 52,
       "hash": "19e00449aa9f",
       "signature": "AppView()"
     },
@@ -68008,6 +68118,16 @@
       "line": 17,
       "hash": "914346fff768",
       "signature": "AppProviders({ children }: { children: ReactNode })"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/App/AppServerStatusRoutes.tsx#renderServerStatusDevRoutes",
+      "name": "renderServerStatusDevRoutes",
+      "kind": "export",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/App/AppServerStatusRoutes.tsx",
+      "line": 6,
+      "hash": "b845ca003963",
+      "signature": "renderServerStatusDevRoutes(renderProtectedTopNavPage: (\n    page: React.ReactNode,\n    title: string,\n    allowedRoles?: string[]\n  ) => React.ReactNode)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/App/DashboardEntryRoute.logic.ts#useDashboardEntryRoute",
@@ -79119,7 +79239,7 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/DealPipelineKanban.tsx",
-      "line": 27,
+      "line": 28,
       "hash": "969f78faac1f",
       "signature": "react-component DealPipelineKanban"
     },
@@ -79162,6 +79282,16 @@
       "line": 171,
       "hash": "8eec64a96d26",
       "signature": "resolveTmsSlaEscalationTarget(category: DealPipelineCategory,breachLevel: 1 | 2 | 3)"
+    },
+    {
+      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts#getPipelineChecklistForCategory",
+      "name": "getPipelineChecklistForCategory",
+      "kind": "fp-function",
+      "repo": "White-Caves-Frontend",
+      "file": "White-Caves-Frontend/src/components/crm/DealPipelineKanban/dealPipelineRouting.fp.ts",
+      "line": 240,
+      "hash": "01bb89f428ef",
+      "signature": "getPipelineChecklistForCategory(category: DealPipelineCategory)"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/crm/DepartmentManager/DepartmentCard.styles.ts#DepartmentCard",
@@ -113652,159 +113782,9 @@
       "kind": "react-component",
       "repo": "White-Caves-Frontend",
       "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/MobileDashboardPage.tsx",
-      "line": 64,
+      "line": 48,
       "hash": "1f3e88fc5fef",
       "signature": "react-component MobileDashboardPage"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#PageRoot",
-      "name": "PageRoot",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 7,
-      "hash": "c94a82786f70",
-      "signature": "export PageRoot"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#HeaderBar",
-      "name": "HeaderBar",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 14,
-      "hash": "f3d286a03d86",
-      "signature": "export HeaderBar"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#HeaderTop",
-      "name": "HeaderTop",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 22,
-      "hash": "1f8707db35e0",
-      "signature": "export HeaderTop"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#GreetingText",
-      "name": "GreetingText",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 29,
-      "hash": "b1f9270ec865",
-      "signature": "export GreetingText"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#DateText",
-      "name": "DateText",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 36,
-      "hash": "e57f9d279418",
-      "signature": "export DateText"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#NotifBadge",
-      "name": "NotifBadge",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 42,
-      "hash": "0695d8618af0",
-      "signature": "export NotifBadge"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#NotifDot",
-      "name": "NotifDot",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 56,
-      "hash": "8489a5f28f5c",
-      "signature": "export NotifDot"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#SectionTitle",
-      "name": "SectionTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 67,
-      "hash": "c620fb22340c",
-      "signature": "export SectionTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityList",
-      "name": "ActivityList",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 75,
-      "hash": "e33574daadec",
-      "signature": "export ActivityList"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityItem",
-      "name": "ActivityItem",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 84,
-      "hash": "53f797d53221",
-      "signature": "export ActivityItem"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityIconBox",
-      "name": "ActivityIconBox",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 94,
-      "hash": "d0b9cec21c84",
-      "signature": "export ActivityIconBox"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityBody",
-      "name": "ActivityBody",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 106,
-      "hash": "1fe55a39a2a9",
-      "signature": "export ActivityBody"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityTitle",
-      "name": "ActivityTitle",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 111,
-      "hash": "8de8a7ef5a94",
-      "signature": "export ActivityTitle"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityDetail",
-      "name": "ActivityDetail",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 121,
-      "hash": "d8497a33b403",
-      "signature": "export ActivityDetail"
-    },
-    {
-      "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts#ActivityTime",
-      "name": "ActivityTime",
-      "kind": "export",
-      "repo": "White-Caves-Frontend",
-      "file": "White-Caves-Frontend/src/components/mobile/MobileDashboardPage/styles/MobileDashboardPage.style.ts",
-      "line": 130,
-      "hash": "03e78f2b48f6",
-      "signature": "export ActivityTime"
     },
     {
       "id": "White-Caves-Frontend:White-Caves-Frontend/src/components/mobile/MobileKpiTileRow/logic/MobileKpiTileRow.logic.ts#useMobileKpiTileRowLogic",
